@@ -246,6 +246,7 @@ Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study ·
 - LinkedIn · Company (company/syedahmershah): https://linkedin.com/company/syedahmershah — Studio page
 - GitHub (@ahmershahdev): https://github.com/ahmershahdev — Commerza and open repos
 - GitLab (@ahmershahdev): https://gitlab.com/ahmershahdev — Mirror of every public repo
+- The Org (org/syed-ahmer-shah): https://theorg.com/org/syed-ahmer-shah — Org chart and team page
 - Crunchbase · Person (syed-ahmer-shah): https://www.crunchbase.com/person/syed-ahmer-shah — Founder profile
 - Crunchbase · Organization (syed-ahmer-shah): https://www.crunchbase.com/organization/syed-ahmer-shah-b066 — Studio listing
 - Wellfound (u/syedahmershah): https://wellfound.com/u/syedahmershah — Startup jobs profile
