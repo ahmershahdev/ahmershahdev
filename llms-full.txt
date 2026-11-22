@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-11-16
+Last updated: 2026-11-22
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -245,6 +245,7 @@ Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study ·
 - LinkedIn (in/syedahmershah): https://linkedin.com/in/syedahmershah — Profile, posts, newsletter
 - LinkedIn · Company (company/syedahmershah): https://linkedin.com/company/syedahmershah — Studio page
 - GitHub (@ahmershahdev): https://github.com/ahmershahdev — Commerza and open repos
+- GitLab (@ahmershahdev): https://gitlab.com/ahmershahdev — Mirror of every public repo
 - Crunchbase · Person (syed-ahmer-shah): https://www.crunchbase.com/person/syed-ahmer-shah — Founder profile
 - Crunchbase · Organization (syed-ahmer-shah): https://www.crunchbase.com/organization/syed-ahmer-shah-b066 — Studio listing
 - Wellfound (u/syedahmershah): https://wellfound.com/u/syedahmershah — Startup jobs profile
