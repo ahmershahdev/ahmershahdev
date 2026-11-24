@@ -36,7 +36,7 @@ Selected work section, the banner's `<desc>`, both llms files, and the matching 
 
 ## Status
 
-Last updated: 2026-11-16. Projects section compacted to a 2-column grid with walkthrough video links. Eight projects: Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
+Last updated: 2026-11-24. Project subtitles and stacks match projects.ts; Google Play developer page in Career and Contact. Eight projects: Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
 Commerza (all 2026). 13 certificates, LeetCode 676 solved, 63 articles, Zovita+ 211 tests. Wiki
 enabled as a short reference mirror of the README. No releases or tags: this is a profile page, not
 software. `master` is protected by the "Protect master" ruleset (no deletion, no force push).
