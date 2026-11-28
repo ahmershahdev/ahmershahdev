@@ -40,49 +40,49 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 - Nov 2024 – Dec 2028: Bachelor's in Software Engineering, Hyderabad Institute For Technology and Management Sciences (ongoing). Modern development practices, algorithms and system design in a rigorous academic environment.
 - Aug 2025 – Sep 2028: Advanced Diploma in Software Engineering (ADSE), Aptech Pakistan (ongoing). Parallel, industry-focused training in full-stack programming and software architecture.
 
-## Skills (level out of 5)
+## Skills (with the certificates that back them)
 
 ### Languages — What the code is written in.
-- HTML5: 5/5. Semantic, accessible, SEO-ready markup — the base of every project.
-- CSS3: 5/5. Layouts, motion and theming written by hand, not just utilities.
-- JavaScript: 5/5. ES6+, DOM, async — storefront logic, interactions, tooling.
-- PHP: 3/5. Primary backend language — Commerza is 89 hand-written PHP files.
-- Java: 4/5. Core Java, collections and OOP — the language behind the DSA practice.
-- Python: 3/5. Scripting, automation and the IBM DevOps track.
+- HTML5: Semantic, accessible, SEO-ready markup — the base of every project. Certified by: Full Stack Web Development, Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Microsoft Full-Stack Developer, Fullstack Development, Become a Software Developer, Frontend Developer (React) Certificate, Front-End Developer, Front-End Developer.
+- CSS3: Layouts, motion and theming written by hand, not just utilities. Certified by: Full Stack Web Development, Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Fullstack Development, Become a Software Developer, Frontend Developer (React) Certificate, CSS (Basic) Certificate, Front-End Developer, Front-End Developer.
+- JavaScript: ES6+, DOM, async — storefront logic, interactions, tooling. Certified by: Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Fullstack Development, Become a Software Developer, Succeeding in Web Development: Full Stack & Front End, JavaScript (Intermediate) Certificate, Frontend Developer (React) Certificate, JavaScript (Basic) Certificate, Front-End Developer, Front-End Developer, JavaScript Essentials 2.
+- PHP: Primary backend language — Commerza is 89 hand-written PHP files. Certified by: Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Succeeding in Web Development: Full Stack & Front End.
+- Java: Core Java, collections and OOP — the language behind the DSA practice. Certified by: Amazon Junior Software Developer, Become a Software Developer, Java (Basic) Certificate.
+- Python: Scripting, automation and the IBM DevOps track. Certified by: IBM DevOps and Software Engineering, Python (Basic) Certificate, Full Stack Software Developer (V5), Back-End Development.
 
 ### Frameworks & UI — Interfaces for the web.
-- Bootstrap: 5/5. Commerza's storefront and admin grid.
-- Tailwind CSS: 2/5 (basic). Utility-first styling — v4 powers this site.
-- React: 4/5. Components, hooks, state — the R in MERN and this site's React 19.
-- Laravel: 3/5. MVC, Eloquent, queues and Inertia — Zovita+, GleanGrid and BookMyMovie run on Laravel 12.
+- Bootstrap: Commerza's storefront and admin grid. Certified by: Full Stack Web Development, Meta Full Stack Developer (Front-End & Back-End), Fullstack Development, Front-End Developer, Developing Websites and Front-Ends with Bootstrap.
+- Tailwind CSS (basic): Utility-first styling — v4 powers this site.
+- React: Components, hooks, state — the R in MERN and this site's React 19. Certified by: Frontend Developer (React) Certificate, React (Basic) Certificate, Full Stack Software Developer (V5), Front-End Developer, Front-End Developer.
+- Laravel: MVC, Eloquent, queues and Inertia — Zovita+, GleanGrid and BookMyMovie run on Laravel 12.
 
 ### Backend & Data — Servers, APIs, databases.
-- Node.js: 4/5. The N in MERN — servers, scripts and build tooling.
-- Express: 4/5. REST APIs, middleware, auth flows.
-- MongoDB: 3/5. Document modelling and aggregation for MERN apps.
-- MySQL: 3/5. Schema design, transactions, row-locking — Commerza's data layer.
-- SQL Server: 3/5. T-SQL and relational design from the Microsoft Full-Stack track.
-- Django: 3/5. Models, QuerySets and the ORM — and knowing when raw SQL earns its place.
+- Node.js: The N in MERN — servers, scripts and build tooling. Certified by: REST API (Intermediate) Certificate, Node.js (Intermediate) Certificate, Node (Basic) Certificate, Full Stack Software Developer (V5), JavaScript Back-End Developer (V2).
+- Express: REST APIs, middleware, auth flows. Certified by: Software Engineer Certificate, REST API (Intermediate) Certificate, Full Stack Software Developer (V5), JavaScript Back-End Developer (V2).
+- MongoDB: Document modelling and aggregation for MERN apps. Certified by: JavaScript Back-End Developer (V2).
+- MySQL: Schema design, transactions, row-locking — Commerza's data layer. Certified by: Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Learning SQL Programming, SQL (Advanced) Certificate, Software Engineer Certificate, SQL (Intermediate) Certificate, SQL (Basic) Certificate, Back-End Development.
+- SQL Server: T-SQL and relational design from the Microsoft Full-Stack track. Certified by: Microsoft Full-Stack Developer.
+- Django: Models, QuerySets and the ORM — and knowing when raw SQL earns its place. Certified by: Full Stack Software Developer (V5), Back-End Development.
 
 ### Fundamentals — The thinking underneath.
-- Data Structures & Algorithms: 4/5. Complexity, trees, graphs, DP — 676 LeetCode problems solved (111 hard) and HackerRank certified.
-- OOP: 3/5. Encapsulation, inheritance, polymorphism — applied in Java, PHP and JS.
+- Data Structures & Algorithms: Complexity, trees, graphs, DP — 676 LeetCode problems solved (111 hard) and HackerRank certified. Certified by: Amazon Junior Software Developer, Software Engineer Intern Certificate, Software Engineer Certificate, Problem Solving (Intermediate) Certificate, Problem Solving (Basic) Certificate.
+- OOP: Encapsulation, inheritance, polymorphism — applied in Java, PHP and JS. Certified by: Amazon Junior Software Developer, Become a Software Developer, Java (Basic) Certificate.
 
 ### Platforms & Tools — Shipping and selling.
-- Git: 5/5. Branching, rebasing, disciplined history (learned the hard way).
-- GitHub: 5/5. PRs, Actions, CI security gates on every push.
-- Shopify: 3/5. Store setup, theme customisation and launch.
-- SEO: 5/5. Structured data, sitemaps, canonicals, Core Web Vitals.
+- Git: Branching, rebasing, disciplined history (learned the hard way). Certified by: Amazon Junior Software Developer, IBM DevOps and Software Engineering, Fullstack Development, Software Engineer Intern Certificate, Front-End Developer, Git and GitHub Essentials.
+- GitHub: PRs, Actions, CI security gates on every push. Certified by: Amazon Junior Software Developer, IBM DevOps and Software Engineering, Software Engineer Intern Certificate, Git and GitHub Essentials.
+- Shopify: Store setup, theme customisation and launch.
+- SEO: Structured data, sitemaps, canonicals, Core Web Vitals. Certified by: IBM DevOps and Software Engineering, Fullstack Development.
 
 ### AI Toolkit — Models I build and think with.
-- ChatGPT: 5/5. Daily pair-programmer for planning and debugging.
-- Codex: 4/5. Agentic coding runs for repetitive, well-specified work.
-- Claude: 5/5. Long-context reasoning, reviews and writing.
-- Claude Code: 5/5. Terminal agent — automating development tasks.
-- Gemini: 4/5. Multimodal research and second opinions.
-- DeepSeek: 3/5. Open-weight reasoning when cost matters.
+- ChatGPT: Daily pair-programmer for planning and debugging. Certified by: AI Fundamentals Certification.
+- Codex: Agentic coding runs for repetitive, well-specified work.
+- Claude: Long-context reasoning, reviews and writing.
+- Claude Code: Terminal agent — automating development tasks.
+- Gemini: Multimodal research and second opinions. Certified by: AI Fundamentals Certification.
+- DeepSeek: Open-weight reasoning when cost matters.
 
-Learning next: Deeper Laravel, TypeScript, System design.
+Learning next: Advanced DSA, Java, Python.
 
 ## Services
 
@@ -199,7 +199,7 @@ Highlights: Fifteen simulated shoppers on fifteen different journeys at once (br
 How it works: Plain PHP 8.1+ on Apache: clean URLs rewrite to one controller per page in pages/, shared markup renders through templates/partials, and every request boots through a single backend/core/data.php. 43 InnoDB tables and 11 reporting views; every request-derived value goes through a prepared statement, IDs are cast to int and enum inputs are checked against allowlists. Checkout and refunds run in transactions with SELECT … FOR UPDATE, conditional stock decrements and idempotency keys; wishlist creation is an ON DUPLICATE KEY upsert. The storefront Content-Security-Policy allows only scripts carrying a fresh per-request nonce; inline onload/onerror handlers were replaced by one nonce-tagged loader. Uploads are checked by type, scanned for PHP tags, eval, <script> and the EICAR signature, then re-encoded to WebP; ClamAV can be switched on with one setting. Every admin login needs a 6-digit emailed code; passwords use Argon2id with a bcrypt-12 fallback, and repeated failed logins are rate-limited with progressive blocking. CI on every push: PHP 8.1–8.3 lint, schema import, a 33-check security probe, a 13-page SEO audit, 15-user load and 60-user stress tests and Playwright on Chrome desktop and a Pixel 7. A local log mail driver writes every email (sign-up codes, admin 2FA, receipts) to storage/mail/, so all flows can be tested without an SMTP server.
 Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study · A security-first e-commerce engine: https://ahmershah.dev/blogs/building-commerza-security-first-ecommerce-engine; Article · Built in 3 months with Copilot: https://ahmershah.dev/blogs/i-built-a-production-grade-e-commerce-platform-in-3-months-github-copilot-was-my-co-founder
 
-## Certificates (13 listed; 20+ earned overall)
+## Certificates (38 listed, all verifiable)
 
 - Amazon Junior Software Developer — Amazon / Coursera · Specialization · issued 2026-03-15 · credential ID NEGKTAK9KKN2 · verify https://coursera.org/verify/professional-cert/NEGKTAK9KKN2. Skills: Software Engineering Principles, Version Control (Git/GitHub), SQL & Database Logic, Front-End Development, Problem Solving, Clean Code Practices.
 - Full Stack Web Development — Amazon / Coursera · Course Certificate · issued 2025-03-19 · credential ID 7GGU5A4WMN5H · verify https://coursera.org/verify/7GGU5A4WMN5H. Skills: HTML5 & CSS3, JavaScript DOM Manipulation, Responsive Web Design, Bootstrap Framework, Front-End Web Development, Web Deployment Basics.
@@ -214,6 +214,31 @@ Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study ·
 - JavaScript (Intermediate) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID 47DA08F71692 · verify https://www.hackerrank.com/certificates/47DA08F71692. Skills: JavaScript (ES6+), Asynchronous JS (JSON/Fetch), Closures & Scope, Design Patterns, DOM Manipulation, Logic Implementation.
 - SQL (Advanced) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID C77C1661CD96 · verify https://www.hackerrank.com/certificates/C77C1661CD96. Skills: Advanced SQL Queries, Complex Joins, Window Functions, Subqueries, Query Performance, Database Architecture.
 - Software Engineer Intern Certificate — HackerRank · Role Certificate · issued 2026-03-07 · credential ID B44B013B3E29 · verify https://www.hackerrank.com/certificates/B44B013B3E29. Skills: Problem Solving, Programming Logic, Algorithm Design, Git & GitHub, Code Optimization, Debugging.
+- Frontend Developer (React) Certificate — HackerRank · Role Certificate · issued 2026-04-15 · credential ID B5E353ABBD13 · verify https://www.hackerrank.com/certificates/B5E353ABBD13. Skills: React Components & Hooks, State Management, JavaScript (ES6+), CSS Layouts, Responsive UI.
+- Software Engineer Certificate — HackerRank · Role Certificate · issued 2026-04-15 · credential ID B5387F0A654A · verify https://www.hackerrank.com/certificates/B5387F0A654A. Skills: Problem Solving, Data Structures, SQL Queries, REST API Integration, Code Quality.
+- Problem Solving (Intermediate) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID 274C2CC8D258 · verify https://www.hackerrank.com/certificates/274C2CC8D258. Skills: Data Structures, Algorithms, Time Complexity, Greedy & DP Basics.
+- Problem Solving (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID B18488FE04D2 · verify https://www.hackerrank.com/certificates/B18488FE04D2. Skills: Arrays & Strings, Sorting & Searching, Basic Algorithms.
+- REST API (Intermediate) Certificate — HackerRank · Skill Certificate · issued 2026-04-15 · credential ID BF32BE289995 · verify https://www.hackerrank.com/certificates/BF32BE289995. Skills: HTTP Methods, Pagination & Filtering, JSON Handling, API Error Handling.
+- Node.js (Intermediate) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID 7B61A6503CA4 · verify https://www.hackerrank.com/certificates/7B61A6503CA4. Skills: Event Loop, Streams & Buffers, Async Patterns, Modules.
+- Node (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID 3FF0C1A06402 · verify https://www.hackerrank.com/certificates/3FF0C1A06402. Skills: Node.js Core Modules, Callbacks & Promises, File System.
+- React (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID 349572B0A65C · verify https://www.hackerrank.com/certificates/349572B0A65C. Skills: Components & Props, State & Events, Hooks.
+- JavaScript (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-04-15 · credential ID D4F3C282B3FC · verify https://www.hackerrank.com/certificates/D4F3C282B3FC. Skills: Functions & Scope, Arrays & Objects, ES6 Syntax.
+- SQL (Intermediate) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID 9D543E1DC448 · verify https://www.hackerrank.com/certificates/9D543E1DC448. Skills: Joins, Aggregation & Grouping, Subqueries.
+- SQL (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID EADF4FF6EBE0 · verify https://www.hackerrank.com/certificates/EADF4FF6EBE0. Skills: SELECT & Filtering, Sorting, Basic Aggregates.
+- Java (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID 7C9EDD15AA3F · verify https://www.hackerrank.com/certificates/7C9EDD15AA3F. Skills: Core Java, OOP, Collections, Exceptions.
+- Python (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-03-08 · credential ID 41AD226FDFE4 · verify https://www.hackerrank.com/certificates/41AD226FDFE4. Skills: Python Syntax, Data Types & Collections, Functions, OOP Basics.
+- CSS (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-03-06 · credential ID 4236A29E0662 · verify https://www.hackerrank.com/certificates/4236A29E0662. Skills: Selectors & Specificity, Box Model, Flexbox & Layout.
+- C# (Basic) Certificate — HackerRank · Skill Certificate · issued 2026-03-07 · credential ID 93E77A2490A1 · verify https://www.hackerrank.com/certificates/93E77A2490A1. Skills: C# Syntax, Classes & Objects, Collections.
+- AI Fundamentals Certification — DataCamp · Fundamentals Certification · issued 2026-04-30 · credential ID AIF0020635611348 · verify https://www.datacamp.com/skill-verification/AIF0020635611348. Skills: How LLMs Work, Prompt Engineering, Responsible AI, AI Use Cases.
+- Data Literacy Certification — DataCamp · Fundamentals Certification · issued 2026-03-11 · credential ID DL0035010283908 · verify https://www.datacamp.com/skill-verification/DL0035010283908. Skills: Reading Data, Descriptive Statistics, Data Visualization, Data-Driven Decisions.
+- Full Stack Software Developer (V5) — IBM / Credly · Professional Certificate Badge · issued 2026-04-26 · credential ID 071cc72d-930e-4fb6-9060-dce19b52c685 · verify https://www.credly.com/badges/071cc72d-930e-4fb6-9060-dce19b52c685. Skills: React, Node.js & Express, Python & Django, Microservices, Containers & Kubernetes, Cloud Deployment.
+- Front-End Developer — IBM / Credly · Professional Certificate Badge · issued 2026-04-26 · credential ID a0dc3eb5-7a4a-4b33-b76d-1d4ef3e6724f · verify https://www.credly.com/badges/a0dc3eb5-7a4a-4b33-b76d-1d4ef3e6724f. Skills: HTML5 & CSS3, JavaScript, React, Bootstrap, Git & GitHub.
+- Back-End Development — IBM / Credly · Professional Certificate Badge · issued 2026-04-26 · credential ID 77bf5ae5-0c8d-43dc-9dc4-3e6fa6574116 · verify https://www.credly.com/badges/77bf5ae5-0c8d-43dc-9dc4-3e6fa6574116. Skills: Python, Django & Flask, SQL & Databases, Docker, Microservices.
+- JavaScript Back-End Developer (V2) — IBM / Credly · Professional Certificate Badge · issued 2026-04-26 · credential ID fab5e639-811e-44b1-b7f7-0f882e6dc520 · verify https://www.credly.com/badges/fab5e639-811e-44b1-b7f7-0f882e6dc520. Skills: Node.js, Express, MongoDB, REST APIs, Authentication.
+- Front-End Developer — Meta / Credly · Professional Certificate Badge · issued 2026-04-26 · credential ID 37e0ddf1-4ed2-4fa0-8ea3-1d9e6203ed4f · verify https://www.credly.com/badges/37e0ddf1-4ed2-4fa0-8ea3-1d9e6203ed4f. Skills: React, JavaScript, HTML & CSS, UX/UI Principles, Version Control.
+- Git and GitHub Essentials — IBM / Credly · Skill Badge · issued 2026-04-26 · credential ID 91dc16cd-9525-4cdf-b764-4718b1761147 · verify https://www.credly.com/badges/91dc16cd-9525-4cdf-b764-4718b1761147. Skills: Branching & Merging, Pull Requests, GitHub Workflows.
+- Developing Websites and Front-Ends with Bootstrap — IBM / Credly · Skill Badge · issued 2026-04-26 · credential ID 0e9ae6f9-844e-4853-95a1-0e08b2514e53 · verify https://www.credly.com/badges/0e9ae6f9-844e-4853-95a1-0e08b2514e53. Skills: Bootstrap Grid, Components, Responsive Design.
+- JavaScript Essentials 2 — Cisco / Credly · Course Badge · issued 2025-03-05 · credential ID b16cd83e-b641-4b51-9476-07854ad57888 · verify https://www.credly.com/badges/b16cd83e-b641-4b51-9476-07854ad57888. Skills: Objects & Classes, Built-in Objects, Async Programming.
 
 ## Testimonials (verbatim)
 

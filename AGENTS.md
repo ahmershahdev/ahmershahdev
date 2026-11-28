@@ -13,7 +13,7 @@ owns every fact. This repository copies it; it never invents numbers.
 | Here | Comes from |
 |---|---|
 | Projects (order, titles, highlights, stack badges) | `src/content/projects.ts` on the portfolio |
-| Certificates and skill levels | `src/content/certificates.ts`, `skills.ts` |
+| Certificates and the skill ↔ certificate links | `src/content/certificates.ts`, `skills.ts` |
 | `llms.txt`, `llms-full.txt` | copied unchanged from the live site's `/llms.txt` and `/llms-full.txt` |
 | Palette | portfolio brand: `#0b0d11`, `#4cc22e`, `#1e4fd8` |
 | `assets/projects/*.webp` | a 1280 x 720 WebP screenshot per project, named after the project slug |
@@ -36,8 +36,8 @@ Selected work section, the banner's `<desc>`, both llms files, and the matching 
 
 ## Status
 
-Last updated: 2026-11-24. Project subtitles and stacks match projects.ts; Google Play developer page in Career and Contact. Eight projects: Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
-Commerza (all 2026). 13 certificates, LeetCode 676 solved, 63 articles, Zovita+ 211 tests. Wiki
+Last updated: 2026-11-28. 38 certificates (HackerRank, DataCamp and Credly added; none that expire); Stack table shows proof (verified certificates or case studies), not self-rated dots. Project subtitles and stacks match projects.ts; Google Play developer page in Career and Contact. Eight projects: Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
+Commerza (all 2026). 38 certificates, LeetCode 676 solved, 63 articles, Zovita+ 211 tests. Wiki
 enabled as a short reference mirror of the README. No releases or tags: this is a profile page, not
 software. `master` is protected by the "Protect master" ruleset (no deletion, no force push).
 CONTRIBUTING.md and SECURITY.md cover corrections and reports.
