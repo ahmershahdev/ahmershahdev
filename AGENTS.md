@@ -36,8 +36,8 @@ Selected work section, the banner's `<desc>`, both llms files, and the matching 
 
 ## Status
 
-Last updated: 2026-11-28. 38 certificates (HackerRank, DataCamp and Credly added; none that expire); Stack table shows proof (verified certificates or case studies), not self-rated dots. Project subtitles and stacks match projects.ts; Google Play developer page in Career and Contact. Eight projects: Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
-Commerza (all 2026). 38 certificates, LeetCode 676 solved, 63 articles, Zovita+ 211 tests. Wiki
+Last updated: 2026-11-28. 29 certificates (HackerRank and DataCamp added; none that expire, no Credly badges); Stack table shows proof (verified certificates or case studies), not self-rated dots. Project subtitles and stacks match projects.ts; Google Play developer page in Career and Contact. Eight projects: Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
+Commerza (all 2026). 29 certificates, LeetCode 676 solved, 63 articles, Zovita+ 211 tests. Wiki
 enabled as a short reference mirror of the README. No releases or tags: this is a profile page, not
 software. `master` is protected by the "Protect master" ruleset (no deletion, no force push).
 CONTRIBUTING.md and SECURITY.md cover corrections and reports.

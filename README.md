@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="#02--selected-work"><img src="https://img.shields.io/badge/Platforms%20built%20solo-8-4cc22e?style=flat-square&labelColor=0b0d11" alt="8 platforms built solo" /></a>
-  <a href="#04--certifications"><img src="https://img.shields.io/badge/Verified%20certificates-38-4cc22e?style=flat-square&labelColor=0b0d11" alt="38 verified certificates" /></a>
+  <a href="#04--certifications"><img src="https://img.shields.io/badge/Verified%20certificates-29-4cc22e?style=flat-square&labelColor=0b0d11" alt="29 verified certificates" /></a>
   <a href="https://ahmershah.dev/blogs"><img src="https://img.shields.io/badge/Articles%20published-63-4cc22e?style=flat-square&labelColor=0b0d11" alt="63 articles published" /></a>
   <img src="https://img.shields.io/github/followers/ahmershahdev?label=GitHub%20followers&style=flat-square&color=1e4fd8&labelColor=0b0d11" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=ahmershahdev&color=1e4fd8&style=flat-square&label=Profile+views" alt="Profile views" />
@@ -173,11 +173,11 @@ Eight platforms built solo in 2026. Every one has a case study and a narrated wa
 
 | Area | Skill · proof — same evidence as [ahmershah.dev](https://ahmershah.dev/#skills): certificates behind it, or case studies it shipped in |
 |:---|:---|
-| **Languages** | HTML5 `8 verified` · CSS3 `9 verified` · JavaScript `11 verified` · PHP `3 verified` · Java `3 verified` · Python `4 verified` |
-| **Frameworks & UI** | Bootstrap `5 verified` · Tailwind CSS `7 shipped` · React `5 verified` · Laravel `3 shipped` |
-| **Backend & data** | Node.js `5 verified` · Express `4 verified` · MongoDB `1 verified` · MySQL `8 verified` · SQL Server `1 verified` · Django `2 verified` |
+| **Languages** | HTML5 `6 verified` · CSS3 `7 verified` · JavaScript `8 verified` · PHP `3 verified` · Java `3 verified` · Python `2 verified` |
+| **Frameworks & UI** | Bootstrap `3 verified` · Tailwind CSS `7 shipped` · React `2 verified` · Laravel `3 shipped` |
+| **Backend & data** | Node.js `3 verified` · Express `2 verified` · MongoDB · MySQL `7 verified` · SQL Server `1 verified` · Django `2 shipped` |
 | **Fundamentals** | Data structures & algorithms `5 verified` · OOP `3 verified` |
-| **Platforms & tools** | Git `6 verified` · GitHub `4 verified` · Shopify · SEO `2 verified` |
+| **Platforms & tools** | Git `4 verified` · GitHub `3 verified` · Shopify · SEO `2 verified` |
 | **AI toolkit** | ChatGPT `1 verified` · Codex · Claude · Claude Code `1 shipped` · Gemini `1 verified` · DeepSeek |
 | **Also in the eight projects** | TypeScript · Flask · Django REST Framework · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
 
@@ -185,7 +185,7 @@ Eight platforms built solo in 2026. Every one has a case study and a narrated wa
 
 ## 04 — Certifications
 
-The same 38 credentials shown on [ahmershah.dev](https://ahmershah.dev/#certificates) — every one links to the issuer's own verification page.
+The same 29 credentials shown on [ahmershah.dev](https://ahmershah.dev/#certificates) — every one links to the issuer's own verification page.
 
 | Certificate | Issuer | Issued | Verify |
 |:---|:---|:---|:---|
@@ -216,17 +216,8 @@ The same 38 credentials shown on [ahmershah.dev](https://ahmershah.dev/#certific
 | Java (Basic) | HackerRank | Mar 2026 | [Verify ↗](https://www.hackerrank.com/certificates/7C9EDD15AA3F) |
 | Python (Basic) | HackerRank | Mar 2026 | [Verify ↗](https://www.hackerrank.com/certificates/41AD226FDFE4) |
 | CSS (Basic) | HackerRank | Mar 2026 | [Verify ↗](https://www.hackerrank.com/certificates/4236A29E0662) |
-| C# (Basic) | HackerRank | Mar 2026 | [Verify ↗](https://www.hackerrank.com/certificates/93E77A2490A1) |
 | AI Fundamentals | DataCamp | Apr 2026 | [Verify ↗](https://www.datacamp.com/skill-verification/AIF0020635611348) |
 | Data Literacy | DataCamp | Mar 2026 | [Verify ↗](https://www.datacamp.com/skill-verification/DL0035010283908) |
-| Full Stack Software Developer (V5) | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/071cc72d-930e-4fb6-9060-dce19b52c685) |
-| Front-End Developer | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/a0dc3eb5-7a4a-4b33-b76d-1d4ef3e6724f) |
-| Back-End Development | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/77bf5ae5-0c8d-43dc-9dc4-3e6fa6574116) |
-| JavaScript Back-End Developer (V2) | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/fab5e639-811e-44b1-b7f7-0f882e6dc520) |
-| Front-End Developer | Meta · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/37e0ddf1-4ed2-4fa0-8ea3-1d9e6203ed4f) |
-| Git and GitHub Essentials | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/91dc16cd-9525-4cdf-b764-4718b1761147) |
-| Developing Websites and Front-Ends with Bootstrap | IBM · Credly | Apr 2026 | [Verify ↗](https://www.credly.com/badges/0e9ae6f9-844e-4853-95a1-0e08b2514e53) |
-| JavaScript Essentials 2 | Cisco · Credly | Mar 2025 | [Verify ↗](https://www.credly.com/badges/b16cd83e-b641-4b51-9476-07854ad57888) |
 
 ---
 
