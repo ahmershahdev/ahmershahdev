@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-11-24
+Last updated: 2026-11-28
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -246,6 +246,11 @@ Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study ·
 - LinkedIn · Company (company/syedahmershah): https://linkedin.com/company/syedahmershah — Studio page
 - GitHub (@ahmershahdev): https://github.com/ahmershahdev — Commerza and open repos
 - GitLab (@ahmershahdev): https://gitlab.com/ahmershahdev — Mirror of every public repo
+- Bitbucket (ahmershahdev): https://bitbucket.org/ahmershahdev/ahmershahdev — Mirror of every repo
+- Codeberg (@ahmershahdev): https://codeberg.org/ahmershahdev — Archive of the eight case-study projects
+- Google Developer (g.dev/syedahmershah): https://g.dev/syedahmershah — Google Developer Program profile
+- Peerlist (syedahmershah): https://peerlist.io/syedahmershah — Builder profile and projects
+- KDE Invent (@ahmershahdev): https://invent.kde.org/ahmershahdev — KDE community GitLab
 - Google Play (ahmershahdev): https://play.google.com/store/apps/dev?id=8793640736504453069 — Published Android apps
 - The Org (org/syed-ahmer-shah): https://theorg.com/org/syed-ahmer-shah — Org chart and team page
 - Crunchbase · Person (syed-ahmer-shah): https://www.crunchbase.com/person/syed-ahmer-shah — Founder profile
@@ -265,6 +270,7 @@ Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study ·
 - Google Knowledge Panel (Syed Ahmer Shah): https://share.google/PzrJo1B8KbhAWnwvb — Claimed knowledge panel
 - Linktree (syedahmershah): https://linktr.ee/syedahmershah — All links, one page
 - Beacons (syedahmershah): https://beacons.ai/syedahmershah — Link-in-bio
+- about.me (syedahmershah): https://about.me/syedahmershah — One-page bio
 - Gravatar (syedahmershah): https://gravatar.com/syedahmershah — Global avatar & card
 
 ### Social (@ahmershahdev)
