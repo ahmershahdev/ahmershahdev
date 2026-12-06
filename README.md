@@ -8,12 +8,12 @@
 </a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=4CC22E&center=true&vCenter=true&width=560&lines=Software+Engineer+%C2%B7+Full-Stack+Developer;Laravel+%C2%B7+Django+%C2%B7+React+%C2%B7+MySQL;Nine+platforms+built+solo+in+2026;676+LeetCode+problems+solved;Designing+order+within+the+digital+wilderness." alt="Software Engineer · Full-Stack Developer · Laravel · Django · React · MySQL" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=4CC22E&center=true&vCenter=true&width=560&lines=Software+Engineer+%C2%B7+Full-Stack+Developer;Laravel+%C2%B7+Django+%C2%B7+React+%C2%B7+MySQL;Ten+platforms+built+solo+in+2026;676+LeetCode+problems+solved;Designing+order+within+the+digital+wilderness." alt="Software Engineer · Full-Stack Developer · Laravel · Django · React · MySQL" />
 </p>
 
 <p align="center">
   I design, build and ship web applications end to end — schema, backend, interface, security and deployment.<br>
-  In 2026 I built <strong>nine production-grade platforms solo</strong> and completed a full-stack internship at <strong>XCL Technologies</strong>.
+  In 2026 I built <strong>ten production-grade platforms solo</strong> and completed a full-stack internship at <strong>XCL Technologies</strong>.
 </p>
 
 <p align="center">
@@ -25,9 +25,9 @@
 </p>
 
 <p align="center">
-  <a href="#02--selected-work"><img src="https://img.shields.io/badge/Platforms%20built%20solo-9-4cc22e?style=flat-square&labelColor=0b0d11" alt="9 platforms built solo" /></a>
+  <a href="#02--selected-work"><img src="https://img.shields.io/badge/Platforms%20built%20solo-10-4cc22e?style=flat-square&labelColor=0b0d11" alt="10 platforms built solo" /></a>
   <a href="#04--certifications"><img src="https://img.shields.io/badge/Verified%20certificates-29-4cc22e?style=flat-square&labelColor=0b0d11" alt="29 verified certificates" /></a>
-  <a href="https://ahmershah.dev/blogs"><img src="https://img.shields.io/badge/Articles%20published-65-4cc22e?style=flat-square&labelColor=0b0d11" alt="65 articles published" /></a>
+  <a href="https://ahmershah.dev/blogs"><img src="https://img.shields.io/badge/Articles%20published-67-4cc22e?style=flat-square&labelColor=0b0d11" alt="67 articles published" /></a>
   <img src="https://img.shields.io/github/followers/ahmershahdev?label=GitHub%20followers&style=flat-square&color=1e4fd8&labelColor=0b0d11" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=ahmershahdev&color=1e4fd8&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
@@ -47,7 +47,7 @@ const ahmer = {
   basedIn: "Hyderabad, Pakistan · UTC+5 · open to remote",
   builds: ["Laravel + React (Inertia)", "Django REST + React", "Flask + Next.js", "PHP + MySQL"],
   strongest: { java: "advanced", dsa: "advanced · 676 LeetCode solved", sql: "row locking, views, constraints" },
-  shipped2026: ["Baithak", "Karobar ERP", "OfflineShelf", "MarketClock", "HolidayOps", "Zovita+", "BookMyMovie", "GleanGrid", "Commerza"],
+  shipped2026: ["Daftar", "Baithak", "Karobar ERP", "OfflineShelf", "MarketClock", "HolidayOps", "Zovita+", "BookMyMovie", "GleanGrid", "Commerza"],
   learningNext: ["Advanced DSA", "Java", "Python"],
   motto: "Design, Sync, Energize.",
 };
@@ -57,14 +57,25 @@ const ahmer = {
 
 ## 02 — Selected work
 
-Nine platforms built solo in 2026. Every one has a case study and a narrated walkthrough on [ahmershah.dev/projects](https://ahmershah.dev/projects).
+Ten platforms built solo in 2026. Every one has a case study and a narrated walkthrough on [ahmershah.dev/projects](https://ahmershah.dev/projects).
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/daftar"><img src="assets/projects/daftar.webp" width="100%" alt="Daftar — Verifiable Archive of Official Holiday Notices — screenshot" /></a>
+<br>
+<b>01 · Daftar</b> — Verifiable Archive of Official Holiday Notices
+<br>
+<i>The official word, kept and verifiable.</i>
+<br>
+<code>Django 6.1</code> <code>HTMX</code> <code>PostgreSQL 18</code> <code>Redis</code> <code>ClamAV</code> <code>Tesseract OCR</code> <code>Docker</code>
+<br>
+<a href="https://ahmershah.dev/projects/daftar">Case study</a> · <a href="https://ahmershah.dev/projects/daftar/walkthrough-720.mp4">Video 1:20</a> · <a href="https://github.com/ahmershahdev/daftar">Source</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/baithak"><img src="assets/projects/baithak.webp" width="100%" alt="Baithak — Real-Time Team Chat with an Issue Tracker — screenshot" /></a>
 <br>
-<b>01 · Baithak</b> — Real-Time Team Chat with an Issue Tracker
+<b>02 · Baithak</b> — Real-Time Team Chat with an Issue Tracker
 <br>
 <i>Team chat and issue tracking in one place, in real time.</i>
 <br>
@@ -72,10 +83,12 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/baithak">Case study</a> · <a href="https://ahmershah.dev/projects/baithak/walkthrough-720.mp4">Video 1:20</a> · <a href="https://github.com/ahmershahdev/baithak">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/karobar-erp"><img src="assets/projects/karobar-erp.webp" width="100%" alt="Karobar ERP — Stock, Sales, Accounts and Payroll for Small Shops — screenshot" /></a>
 <br>
-<b>02 · Karobar ERP</b> — Stock, Sales, Accounts and Payroll for Small Shops
+<b>03 · Karobar ERP</b> — Stock, Sales, Accounts and Payroll for Small Shops
 <br>
 <i>Every rupee and every unit, in balance.</i>
 <br>
@@ -83,12 +96,10 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/karobar-erp">Case study</a> · <a href="https://ahmershah.dev/projects/karobar-erp/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/karobar-erp">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/offlineshelf"><img src="assets/projects/offlineshelf.webp" width="100%" alt="OfflineShelf — Wikipedia Reading Lists for Offline Use — screenshot" /></a>
 <br>
-<b>03 · OfflineShelf</b> — Wikipedia Reading Lists for Offline Use
+<b>04 · OfflineShelf</b> — Wikipedia Reading Lists for Offline Use
 <br>
 <i>Millions of articles. Choose the ones that matter.</i>
 <br>
@@ -96,10 +107,12 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/offlineshelf">Case study</a> · <a href="https://ahmershah.dev/projects/offlineshelf/walkthrough-720.mp4">Video 2:08</a> · <a href="https://github.com/ahmershahdev/offlineshelf">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/marketclock"><img src="assets/projects/marketclock.webp" width="100%" alt="MarketClock — Trading Days and Settlement Dates for 30 Exchanges — screenshot" /></a>
 <br>
-<b>04 · MarketClock</b> — Trading Days API
+<b>05 · MarketClock</b> — Trading Days API
 <br>
 <i>Every trading day, every settlement date.</i>
 <br>
@@ -107,12 +120,10 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/marketclock">Case study</a> · <a href="https://ahmershah.dev/projects/marketclock/walkthrough-720.mp4">Video 1:41</a> · <a href="https://github.com/ahmershahdev/marketclock">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/holidayops"><img src="assets/projects/holidayops.webp" width="100%" alt="HolidayOps — Working-Days API for 250 Countries — screenshot" /></a>
 <br>
-<b>05 · HolidayOps</b> — Working Days API
+<b>06 · HolidayOps</b> — Working Days API
 <br>
 <i>Every working day, in every country.</i>
 <br>
@@ -120,10 +131,12 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/holidayops">Case study</a> · <a href="https://ahmershah.dev/projects/holidayops/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/holidayops">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/zovita"><img src="assets/projects/zovita.webp" width="100%" alt="Zovita+ — Online Pharmacy Platform — screenshot" /></a>
 <br>
-<b>06 · Zovita+</b> — Online Pharmacy Platform
+<b>07 · Zovita+</b> — Online Pharmacy Platform
 <br>
 <i>Care, delivered with calm — a pharmacy that notices what you need.</i>
 <br>
@@ -131,12 +144,10 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/zovita">Case study</a> · <a href="https://ahmershah.dev/projects/zovita/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/zovita">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/bookmymovie"><img src="assets/projects/bookmymovie.webp" width="100%" alt="BookMyMovie — Cinema Ticketing Platform — screenshot" /></a>
 <br>
-<b>07 · BookMyMovie</b> — Cinema Ticketing Platform
+<b>08 · BookMyMovie</b> — Cinema Ticketing Platform
 <br>
 <i>Pick your seat, watch the trailer, and never share it with a stranger.</i>
 <br>
@@ -144,10 +155,12 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/bookmymovie">Case study</a> · <a href="https://ahmershah.dev/projects/bookmymovie/walkthrough-720.mp4">Video 1:27</a> · <a href="https://github.com/ahmershahdev/bookmymovie">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/gleangrid"><img src="assets/projects/gleangrid.webp" width="100%" alt="GleanGrid — Farmers-Market Pre-Orders · Aptech TechWiz 7 — screenshot" /></a>
 <br>
-<b>08 · GleanGrid</b> — Farmers Market Pre-Orders
+<b>09 · GleanGrid</b> — Farmers Market Pre-Orders
 <br>
 <i>Reserve this week’s harvest online, pay the farmer at the stall.</i>
 <br>
@@ -155,12 +168,10 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/gleangrid">Case study</a> · <a href="https://ahmershah.dev/projects/gleangrid/walkthrough-720.mp4">Video 1:37</a> · <a href="https://github.com/ahmershahdev/GleanGrid">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/commerza"><img src="assets/projects/commerza.webp" width="100%" alt="Commerza — Security-First E-commerce Engine — screenshot" /></a>
 <br>
-<b>09 · Commerza</b> — E-Commerce Store
+<b>10 · Commerza</b> — E-Commerce Store
 <br>
 <i>A security-first e-commerce engine, built without a framework.</i>
 <br>
@@ -168,7 +179,6 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 <br>
 <a href="https://ahmershah.dev/projects/commerza">Case study</a> · <a href="https://ahmershah.dev/projects/commerza/walkthrough-720.mp4">Video 1:08</a> · <a href="https://github.com/ahmershahdev/commerza">Source</a> · <a href="https://github.com/ahmershahdev/commerza/wiki">Wiki</a>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -189,11 +199,11 @@ Nine platforms built solo in 2026. Every one has a case study and a narrated wal
 |:---|:---|
 | **Languages** | HTML5 `6 verified` · CSS3 `7 verified` · JavaScript `8 verified` · PHP `3 verified` · Java `3 verified` · Python `2 verified` |
 | **Frameworks & UI** | Bootstrap `3 verified` · Tailwind CSS `8 shipped` · React `2 verified` · Laravel `3 shipped` |
-| **Backend & data** | Node.js `3 verified` · Express `2 verified` · MongoDB · MySQL `7 verified` · SQL Server `1 verified` · Django `3 shipped` |
+| **Backend & data** | Node.js `3 verified` · Express `2 verified` · MongoDB · MySQL `7 verified` · SQL Server `1 verified` · Django `4 shipped` |
 | **Fundamentals** | Data structures & algorithms `5 verified` · OOP `3 verified` |
 | **Platforms & tools** | Git `4 verified` · GitHub `3 verified` · Shopify · SEO `2 verified` |
-| **AI toolkit** | ChatGPT `1 verified` · Codex · Claude · Claude Code `2 shipped` · Gemini `1 verified` · DeepSeek |
-| **Also in the nine projects** | TypeScript · Flask · Django REST Framework · Django Channels · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
+| **AI toolkit** | ChatGPT `1 verified` · Codex · Claude · Claude Code `3 shipped` · Gemini `1 verified` · DeepSeek |
+| **Also in the ten projects** | TypeScript · Flask · Django REST Framework · Django Channels · PostgreSQL · HTMX · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
 
 ---
 

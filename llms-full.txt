@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-11-29
+Last updated: 2026-12-06
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -118,6 +118,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### Daftar — Verifiable Archive of Official Holiday Notices (2026)
+The official word, kept and verifiable.
+Daftar (an office, or a register) is an open archive of official holiday notices from Pakistan and the Gulf: cabinet and civil-service circulars, central-bank and stock-exchange notices that usually live as scattered PDFs and disappear within a year. Each notice is kept as the original file with its SHA-256 and a Wayback Machine snapshot, records who issued it and who it applies to, and is searchable in English, Urdu and Arabic. Anyone can check a PDF they were sent against the archive without uploading it.
+Built between 23 November and 6 December 2026 across 12 pull requests: Django 6.1 templates and HTMX on PostgreSQL and Redis, Django's tasks framework for Wayback snapshots and text extraction, ClamAV for uploads and Docker Compose for deployment. Notices are added from a link or an upload, fingerprinted, archived and parsed in a sandboxed child process, then published by a second person. Every change is a revision the database refuses to edit or delete. 324 tests at 100% coverage, 10 browser journeys in real Chrome, a smoke test on the production image behind TLS, and load and stress tests with simulated visitors, reviewers and an attacker.
+Role: Solo build — product, architecture, backend, search, security, design, translations, tests and docs. Stack: Python 3.14, Django 6.1, HTMX, PostgreSQL 18, Redis, ClamAV, pdfium, Tesseract OCR, WhiteNoise, Playwright, Locust, Docker, GitHub Actions. Security baseline: SHA-256 unique per document, Append-only revisions (DB trigger), Two-person publishing, Hash-chained audit log, SSRF-safe fetching, Sandboxed PDF parsing, ClamAV + content checks, Argon2id + reset codes, TOTP required for staff, Revocable sessions, Strict CSP with nonces, Encrypted contact details.
+Metrics: 324 tests, 100% covered · 3 languages, right to left · 0 errors in the load test · 12 pull requests.
+Highlights: Named by its contents: every document's SHA-256 is unique in the database, so the same circular can never become two notices and a retried upload finds the first one. A witness it doesn't control: each notice links a Wayback Machine snapshot of its source, and a notice without one says so on the desk. A history nobody can rewrite: revisions are append-only in the model and in a PostgreSQL trigger, and publishing needs a second person. Verify without uploading: the browser hashes the file with Web Crypto and only the fingerprint is looked up; one changed byte and it no longer matches.
+How it works: Arabic and Urdu write ي/ی, ك/ک and ه/ہ with different code points; one folding table drives a generated column (PostgreSQL translate()) and the query, so text typed on either keyboard matches. English uses full-text search with ranking; Urdu and Arabic use trigram word similarity on the folded text; results page with signed keyset cursors. Scores are cast from float4 to float8 before going into a cursor, because the rounded value re-admitted rows tied with the last one shown. Highlights are marked with private-use characters, the excerpt is escaped whole, and only then do they become <mark> tags, so notice text never reaches the page unescaped. Link fetching resolves DNS itself, refuses private and reserved addresses, connects to the checked IP, re-checks every redirect and ignores proxy variables; 30 regression tests cover encoded IPs, IPv6, cloud metadata and DNS rebinding. PDF text and Tesseract OCR run in a child process with timeout, memory, CPU and file-size limits and an environment holding no database URL, secret key or API key. Uploads pass a size limit, extension allow-list, magic bytes, a PDF active-content scan, image verification and ClamAV before anything is stored. Edits take select_for_update and check a version number, so a stale form gets an error instead of overwriting; live corrections need a publisher and a public note. The security audit log is append-only and hash-chained; manage.py verify_audit_log recomputes the chain. Strict CSP with per-request nonces and strict-dynamic, no inline styles, HTMX tokens sent as a header, and an HttpOnly __Host- cookie in production. Every page in Urdu and Arabic, right to left with logical CSS properties; Urdu set in Noto Nastaliq; hreflang alternates and DigitalDocument structured data on each notice. Load test on the production image: 20 simulated people, 1,643 requests, 0 errors, median 69 ms; a ramp to 300 people never errored and showed one 1.5-CPU container is comfortable to about 40.
+Links: Source on GitHub: https://github.com/ahmershahdev/daftar; Case study · Building Daftar: https://ahmershah.dev/blogs/daftar-case-study-verifiable-archive-of-official-notices; Article · A link is not a record: https://ahmershah.dev/blogs/a-link-is-not-a-record
 
 ### Baithak — Real-Time Team Chat with an Issue Tracker (2026)
 Team chat and issue tracking in one place, in real time.
@@ -392,6 +402,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 24. [The Shop That Ran on a Notebook](https://ahmershah.dev/blogs/the-shop-that-ran-on-a-notebook)
 25. [Baithak: Building Real-Time Team Chat with an Issue Tracker](https://ahmershah.dev/blogs/baithak-case-study-real-time-team-chat)
 26. [The Socket Is Not the Source of Truth](https://ahmershah.dev/blogs/the-socket-is-not-the-source-of-truth)
+27. [Daftar: Building an Archive of Official Notices You Can Verify](https://ahmershah.dev/blogs/daftar-case-study-verifiable-archive-of-official-notices)
+28. [A Link Is Not a Record](https://ahmershah.dev/blogs/a-link-is-not-a-record)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -410,8 +422,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (65)
+## All articles (67)
 
+- 2026-12-06 — [A Link Is Not a Record](https://ahmershah.dev/blogs/a-link-is-not-a-record) — Official notices move and vanish. Five habits from building Daftar for a record anyone can check: bytes, hashes, a witness and a history you can't rewrite. (tags: daftar, security, postgresql, django, data-integrity, backend, engineering-logs; 5 min)
+- 2026-12-06 — [Daftar: Building an Archive of Official Notices You Can Verify](https://ahmershah.dev/blogs/daftar-case-study-verifiable-archive-of-official-notices) — How I built Daftar solo with Django, PostgreSQL and HTMX: notices kept with SHA-256 and Wayback proof, searchable in three languages, 100% tested. (tags: daftar, case-study, django, postgresql, htmx, security, i18n, system-design; 10 min)
 - 2026-11-29 — [The Socket Is Not the Source of Truth](https://ahmershah.dev/blogs/the-socket-is-not-the-source-of-truth) — Real-time apps break when the WebSocket is trusted. What building Baithak taught me about saving first, numbering changes and catching up. (tags: baithak, websockets, real-time, django, distributed-systems, backend, engineering-logs; 5 min)
 - 2026-11-29 — [Baithak: Building Real-Time Team Chat with an Issue Tracker](https://ahmershah.dev/blogs/baithak-case-study-real-time-team-chat) — How I built Baithak solo with Django Channels, React and MySQL: chat, threads, files, search and issues, 100% backend coverage and a 15-user swarm. (tags: baithak, case-study, django, websockets, react, mysql, security, system-design; 10 min)
 - 2026-11-13 — [The Shop That Ran on a Notebook](https://ahmershah.dev/blogs/the-shop-that-ran-on-a-notebook) — What a shop's notebook really holds, why a 500-year-old bookkeeping idea still works, and what building software for small shops taught me. (tags: karobar-erp, small-business, accounting, urdu, software-design, open-source, engineering-logs; 8 min)
