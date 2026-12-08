@@ -11,7 +11,7 @@
 ## Core pages
 
 - [Home](https://ahmershah.dev/): hero, about, education, certificates, skills, projects, experience, services, testimonials, contact.
-- [Blog — Engineering Logs](https://ahmershah.dev/blogs): 73 articles on software, AI and development. [RSS](https://ahmershah.dev/blogs/rss.xml). Every article is also available as plain Markdown at https://ahmershah.dev/blogs/<slug>/markdown.
+- [Blog — Engineering Logs](https://ahmershah.dev/blogs): 75 articles on software, AI and development. [RSS](https://ahmershah.dev/blogs/rss.xml). Every article is also available as plain Markdown at https://ahmershah.dev/blogs/<slug>/markdown.
   New articles are published on ahmershah.dev first; DEV, Medium, Hashnode, CoderLegion and AWS Builder Center carry copies with a canonical link back. Older articles first appeared on DEV, Medium or Hashnode, and their pages here name and link that original.
 - [Google knowledge panel](https://share.google/PzrJo1B8KbhAWnwvb): claimed by Syed Ahmer Shah.
 - [Full context for LLMs](https://ahmershah.dev/llms-full.txt): expanded profile, every skill, service, certificate, review and article.
@@ -33,6 +33,7 @@
 
 ## Flagship projects
 
+- Holiday Atlas — Public Holidays and Working Days (2026): See who has a holiday, then find when you can work together. Holiday Atlas maps nationwide public holidays by date, compares country calendars, and finds shared working hours across country, regional and exchange calendars. Annual downloads, subscription feeds and a versioned API share the same bundled data. Repo: https://github.com/ahmershahdev/holiday-atlas. Case study: https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage. Page: https://ahmershah.dev/projects/holiday-atlas
 - CalendarGate — Holiday-Aware Rollout Freezes for Kubernetes (2026): Rollouts that respect the calendar. CalendarGate is a Kubernetes operator that stops rollouts when they shouldn't happen: on public holidays, during market closures and outside a team's working hours. A cluster-scoped ChangeFreeze policy selects workloads by namespace and label. A validating admission webhook rejects pod-template changes to matching Deployments, StatefulSets and DaemonSets and says why, and a reconciler can pause Deployment and StatefulSet replicas for the length of a freeze and restore them afterwards. Country and market calendars come from HolidayOps. Repo: https://github.com/ahmershahdev/calendargate. Case study: https://ahmershah.dev/blogs/calendargate-case-study-holiday-aware-rollout-freezes-for-kubernetes. Page: https://ahmershah.dev/projects/calendargate
 - SighashLab — A Bitcoin Protocol Workbench in Rust (2026): See exactly what a Bitcoin signature signs. SighashLab is a local workbench for the Bitcoin protocol. It decodes raw transactions and blocks, calculates legacy, SegWit v0 (BIP 143) and Taproot key path (BIP 341) signature hashes, shows the exact preimage and which bytes of the transaction each sighash mode commits to, verifies standard P2PKH, P2WPKH and P2TR spends, and simulates child-pays-for-parent block templates. Every result is checked against Bitcoin Core. Repo: https://github.com/ahmershahdev/sighashlab. Case study: https://ahmershah.dev/blogs/sighashlab-case-study-bitcoin-protocol-workbench-in-rust. Page: https://ahmershah.dev/projects/sighashlab
 - PO Review Studio — Translation Review for gettext Files (2026): Catch the translation mistakes a reviewer's eye slides past. PO Review Studio is a desktop tool for reviewing gettext .po translation files. It finds what a reviewer can't see by reading: a placeholder that went missing, an empty plural form, an invisible right-to-left mark the source never had, an Arabic letter typed into Urdu text, or a glossary term translated the wrong way. Letters and direction marks are fixed in one step, entries you didn't touch are saved byte for byte, and the same checks run on the command line for CI. Repo: https://github.com/ahmershahdev/po-review-studio. Case study: https://ahmershah.dev/blogs/po-review-studio-case-study-reviewing-translations-before-they-ship. Page: https://ahmershah.dev/projects/po-review-studio
@@ -108,12 +109,14 @@
 
 ## Blog series
 
-- [The Engineering Logs](https://ahmershah.dev/blogs/series/engineering-logs): 35 parts. Architecture, debugging, databases and the calls behind each build: my series on what shipping real software actually teaches you.
+- [The Engineering Logs](https://ahmershah.dev/blogs/series/engineering-logs): 37 parts. Architecture, debugging, databases and the calls behind each build: my series on what shipping real software actually teaches you.
 - [AI vs Reality](https://ahmershah.dev/blogs/series/ai-vs-reality): 6 parts. I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
 - [Battle of BackFront](https://ahmershah.dev/blogs/series/battle-of-backfront): 5 parts. PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on speed, upkeep and where each one actually fits.
 
-## Articles (73, newest first)
+## Articles (75, newest first)
 
+- [When a Holiday Calendar Is Missing](https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing): How to tell a date with no listed holidays from a missing or partial calendar, using a real Holiday Atlas API request.
+- [Holiday Atlas: From a Globe to a Working Calendar](https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage): How Holiday Atlas uses reviewed snapshots, working-day estimates and WebGL browser tests to make holiday coverage visible.
 - [The Hour That Happens Twice](https://ahmershah.dev/blogs/the-hour-that-happens-twice): Daylight saving breaks deployment windows: a 02:30 that never happens, a 01:30 that happens twice, a date that returns. How to get them right.
 - [CalendarGate: Holiday-Aware Rollout Freezes for Kubernetes](https://ahmershah.dev/blogs/calendargate-case-study-holiday-aware-rollout-freezes-for-kubernetes): A Go operator that blocks Kubernetes rollouts on holidays and after hours, pauses replicas in a freeze and is tested end to end on kind in CI.
 - [What Your Bitcoin Signature Actually Signs](https://ahmershah.dev/blogs/what-your-bitcoin-signature-actually-signs): One byte decides which parts of a Bitcoin transaction a signature covers. Sighash types, the SINGLE bug that signs 1, and how Taproot fixed it.

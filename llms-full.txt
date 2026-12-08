@@ -76,7 +76,7 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 
 ### AI Toolkit — Models I build and think with.
 - ChatGPT: Daily pair-programmer for planning and debugging. Certified by: AI Fundamentals Certification.
-- Codex: Coding agent for well-specified builds held to tests; CalendarGate ran on GPT-6.2 Sol at medium effort.
+- Codex: Coding agent for implementation and test-backed verification.
 - Claude: Long-context reasoning, reviews and writing.
 - Claude Code: Terminal agent — automating development tasks.
 - Gemini: Multimodal research and second opinions. Certified by: AI Fundamentals Certification.
@@ -118,6 +118,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### Holiday Atlas — Public Holidays and Working Days (2026)
+See who has a holiday, then find when you can work together.
+Holiday Atlas maps nationwide public holidays by date, compares country calendars, and finds shared working hours across country, regional and exchange calendars. Annual downloads, subscription feeds and a versioned API share the same bundled data.
+A globe makes it easy to see where a date is observed. Planning needs another layer: local weekends, time zones, early closes, and a way to tell when the data has gaps. I built the tools around the same reviewed snapshots so the map, planner and exports can show the same evidence.
+Role: Design, engineering and verification, with Codex (GPT-6.2 Sol, high effort). Stack: Next.js, React, TypeScript, Three.js, Python, Playwright, GitHub Actions. Security baseline: Server-side optional API credentials, Signed calendar release webhooks, Validated API date ranges.
+Metrics: 249 countries and territories listed · 245 with holiday entries per year · 6 bundled years, 2025–2030 · 18 automated data, smoke and browser tests.
+Highlights: Explore a date on a 3D globe, focus a country, or use the list and searchable directory. Compare two countries using bundled holidays and weekend defaults, or plan UTC overlap across up to eight calendars. Follow calendar updates in the browser or subscribe via iCalendar. Reviewed releases record additions, removals and changes. Partial and missing coverage is visible. Sri Lanka’s 2028–2030 fixed dates are estimates, and four directory entries have no nationwide calendar.
+How it works: Python generates the nationwide, regional and exchange snapshots. The weekly candidate retains published years and targets four years beyond the current UTC year. The release check verifies the snapshot fingerprint and compares event-level changes and coverage against the base branch. The events API distinguishes unavailable years from partial years. The planner withholds affected overlap when it cannot establish the working window. Five Chromium tests run against a production build and exercise WebGL controls, date sharing, mobile directory filters, saved calendars and planner submission.
+Links: Source on GitHub: https://github.com/ahmershahdev/holiday-atlas; Case study · Building Holiday Atlas: https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage; Article · When a Holiday Calendar Is Missing: https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing
 
 ### CalendarGate — Holiday-Aware Rollout Freezes for Kubernetes (2026)
 Rollouts that respect the calendar.
@@ -421,25 +431,27 @@ Architecture, debugging, databases and the calls behind each build: my series on
 14. [Inside the Database Stack](https://ahmershah.dev/blogs/inside-the-database-stack)
 15. [HolidayOps: Building a Working Days API for 250 Countries](https://ahmershah.dev/blogs/holidayops-case-study-working-days-api)
 16. [The Weekend Is Not a Constant](https://ahmershah.dev/blogs/the-weekend-is-not-a-constant)
-17. [MarketClock: A Trading Calendar That Shows Its Work](https://ahmershah.dev/blogs/marketclock-case-study-trading-days-settlement)
 17. [Cybersecurity Trends: Protecting Data in the Digital Age](https://ahmershah.dev/blogs/cybersecurity-trends-protecting-data-in-the-digital-age)
-18. [The Day the Money Moves](https://ahmershah.dev/blogs/the-day-the-money-moves)
-19. [AIT: Building a University Admissions Portal From Scratch](https://ahmershah.dev/blogs/ait-case-study-university-admissions-portal)
-20. [I Invented 14 People to Break My University Website](https://ahmershah.dev/blogs/i-invented-14-people-to-break-my-university-website)
-21. [OfflineShelf: Choosing Which Wikipedia Goes Offline](https://ahmershah.dev/blogs/offlineshelf-case-study-wikipedia-reading-lists-offline)
-22. [A Library That Fits on a USB Stick](https://ahmershah.dev/blogs/a-library-that-fits-on-a-usb-stick)
-23. [Karobar ERP: Books That Balance for the Corner Shop](https://ahmershah.dev/blogs/karobar-erp-case-study-erp-for-small-shops)
-24. [The Shop That Ran on a Notebook](https://ahmershah.dev/blogs/the-shop-that-ran-on-a-notebook)
-25. [Baithak: Building Real-Time Team Chat with an Issue Tracker](https://ahmershah.dev/blogs/baithak-case-study-real-time-team-chat)
-26. [The Socket Is Not the Source of Truth](https://ahmershah.dev/blogs/the-socket-is-not-the-source-of-truth)
-27. [Daftar: Building an Archive of Official Notices You Can Verify](https://ahmershah.dev/blogs/daftar-case-study-verifiable-archive-of-official-notices)
-28. [A Link Is Not a Record](https://ahmershah.dev/blogs/a-link-is-not-a-record)
-29. [PO Review Studio: Reviewing Translations Before They Ship](https://ahmershah.dev/blogs/po-review-studio-case-study-reviewing-translations-before-they-ship)
-30. [The Letter That Looks Right](https://ahmershah.dev/blogs/the-letter-that-looks-right)
-31. [SighashLab: A Bitcoin Protocol Workbench in Rust](https://ahmershah.dev/blogs/sighashlab-case-study-bitcoin-protocol-workbench-in-rust)
-32. [What Your Bitcoin Signature Actually Signs](https://ahmershah.dev/blogs/what-your-bitcoin-signature-actually-signs)
-33. [CalendarGate: Holiday-Aware Rollout Freezes for Kubernetes](https://ahmershah.dev/blogs/calendargate-case-study-holiday-aware-rollout-freezes-for-kubernetes)
-34. [The Hour That Happens Twice](https://ahmershah.dev/blogs/the-hour-that-happens-twice)
+18. [MarketClock: A Trading Calendar That Shows Its Work](https://ahmershah.dev/blogs/marketclock-case-study-trading-days-settlement)
+19. [The Day the Money Moves](https://ahmershah.dev/blogs/the-day-the-money-moves)
+20. [AIT: Building a University Admissions Portal From Scratch](https://ahmershah.dev/blogs/ait-case-study-university-admissions-portal)
+21. [I Invented 14 People to Break My University Website](https://ahmershah.dev/blogs/i-invented-14-people-to-break-my-university-website)
+22. [OfflineShelf: Choosing Which Wikipedia Goes Offline](https://ahmershah.dev/blogs/offlineshelf-case-study-wikipedia-reading-lists-offline)
+23. [A Library That Fits on a USB Stick](https://ahmershah.dev/blogs/a-library-that-fits-on-a-usb-stick)
+24. [Karobar ERP: Books That Balance for the Corner Shop](https://ahmershah.dev/blogs/karobar-erp-case-study-erp-for-small-shops)
+25. [The Shop That Ran on a Notebook](https://ahmershah.dev/blogs/the-shop-that-ran-on-a-notebook)
+26. [Baithak: Building Real-Time Team Chat with an Issue Tracker](https://ahmershah.dev/blogs/baithak-case-study-real-time-team-chat)
+27. [The Socket Is Not the Source of Truth](https://ahmershah.dev/blogs/the-socket-is-not-the-source-of-truth)
+28. [Daftar: Building an Archive of Official Notices You Can Verify](https://ahmershah.dev/blogs/daftar-case-study-verifiable-archive-of-official-notices)
+29. [A Link Is Not a Record](https://ahmershah.dev/blogs/a-link-is-not-a-record)
+30. [PO Review Studio: Reviewing Translations Before They Ship](https://ahmershah.dev/blogs/po-review-studio-case-study-reviewing-translations-before-they-ship)
+31. [The Letter That Looks Right](https://ahmershah.dev/blogs/the-letter-that-looks-right)
+32. [SighashLab: A Bitcoin Protocol Workbench in Rust](https://ahmershah.dev/blogs/sighashlab-case-study-bitcoin-protocol-workbench-in-rust)
+33. [What Your Bitcoin Signature Actually Signs](https://ahmershah.dev/blogs/what-your-bitcoin-signature-actually-signs)
+34. [CalendarGate: Holiday-Aware Rollout Freezes for Kubernetes](https://ahmershah.dev/blogs/calendargate-case-study-holiday-aware-rollout-freezes-for-kubernetes)
+35. [The Hour That Happens Twice](https://ahmershah.dev/blogs/the-hour-that-happens-twice)
+36. [Holiday Atlas: From a Globe to a Working Calendar](https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage)
+37. [When a Holiday Calendar Is Missing](https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -458,8 +470,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (73)
+## All articles (75)
 
+- 2026-12-08 — [When a Holiday Calendar Is Missing](https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing) — How to tell a date with no listed holidays from a missing or partial calendar, using a real Holiday Atlas API request. (tags: holiday-atlas, api-design, data-engineering, calendars, open-source; 2 min)
+- 2026-12-08 — [Holiday Atlas: From a Globe to a Working Calendar](https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage) — How Holiday Atlas uses reviewed snapshots, working-day estimates and WebGL browser tests to make holiday coverage visible. (tags: holiday-atlas, case-study, nextjs, data-engineering, playwright, open-source; 3 min)
 - 2026-12-08 — [The Hour That Happens Twice](https://ahmershah.dev/blogs/the-hour-that-happens-twice) — Daylight saving breaks deployment windows: a 02:30 that never happens, a 01:30 that happens twice, a date that returns. How to get them right. (tags: calendargate, time-zones, go, kubernetes, testing, engineering-logs; 6 min)
 - 2026-12-08 — [CalendarGate: Holiday-Aware Rollout Freezes for Kubernetes](https://ahmershah.dev/blogs/calendargate-case-study-holiday-aware-rollout-freezes-for-kubernetes) — A Go operator that blocks Kubernetes rollouts on holidays and after hours, pauses replicas in a freeze and is tested end to end on kind in CI. (tags: calendargate, case-study, kubernetes, go, operators, devops, testing, open-source; 10 min)
 - 2026-12-07 — [What Your Bitcoin Signature Actually Signs](https://ahmershah.dev/blogs/what-your-bitcoin-signature-actually-signs) — One byte decides which parts of a Bitcoin transaction a signature covers. Sighash types, the SINGLE bug that signs 1, and how Taproot fixed it. (tags: sighashlab, bitcoin, cryptography, taproot, rust, engineering-logs; 6 min)
