@@ -119,11 +119,21 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 
 ## Projects
 
+### Headlamp OpenTelemetry Plugin — Kubernetes Telemetry Troubleshooting (2026)
+Follow a workload’s telemetry configuration from injection to collector.
+A Headlamp plugin for inspecting OpenTelemetry Operator resources. It connects injection evidence, configured OTLP destinations, Kubernetes Services and EndpointSlices, and collector pipelines in one troubleshooting flow.
+A Ready pod can still point telemetry at an unavailable port or an empty Service. I built a path that shows what each Kubernetes object can establish, including when missing permission or runtime configuration leaves a question open.
+Role: Designed and built the plugin, diagnostic rules, read-only demo and release workflow.. Stack: TypeScript, React, Headlamp, Kubernetes, OpenTelemetry, Playwright, kind, GitHub Actions. Security baseline: Headlamp’s existing Kubernetes permissions, Read-only demo RBAC and expiring token, SHA-256 verified release archive.
+Metrics: 44 automated tests in the v0.3.0 release · 15 browser journey executions passed · 3 reproducible incident fixtures.
+Highlights: Filter Cluster health by cluster, namespace and issue, then open a shareable workload path. Compare configured traces, metrics and logs destinations, with the configuration source and ready Service backends. Inspect collector pipelines, readiness, configuration warnings, Operator events and target allocators. Reproduce a wrong port, missing injection and a Service with no ready backends in the read-only kind demo.
+How it works: TypeScript models separate configuration parsing, instrumentation mapping, OTLP precedence, and Service checks from the Headlamp React views. The health view distinguishes missing resources from reads the current Kubernetes identity cannot perform. The release workflow exercises five browser journeys in each of three fresh contexts using a restricted Kubernetes identity.
+Links: Install on Artifact Hub: https://artifacthub.io/packages/headlamp/headlamp-otel-plugin/headlamp-otel-plugin; Source on GitHub: https://github.com/ahmershahdev/headlamp-otel-plugin; Case study · Building a read-only OpenTelemetry debugger: https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study; Article · When an OpenTelemetry Collector Service has no ready backends: https://ahmershah.dev/blogs/otlp-service-with-no-ready-backends
+
 ### Holiday Atlas — Public Holidays and Working Days (2026)
 See who has a holiday, then find when you can work together.
 Holiday Atlas maps nationwide public holidays by date, compares country calendars, and finds shared working hours across country, regional and exchange calendars. Annual downloads, subscription feeds and a versioned API share the same bundled data.
 A globe makes it easy to see where a date is observed. Planning needs another layer: local weekends, time zones, early closes, and a way to tell when the data has gaps. I built the tools around the same reviewed snapshots so the map, planner and exports can show the same evidence.
-Role: Design, engineering and verification, with Codex (GPT-6.2 Sol, high effort). Stack: Next.js, React, TypeScript, Three.js, Python, Playwright, GitHub Actions. Security baseline: Server-side optional API credentials, Signed calendar release webhooks, Validated API date ranges.
+Role: Independent full-stack developer. Designed the holiday explorer, built the globe, planner and API, and maintained the calendar data releases and browser tests.. Stack: Next.js, React, TypeScript, Three.js, Python, Playwright, GitHub Actions. Security baseline: Server-side optional API credentials, Signed calendar release webhooks, Validated API date ranges.
 Metrics: 249 countries and territories listed · 245 with holiday entries per year · 6 bundled years, 2025–2030 · 18 automated data, smoke and browser tests.
 Highlights: Explore a date on a 3D globe, focus a country, or use the list and searchable directory. Compare two countries using bundled holidays and weekend defaults, or plan UTC overlap across up to eight calendars. Follow calendar updates in the browser or subscribe via iCalendar. Reviewed releases record additions, removals and changes. Partial and missing coverage is visible. Sri Lanka’s 2028–2030 fixed dates are estimates, and four directory entries have no nationwide calendar.
 How it works: Python generates the nationwide, regional and exchange snapshots. The weekly candidate retains published years and targets four years beyond the current UTC year. The release check verifies the snapshot fingerprint and compares event-level changes and coverage against the base branch. The events API distinguishes unavailable years from partial years. The planner withholds affected overlap when it cannot establish the working window. Five Chromium tests run against a production build and exercise WebGL controls, date sharing, mobile directory filters, saved calendars and planner submission.
@@ -353,6 +363,7 @@ Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study ·
 - Instagram (@ahmershahdev): https://instagram.com/ahmershahdev
 - TikTok (@ahmershahdev): https://tiktok.com/@ahmershahdev
 - YouTube (@ahmershahdev): https://youtube.com/@ahmershahdev
+- Internet Archive (@syed_ahmer_shah): https://archive.org/details/@syed_ahmer_shah
 - Facebook (ahmershahdev): https://www.facebook.com/ahmershahdev — Page
 - X (@ahmershahdev): https://x.com/ahmershahdev
 - Bluesky (@bluesky.ahmershah.dev): https://bsky.app/profile/bluesky.ahmershah.dev
@@ -452,6 +463,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 35. [The Hour That Happens Twice](https://ahmershah.dev/blogs/the-hour-that-happens-twice)
 36. [Holiday Atlas: From a Globe to a Working Calendar](https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage)
 37. [When a Holiday Calendar Is Missing](https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing)
+38. [Building a Read-Only OpenTelemetry Debugger for Headlamp](https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study)
+39. [When an OpenTelemetry Collector Service Has No Ready Backends](https://ahmershah.dev/blogs/otlp-service-with-no-ready-backends)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -470,8 +483,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (75)
+## All articles (77)
 
+- 2026-12-08 — [Building a Read-Only OpenTelemetry Debugger for Headlamp](https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study) — The design and verification behind a read-only Headlamp plugin for diagnosing OpenTelemetry configuration on Kubernetes. (tags: case-study, kubernetes, opentelemetry, typescript, react, playwright, open-source; 3 min)
+- 2026-12-08 — [When an OpenTelemetry Collector Service Has No Ready Backends](https://ahmershah.dev/blogs/otlp-service-with-no-ready-backends) — Follow a real kind demo from OpenTelemetry injection to the configured OTLP signal, Service port and ready EndpointSlice backends. (tags: kubernetes, opentelemetry, otlp, observability, troubleshooting; 2 min)
 - 2026-12-08 — [When a Holiday Calendar Is Missing](https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing) — How to tell a date with no listed holidays from a missing or partial calendar, using a real Holiday Atlas API request. (tags: holiday-atlas, api-design, data-engineering, calendars, open-source; 2 min)
 - 2026-12-08 — [Holiday Atlas: From a Globe to a Working Calendar](https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage) — How Holiday Atlas uses reviewed snapshots, working-day estimates and WebGL browser tests to make holiday coverage visible. (tags: holiday-atlas, case-study, nextjs, data-engineering, playwright, open-source; 3 min)
 - 2026-12-08 — [The Hour That Happens Twice](https://ahmershah.dev/blogs/the-hour-that-happens-twice) — Daylight saving breaks deployment windows: a 02:30 that never happens, a 01:30 that happens twice, a date that returns. How to get them right. (tags: calendargate, time-zones, go, kubernetes, testing, engineering-logs; 6 min)
