@@ -23,6 +23,13 @@ commit: the typing line, the intro sentence, the badge row (platforms, certifica
 Selected work section, the banner's `<desc>`, both llms files, and the matching wiki pages
 (`ahmershahdev.wiki.git`: Home, Projects, Certifications, Skills, Contact).
 
+This applies to every agent that adds a project (Codex, ChatGPT, Claude) and to manual edits. A project is added on
+the portfolio first, where its chat assistant answers, skills and README are required too; then, from the portfolio repo,
+`npm run check:projects -- --profile ../ahmershahdev` must pass. It checks this README's card order, the badge,
+the intro count, `assets/projects/<slug>.webp` and the banner `<desc>` against `projects.ts`. Also: the Stack table's
+"Also in the N projects" row and AI toolkit counts, SECURITY.md's archived list when the repo is archived, both llms
+files copied from the freshly built site, and the profile wiki's Home, Projects (with Video links) and Skills pages.
+
 ## Rules
 
 - Selected work is a two-column HTML `<table>`, one card per project in portfolio order: screenshot (links to the
@@ -36,8 +43,8 @@ Selected work section, the banner's `<desc>`, both llms files, and the matching 
 
 ## Status
 
-Last updated: 2026-12-08. CalendarGate added as project 01 (Go and Kubebuilder Kubernetes operator for holiday-aware rollout freezes, built with Codex on GPT-6.2 Sol at medium effort; case study, article and a 1:33 walkthrough; Codex now shows 2 shipped). SighashLab added before it (Rust and React Bitcoin protocol workbench built with Codex; case study, article and a 1:22 walkthrough; Codex now shows 1 shipped). PO Review Studio added before it (Qt 6 and KDE desktop tool for reviewing .po translations; case study, article and a 1:20 walkthrough); README counts say projects, not platforms. Daftar added before it (verifiable archive of official holiday notices; case study, article and a 1:20 walkthrough). 29 certificates (HackerRank and DataCamp added; none that expire, no Credly badges); Stack table shows proof (verified certificates or case studies), not self-rated dots. Project subtitles and stacks match projects.ts; Google Play developer page in Career and Contact. Thirteen projects: CalendarGate, SighashLab, PO Review Studio, Daftar, Baithak, Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
-Commerza (all 2026). 29 certificates, LeetCode 676 solved, 73 articles, Zovita+ 211 tests. Wiki
+Last updated: 2026-12-09. SignetVault added as project 01 (Rust and BDK 2-of-3 multisig coordinator for Bitcoin signet, built with Codex on GPT-6.2 Sol at high effort; case study, "A PSBT is a claim, not a fact" article and a 1:33 walkthrough; Codex now shows 5 shipped; archived, so listed in SECURITY.md). Headlamp OpenTelemetry Plugin and Holiday Atlas were added before it. CalendarGate added as project 01 (Go and Kubebuilder Kubernetes operator for holiday-aware rollout freezes, built with Codex on GPT-6.2 Sol at medium effort; case study, article and a 1:33 walkthrough; Codex now shows 2 shipped). SighashLab added before it (Rust and React Bitcoin protocol workbench built with Codex; case study, article and a 1:22 walkthrough; Codex now shows 1 shipped). PO Review Studio added before it (Qt 6 and KDE desktop tool for reviewing .po translations; case study, article and a 1:20 walkthrough); README counts say projects, not platforms. Daftar added before it (verifiable archive of official holiday notices; case study, article and a 1:20 walkthrough). 29 certificates (HackerRank and DataCamp added; none that expire, no Credly badges); Stack table shows proof (verified certificates or case studies), not self-rated dots. Project subtitles and stacks match projects.ts; Google Play developer page in Career and Contact. Sixteen projects: SignetVault, Headlamp OpenTelemetry Plugin, Holiday Atlas, CalendarGate, SighashLab, PO Review Studio, Daftar, Baithak, Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
+Commerza (all 2026). 29 certificates, LeetCode 676 solved, 79 articles, Zovita+ 211 tests. Wiki
 enabled as a short reference mirror of the README. No releases or tags: this is a profile page, not
 software. `master` is protected by the "Protect master" ruleset (no deletion, no force push).
 CONTRIBUTING.md and SECURITY.md cover corrections and reports.
