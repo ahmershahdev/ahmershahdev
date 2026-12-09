@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -43,9 +43,9 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 ## Skills (with the certificates that back them)
 
 ### Languages — What the code is written in.
-- HTML5: Semantic, accessible, SEO-ready markup — the base of every project. Certified by: Full Stack Web Development, Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Microsoft Full-Stack Developer, Fullstack Development, Become a Software Developer, Frontend Developer (React) Certificate.
+- HTML5: Semantic, accessible, SEO-ready markup — the base of every project. Certified by: Full Stack Web Development, Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Microsoft Full-Stack Developer, Fullstack Development, Become a Software Developer.
 - CSS3: Layouts, motion and theming written by hand, not just utilities. Certified by: Full Stack Web Development, Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Fullstack Development, Become a Software Developer, Frontend Developer (React) Certificate, CSS (Basic) Certificate.
-- JavaScript: ES6+, DOM, async — storefront logic, interactions, tooling. Certified by: Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Fullstack Development, Become a Software Developer, Succeeding in Web Development: Full Stack & Front End, JavaScript (Intermediate) Certificate, Frontend Developer (React) Certificate, JavaScript (Basic) Certificate.
+- JavaScript: ES6+, DOM, async — storefront logic, interactions, tooling. Certified by: Full Stack Web Development, Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Microsoft Full-Stack Developer, Fullstack Development, Become a Software Developer, Succeeding in Web Development: Full Stack & Front End, JavaScript (Intermediate) Certificate, Frontend Developer (React) Certificate, JavaScript (Basic) Certificate.
 - PHP: Primary backend language — Commerza is 89 hand-written PHP files. Certified by: Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Succeeding in Web Development: Full Stack & Front End.
 - Java: Core Java, collections and OOP — the language behind the DSA practice. Certified by: Amazon Junior Software Developer, Become a Software Developer, Java (Basic) Certificate.
 - Python: Scripting, automation and the IBM DevOps track. Certified by: IBM DevOps and Software Engineering, Python (Basic) Certificate.
@@ -57,7 +57,7 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 - Laravel: MVC, Eloquent, queues and Inertia — Zovita+, GleanGrid and BookMyMovie run on Laravel 12.
 
 ### Backend & Data — Servers, APIs, databases.
-- Node.js: The N in MERN — servers, scripts and build tooling. Certified by: REST API (Intermediate) Certificate, Node.js (Intermediate) Certificate, Node (Basic) Certificate.
+- Node.js: The N in MERN — servers, scripts and build tooling. Certified by: Node.js (Intermediate) Certificate, Node (Basic) Certificate.
 - Express: REST APIs, middleware, auth flows. Certified by: Software Engineer Certificate, REST API (Intermediate) Certificate.
 - MongoDB: Document modelling and aggregation for MERN apps.
 - MySQL: Schema design, transactions, row-locking — Commerza's data layer. Certified by: Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Learning SQL Programming, SQL (Advanced) Certificate, Software Engineer Certificate, SQL (Intermediate) Certificate, SQL (Basic) Certificate.
@@ -66,7 +66,7 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 
 ### Fundamentals — The thinking underneath.
 - Data Structures & Algorithms: Complexity, trees, graphs, DP — 676 LeetCode problems solved (111 hard) and HackerRank certified. Certified by: Amazon Junior Software Developer, Software Engineer Intern Certificate, Software Engineer Certificate, Problem Solving (Intermediate) Certificate, Problem Solving (Basic) Certificate.
-- OOP: Encapsulation, inheritance, polymorphism — applied in Java, PHP and JS. Certified by: Amazon Junior Software Developer, Become a Software Developer, Java (Basic) Certificate.
+- OOP: Encapsulation, inheritance, polymorphism — applied in Java, PHP and JS. Certified by: Amazon Junior Software Developer, Become a Software Developer, Java (Basic) Certificate, Python (Basic) Certificate.
 
 ### Platforms & Tools — Shipping and selling.
 - Git: Branching, rebasing, disciplined history (learned the hard way). Certified by: Amazon Junior Software Developer, IBM DevOps and Software Engineering, Fullstack Development, Software Engineer Intern Certificate.
@@ -123,7 +123,7 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 Follow a workload’s telemetry configuration from injection to collector.
 A Headlamp plugin for inspecting OpenTelemetry Operator resources. It connects injection evidence, configured OTLP destinations, Kubernetes Services and EndpointSlices, and collector pipelines in one troubleshooting flow.
 A Ready pod can still point telemetry at an unavailable port or an empty Service. I built a path that shows what each Kubernetes object can establish, including when missing permission or runtime configuration leaves a question open.
-Role: Designed and built the plugin, diagnostic rules, read-only demo and release workflow.. Stack: TypeScript, React, Headlamp, Kubernetes, OpenTelemetry, Playwright, kind, GitHub Actions. Security baseline: Headlamp’s existing Kubernetes permissions, Read-only demo RBAC and expiring token, SHA-256 verified release archive.
+Role: Solo build — Headlamp plugin, diagnostic rules, read-only kind demo, browser tests and release workflow. Stack: TypeScript, React, Headlamp, Kubernetes, OpenTelemetry, Playwright, kind, GitHub Actions. Security baseline: Headlamp’s existing Kubernetes permissions, Read-only demo RBAC and expiring token, SHA-256 verified release archive.
 Metrics: 44 automated tests in the v0.3.0 release · 15 browser journey executions passed · 3 reproducible incident fixtures.
 Highlights: Filter Cluster health by cluster, namespace and issue, then open a shareable workload path. Compare configured traces, metrics and logs destinations, with the configuration source and ready Service backends. Inspect collector pipelines, readiness, configuration warnings, Operator events and target allocators. Reproduce a wrong port, missing injection and a Service with no ready backends in the read-only kind demo.
 How it works: TypeScript models separate configuration parsing, instrumentation mapping, OTLP precedence, and Service checks from the Headlamp React views. The health view distinguishes missing resources from reads the current Kubernetes identity cannot perform. The release workflow exercises five browser journeys in each of three fresh contexts using a restricted Kubernetes identity.
@@ -133,7 +133,7 @@ Links: Install on Artifact Hub: https://artifacthub.io/packages/headlamp/headlam
 See who has a holiday, then find when you can work together.
 Holiday Atlas maps nationwide public holidays by date, compares country calendars, and finds shared working hours across country, regional and exchange calendars. Annual downloads, subscription feeds and a versioned API share the same bundled data.
 A globe makes it easy to see where a date is observed. Planning needs another layer: local weekends, time zones, early closes, and a way to tell when the data has gaps. I built the tools around the same reviewed snapshots so the map, planner and exports can show the same evidence.
-Role: Independent full-stack developer. Designed the holiday explorer, built the globe, planner and API, and maintained the calendar data releases and browser tests.. Stack: Next.js, React, TypeScript, Three.js, Python, Playwright, GitHub Actions. Security baseline: Server-side optional API credentials, Signed calendar release webhooks, Validated API date ranges.
+Role: Solo build with Codex — holiday explorer, WebGL globe, planner, versioned API, reviewed calendar data releases and browser tests. Stack: Next.js, React, TypeScript, Three.js, Python, Playwright, GitHub Actions. Security baseline: Server-side optional API credentials, Signed calendar release webhooks, Validated API date ranges.
 Metrics: 249 countries and territories listed · 245 with holiday entries per year · 6 bundled years, 2025–2030 · 18 automated data, smoke and browser tests.
 Highlights: Explore a date on a 3D globe, focus a country, or use the list and searchable directory. Compare two countries using bundled holidays and weekend defaults, or plan UTC overlap across up to eight calendars. Follow calendar updates in the browser or subscribe via iCalendar. Reviewed releases record additions, removals and changes. Partial and missing coverage is visible. Sri Lanka’s 2028–2030 fixed dates are estimates, and four directory entries have no nationwide calendar.
 How it works: Python generates the nationwide, regional and exchange snapshots. The weekly candidate retains published years and targets four years beyond the current UTC year. The release check verifies the snapshot fingerprint and compares event-level changes and coverage against the base branch. The events API distinguishes unavailable years from partial years. The planner withholds affected overlap when it cannot establish the working window. Five Chromium tests run against a production build and exercise WebGL controls, date sharing, mobile directory filters, saved calendars and planner submission.
