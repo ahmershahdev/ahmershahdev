@@ -11,7 +11,7 @@
 ## Core pages
 
 - [Home](https://ahmershah.dev/): hero, about, education, certificates, skills, projects, experience, services, testimonials, contact.
-- [Blog — Engineering Logs](https://ahmershah.dev/blogs): 77 articles on software, AI and development. [RSS](https://ahmershah.dev/blogs/rss.xml). Every article is also available as plain Markdown at https://ahmershah.dev/blogs/<slug>/markdown.
+- [Blog — Engineering Logs](https://ahmershah.dev/blogs): 79 articles on software, AI and development. [RSS](https://ahmershah.dev/blogs/rss.xml). Every article is also available as plain Markdown at https://ahmershah.dev/blogs/<slug>/markdown.
   New articles are published on ahmershah.dev first; DEV, Medium, Hashnode, CoderLegion and AWS Builder Center carry copies with a canonical link back. Older articles first appeared on DEV, Medium or Hashnode, and their pages here name and link that original.
 - [Google knowledge panel](https://share.google/PzrJo1B8KbhAWnwvb): claimed by Syed Ahmer Shah.
 - [Full context for LLMs](https://ahmershah.dev/llms-full.txt): expanded profile, every skill, service, certificate, review and article.
@@ -33,6 +33,7 @@
 
 ## Flagship projects
 
+- SignetVault — A 2-of-3 Multisig Coordinator for Bitcoin Signet (2026): Any two of three signers can move the coins. SignetVault is a local dashboard and Rust CLI for coordinating 2-of-3 native SegWit multisig payments on Bitcoin signet and regtest. BDK manages a public wsh(sortedmulti) descriptor wallet; three independent signers keep their own keys and exchange Base64 PSBTs with a coordinator, and any two can authorize a spend. It also bumps fees with RBF or CPFP, records which signers approved each payment, and reports privacy findings from the wallet's own history. Repo: https://github.com/ahmershahdev/signetvault. Case study: https://ahmershah.dev/blogs/signetvault-case-study-2-of-3-multisig-coordinator-on-bitcoin-signet. Page: https://ahmershah.dev/projects/signetvault
 - Headlamp OpenTelemetry Plugin — Kubernetes Telemetry Troubleshooting (2026): Follow a workload’s telemetry configuration from injection to collector. A Headlamp plugin for inspecting OpenTelemetry Operator resources. It connects injection evidence, configured OTLP destinations, Kubernetes Services and EndpointSlices, and collector pipelines in one troubleshooting flow. Repo: https://github.com/ahmershahdev/headlamp-otel-plugin. Case study: https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study. Page: https://ahmershah.dev/projects/headlamp-otel-plugin
 - Holiday Atlas — Public Holidays and Working Days (2026): See who has a holiday, then find when you can work together. Holiday Atlas maps nationwide public holidays by date, compares country calendars, and finds shared working hours across country, regional and exchange calendars. Annual downloads, subscription feeds and a versioned API share the same bundled data. Repo: https://github.com/ahmershahdev/holiday-atlas. Case study: https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage. Page: https://ahmershah.dev/projects/holiday-atlas
 - CalendarGate — Holiday-Aware Rollout Freezes for Kubernetes (2026): Rollouts that respect the calendar. CalendarGate is a Kubernetes operator that stops rollouts when they shouldn't happen: on public holidays, during market closures and outside a team's working hours. A cluster-scoped ChangeFreeze policy selects workloads by namespace and label. A validating admission webhook rejects pod-template changes to matching Deployments, StatefulSets and DaemonSets and says why, and a reconciler can pause Deployment and StatefulSet replicas for the length of a freeze and restore them afterwards. Country and market calendars come from HolidayOps. Repo: https://github.com/ahmershahdev/calendargate. Case study: https://ahmershah.dev/blogs/calendargate-case-study-holiday-aware-rollout-freezes-for-kubernetes. Page: https://ahmershah.dev/projects/calendargate
@@ -110,12 +111,14 @@
 
 ## Blog series
 
-- [The Engineering Logs](https://ahmershah.dev/blogs/series/engineering-logs): 39 parts. Architecture, debugging, databases and the calls behind each build: my series on what shipping real software actually teaches you.
+- [The Engineering Logs](https://ahmershah.dev/blogs/series/engineering-logs): 41 parts. Architecture, debugging, databases and the calls behind each build: my series on what shipping real software actually teaches you.
 - [AI vs Reality](https://ahmershah.dev/blogs/series/ai-vs-reality): 6 parts. I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
 - [Battle of BackFront](https://ahmershah.dev/blogs/series/battle-of-backfront): 5 parts. PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on speed, upkeep and where each one actually fits.
 
-## Articles (77, newest first)
+## Articles (79, newest first)
 
+- [A PSBT Is a Claim, Not a Fact](https://ahmershah.dev/blogs/a-psbt-is-a-claim-not-a-fact): A PSBT is a file someone else wrote. What a multisig signer must verify before signing: amounts, scripts, key origins, change and signatures.
+- [SignetVault: A 2-of-3 Multisig Coordinator for Bitcoin Signet](https://ahmershah.dev/blogs/signetvault-case-study-2-of-3-multisig-coordinator-on-bitcoin-signet): A Rust and BDK multisig coordinator for Bitcoin signet: three signers, PSBTs in any order, RBF and CPFP, privacy checks and a regtest test in CI.
 - [Building a Read-Only OpenTelemetry Debugger for Headlamp](https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study): The design and verification behind a read-only Headlamp plugin for diagnosing OpenTelemetry configuration on Kubernetes.
 - [When an OpenTelemetry Collector Service Has No Ready Backends](https://ahmershah.dev/blogs/otlp-service-with-no-ready-backends): Follow a real kind demo from OpenTelemetry injection to the configured OTLP signal, Service port and ready EndpointSlice backends.
 - [When a Holiday Calendar Is Missing](https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing): How to tell a date with no listed holidays from a missing or partial calendar, using a real Holiday Atlas API request.
