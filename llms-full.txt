@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -118,6 +118,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### ZimShelf — An Offline Reader for ZIM Archives on Linux (2026)
+Your reference shelf, readable without a connection.
+ZimShelf is a Linux desktop reader for ZIM, the single-file format Kiwix uses to carry Wikipedia and other references offline. It downloads archives from the Kiwix catalogue, searches one archive or the whole library with libzim, and keeps bookmarks, highlights, reading places and cross-archive collections on the computer. Article pages cannot make network requests.
+Started on 6 December 2026 and released as 0.2.0 a day later, after a first version that could open, search and download archives. The second version added what makes a reader worth keeping: collections across archives, highlights that find their passage again, downloads that survive a restart, and a storage page. Codex and Claude Code were the coding agents. The checks run on Debian 13 in Docker, against archives the tests build themselves, and a fifth journey was added after release to cover a reader who comes back to saved work.
+Role: Solo build with Codex (GPT-6.2 Sol, medium effort) and Claude Code (Claude Opus 5.5, medium effort) — C++ core, QML interface, download resume, Debian and Flatpak packaging, Docker test journeys. Stack: C++17, Qt 6, QML, KDE Kirigami, Qt WebEngine, libzim, CMake, Docker, Debian packaging, Flatpak. Security baseline: No network access from article pages, HTTPS-only downloads, Strong-validator resume checks, Archive opened before it is saved, Lock file per download, Reading data stays local.
+Metrics: 5 user journeys run in Docker · 86.2% of C++ lines covered by them · 180 results at most from one library search · 0 network requests allowed from a page.
+Highlights: Article pages can load only from the open archive: a request interceptor blocks every other scheme, so a page in an archive can't reach the network. Paused downloads resume only when the server confirms the file is unchanged; a replaced file starts again from the first byte. Highlights are stored as the quoted text with 48 characters of context on each side, so they don't depend on the page's markup. One search covers every archive in the library, with filters for archive and language.
+How it works: Pages are served through a custom zimshelf: URL scheme backed by libzim; each opened archive gets a random UUID host, so a page from one archive can't request another, and bookmarks are saved under a stable host and mapped back on open. A QWebEngineUrlRequestInterceptor blocks every scheme except zimshelf: and data:, and the scheme handler refuses anything but GET. Search uses the archive's Xapian full-text index when it has one and libzim title suggestions when it doesn't, on a worker thread with a cancel flag and a generation counter so an old query can't overwrite a newer one. Library search returns at most 12 results per archive and 180 in total, and a missing or broken archive is skipped instead of failing the search. A resumed download sends Range with If-Range and a strong ETag; Last-Modified is trusted only when it is at least 60 seconds older than the response's Date, stricter than the one second RFC 9110 asks for. A 206 response is accepted only if Content-Range starts at the saved offset, its total matches the expected size, and any ETag it carries equals the saved one; a 200 truncates the partial file and starts again. Each partial file is named from the SHA-256 of its URL and guarded by a lock file, so two windows can't write the same download; the finished file must open in libzim before it is renamed into the library. It doesn't verify the archive's checksum yet. Highlights are painted with the CSS Custom Highlight API instead of wrapping text in elements, so the article's DOM is never changed. The archive's own pages are styled through :where() selectors with zero specificity, so a page that brings its own CSS keeps it. Five Docker journeys (reader, curator, librarian, downloader, returning reader) build their ZIM archives with zimwriterfs, and the reader journey drives the real window under Xvfb; together they cover 86.2% of C++ lines.
+Links: Project site: https://zimshelf.ahmershah.dev/; Source on GitHub: https://github.com/ahmershahdev/zimshelf; Case study · Building ZimShelf: https://ahmershah.dev/blogs/zimshelf-case-study-offline-zim-reader-for-linux; Article · Half a file is only useful if it's the same file: https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file
 
 ### SignetVault — A 2-of-3 Multisig Coordinator for Bitcoin Signet (2026)
 Any two of three signers can move the coins.
@@ -477,6 +487,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 39. [When an OpenTelemetry Collector Service Has No Ready Backends](https://ahmershah.dev/blogs/otlp-service-with-no-ready-backends)
 40. [SignetVault: A 2-of-3 Multisig Coordinator for Bitcoin Signet](https://ahmershah.dev/blogs/signetvault-case-study-2-of-3-multisig-coordinator-on-bitcoin-signet)
 41. [A PSBT Is a Claim, Not a Fact](https://ahmershah.dev/blogs/a-psbt-is-a-claim-not-a-fact)
+42. [ZimShelf: An Offline Reader for ZIM Archives on Linux](https://ahmershah.dev/blogs/zimshelf-case-study-offline-zim-reader-for-linux)
+43. [Half a File Is Only Useful If It's the Same File](https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -495,8 +507,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (79)
+## All articles (81)
 
+- 2026-12-10 — [Half a File Is Only Useful If It's the Same File](https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file) — Resuming a download needs more than a Range header. If-Range, strong ETags and Content-Range checks, tested in six cases, including one failure. (tags: zimshelf, http, networking, cpp, qt, downloads, engineering-logs; 6 min)
+- 2026-12-10 — [ZimShelf: An Offline Reader for ZIM Archives on Linux](https://ahmershah.dev/blogs/zimshelf-case-study-offline-zim-reader-for-linux) — A Linux reader for ZIM archives in C++, Qt 6 and Kirigami: offline pages, library search, lasting highlights, safe download resume, Docker tests. (tags: zimshelf, case-study, cpp, qt, kde, linux, offline, open-source; 8 min)
 - 2026-12-09 — [A PSBT Is a Claim, Not a Fact](https://ahmershah.dev/blogs/a-psbt-is-a-claim-not-a-fact) — A PSBT is a file someone else wrote. What a multisig signer must verify before signing: amounts, scripts, key origins, change and signatures. (tags: signetvault, bitcoin, psbt, multisig, security, engineering-logs; 7 min)
 - 2026-12-09 — [SignetVault: A 2-of-3 Multisig Coordinator for Bitcoin Signet](https://ahmershah.dev/blogs/signetvault-case-study-2-of-3-multisig-coordinator-on-bitcoin-signet) — A Rust and BDK multisig coordinator for Bitcoin signet: three signers, PSBTs in any order, RBF and CPFP, privacy checks and a regtest test in CI. (tags: signetvault, case-study, bitcoin, rust, bdk, psbt, multisig, open-source; 11 min)
 - 2026-12-08 — [Building a Read-Only OpenTelemetry Debugger for Headlamp](https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study) — The design and verification behind a read-only Headlamp plugin for diagnosing OpenTelemetry configuration on Kubernetes. (tags: case-study, kubernetes, opentelemetry, typescript, react, playwright, open-source; 3 min)
