@@ -8,12 +8,12 @@
 </a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=4CC22E&center=true&vCenter=true&width=560&lines=Software+Engineer+%C2%B7+Full-Stack+Developer;Laravel+%C2%B7+Django+%C2%B7+React+%C2%B7+MySQL;Seventeen+projects+built+solo+in+2026;676+LeetCode+problems+solved;Designing+order+within+the+digital+wilderness." alt="Software Engineer · Full-Stack Developer · Laravel · Django · React · MySQL" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=4CC22E&center=true&vCenter=true&width=560&lines=Software+Engineer+%C2%B7+Full-Stack+Developer;Laravel+%C2%B7+Django+%C2%B7+React+%C2%B7+MySQL;Eighteen+projects+built+solo+in+2026;676+LeetCode+problems+solved;Designing+order+within+the+digital+wilderness." alt="Software Engineer · Full-Stack Developer · Laravel · Django · React · MySQL" />
 </p>
 
 <p align="center">
   I design, build and ship web applications end to end — schema, backend, interface, security and deployment.<br>
-  In 2026 I built <strong>seventeen portfolio projects</strong> and completed a full-stack internship at <strong>XCL Technologies</strong>.
+  In 2026 I built <strong>eighteen portfolio projects</strong> and completed a full-stack internship at <strong>XCL Technologies</strong>.
 </p>
 
 <p align="center">
@@ -25,9 +25,9 @@
 </p>
 
 <p align="center">
-  <a href="#02--selected-work"><img src="https://img.shields.io/badge/Projects%20built%20solo-17-4cc22e?style=flat-square&labelColor=0b0d11" alt="17 projects built solo" /></a>
+  <a href="#02--selected-work"><img src="https://img.shields.io/badge/Projects%20built%20solo-18-4cc22e?style=flat-square&labelColor=0b0d11" alt="18 projects built solo" /></a>
   <a href="#04--certifications"><img src="https://img.shields.io/badge/Verified%20certificates-29-4cc22e?style=flat-square&labelColor=0b0d11" alt="29 verified certificates" /></a>
-  <a href="https://ahmershah.dev/blogs"><img src="https://img.shields.io/badge/Articles%20published-81-4cc22e?style=flat-square&labelColor=0b0d11" alt="81 articles published" /></a>
+  <a href="https://ahmershah.dev/blogs"><img src="https://img.shields.io/badge/Articles%20published-83-4cc22e?style=flat-square&labelColor=0b0d11" alt="83 articles published" /></a>
   <img src="https://img.shields.io/github/followers/ahmershahdev?label=GitHub%20followers&style=flat-square&color=1e4fd8&labelColor=0b0d11" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=ahmershahdev&color=1e4fd8&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
@@ -47,7 +47,7 @@ const ahmer = {
   basedIn: "Hyderabad, Pakistan · UTC+5 · open to remote",
   builds: ["Laravel + React (Inertia)", "Django REST + React", "Flask + Next.js", "PHP + MySQL"],
   strongest: { java: "advanced", dsa: "advanced · 676 LeetCode solved", sql: "row locking, views, constraints" },
-  shipped2026: ["ZimShelf", "SignetVault", "Headlamp OpenTelemetry Plugin", "Holiday Atlas", "CalendarGate", "SighashLab", "PO Review Studio", "Daftar", "Baithak", "Karobar ERP", "OfflineShelf", "MarketClock", "HolidayOps", "Zovita+", "BookMyMovie", "GleanGrid", "Commerza"],
+  shipped2026: ["Archivell", "ZimShelf", "SignetVault", "Headlamp OpenTelemetry Plugin", "Holiday Atlas", "CalendarGate", "SighashLab", "PO Review Studio", "Daftar", "Baithak", "Karobar ERP", "OfflineShelf", "MarketClock", "HolidayOps", "Zovita+", "BookMyMovie", "GleanGrid", "Commerza"],
   learningNext: ["Advanced DSA", "Java", "Python"],
   motto: "Design, Sync, Energize.",
 };
@@ -57,14 +57,25 @@ const ahmer = {
 
 ## 02 — Selected work
 
-Seventeen projects built solo in 2026. Every one has a case study and a narrated walkthrough on [ahmershah.dev/projects](https://ahmershah.dev/projects).
+Eighteen projects built solo in 2026. Every one has a case study and a narrated walkthrough on [ahmershah.dev/projects](https://ahmershah.dev/projects).
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/archivell"><img src="assets/projects/archivell.webp" width="100%" alt="Archivell showing a policy's version history, with version 3 current and version 2 sent back with a note" /></a>
+<br>
+<b>01 · Archivell</b> — Document Management with Approvals
+<br>
+<i>Every version accounted for.</i>
+<br>
+<code>Java 21</code> <code>Spring Boot</code> <code>React</code> <code>TypeScript</code> <code>Python</code> <code>PostgreSQL</code> <code>ClamAV</code> <code>Docker</code>
+<br>
+<a href="https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals">Case study</a> · <a href="https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it">Article</a> · <a href="https://ahmershah.dev/projects/archivell/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/archivell">Source</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/zimshelf"><img src="assets/projects/zimshelf.webp" width="100%" alt="ZimShelf showing the Git manual offline with a highlighted passage and full-text search results" /></a>
 <br>
-<b>01 · ZimShelf</b> — An Offline Reader for ZIM Archives on Linux
+<b>02 · ZimShelf</b> — An Offline Reader for ZIM Archives on Linux
 <br>
 <i>Your reference shelf, readable without a connection.</i>
 <br>
@@ -72,10 +83,12 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/blogs/zimshelf-case-study-offline-zim-reader-for-linux">Case study</a> · <a href="https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file">Article</a> · <a href="https://ahmershah.dev/projects/zimshelf/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/zimshelf">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/signetvault"><img src="assets/projects/signetvault.webp" width="100%" alt="SignetVault wallet overview on regtest with a 400,000-sat confirmed balance and a fresh receive address" /></a>
 <br>
-<b>02 · SignetVault</b> — A 2-of-3 Multisig Coordinator for Bitcoin Signet
+<b>03 · SignetVault</b> — A 2-of-3 Multisig Coordinator for Bitcoin Signet
 <br>
 <i>Any two of three signers can move the coins.</i>
 <br>
@@ -83,12 +96,10 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/blogs/signetvault-case-study-2-of-3-multisig-coordinator-on-bitcoin-signet">Case study</a> · <a href="https://ahmershah.dev/blogs/a-psbt-is-a-claim-not-a-fact">Article</a> · <a href="https://ahmershah.dev/projects/signetvault/walkthrough-720.mp4">Video 1:33</a> · <a href="https://github.com/ahmershahdev/signetvault">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/headlamp-otel-plugin"><img src="assets/projects/headlamp-otel-plugin.webp" width="100%" alt="Headlamp Cluster health showing a workload with no ready collector backends" /></a>
 <br>
-<b>03 · Headlamp OpenTelemetry Plugin</b> — Kubernetes Telemetry Troubleshooting
+<b>04 · Headlamp OpenTelemetry Plugin</b> — Kubernetes Telemetry Troubleshooting
 <br>
 <i>Follow a workload’s telemetry configuration from injection to collector.</i>
 <br>
@@ -96,10 +107,12 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study">Case study</a> · <a href="https://ahmershah.dev/blogs/otlp-service-with-no-ready-backends">Article</a> · <a href="https://ahmershah.dev/projects/headlamp-otel-plugin/walkthrough-720.mp4">Video 1:30</a> · <a href="https://github.com/ahmershahdev/headlamp-otel-plugin">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/holiday-atlas"><img src="assets/projects/holiday-atlas.webp" width="100%" alt="Holiday Atlas globe centered on Pakistan on August 14, 2026" /></a>
 <br>
-<b>04 · Holiday Atlas</b> — Public Holidays and Working Days
+<b>05 · Holiday Atlas</b> — Public Holidays and Working Days
 <br>
 <i>See who has a holiday, then find when you can work together.</i>
 <br>
@@ -107,12 +120,10 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage">Case study</a> · <a href="https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing">Article</a> · <a href="https://ahmershah.dev/projects/holiday-atlas/walkthrough-720.mp4">Video 1:28</a> · <a href="https://github.com/ahmershahdev/holiday-atlas">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/calendargate"><img src="assets/projects/calendargate.webp" width="100%" alt="CalendarGate — Holiday-Aware Rollout Freezes for Kubernetes — screenshot" /></a>
 <br>
-<b>05 · CalendarGate</b> — Holiday-Aware Rollout Freezes for Kubernetes
+<b>06 · CalendarGate</b> — Holiday-Aware Rollout Freezes for Kubernetes
 <br>
 <i>Rollouts that respect the calendar.</i>
 <br>
@@ -120,10 +131,12 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/calendargate">Case study</a> · <a href="https://ahmershah.dev/blogs/the-hour-that-happens-twice">Article</a> · <a href="https://ahmershah.dev/projects/calendargate/walkthrough-720.mp4">Video 1:33</a> · <a href="https://github.com/ahmershahdev/calendargate">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/sighashlab"><img src="assets/projects/sighashlab.webp" width="100%" alt="SighashLab — A Bitcoin Protocol Workbench in Rust — screenshot" /></a>
 <br>
-<b>06 · SighashLab</b> — A Bitcoin Protocol Workbench in Rust
+<b>07 · SighashLab</b> — A Bitcoin Protocol Workbench in Rust
 <br>
 <i>See exactly what a Bitcoin signature signs.</i>
 <br>
@@ -131,12 +144,10 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/sighashlab">Case study</a> · <a href="https://ahmershah.dev/projects/sighashlab/walkthrough-720.mp4">Video 1:22</a> · <a href="https://github.com/ahmershahdev/sighashlab">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/po-review-studio"><img src="assets/projects/po-review-studio.webp" width="100%" alt="PO Review Studio — Translation Review for gettext Files — screenshot" /></a>
 <br>
-<b>07 · PO Review Studio</b> — Translation Review for gettext Files
+<b>08 · PO Review Studio</b> — Translation Review for gettext Files
 <br>
 <i>Catch the translation mistakes a reviewer's eye slides past.</i>
 <br>
@@ -144,10 +155,12 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/po-review-studio">Case study</a> · <a href="https://ahmershah.dev/projects/po-review-studio/walkthrough-720.mp4">Video 1:20</a> · <a href="https://github.com/ahmershahdev/po-review-studio">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/daftar"><img src="assets/projects/daftar.webp" width="100%" alt="Daftar — Verifiable Archive of Official Holiday Notices — screenshot" /></a>
 <br>
-<b>08 · Daftar</b> — Verifiable Archive of Official Holiday Notices
+<b>09 · Daftar</b> — Verifiable Archive of Official Holiday Notices
 <br>
 <i>The official word, kept and verifiable.</i>
 <br>
@@ -155,12 +168,10 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/daftar">Case study</a> · <a href="https://ahmershah.dev/projects/daftar/walkthrough-720.mp4">Video 1:20</a> · <a href="https://github.com/ahmershahdev/daftar">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/baithak"><img src="assets/projects/baithak.webp" width="100%" alt="Baithak — Real-Time Team Chat with an Issue Tracker — screenshot" /></a>
 <br>
-<b>09 · Baithak</b> — Real-Time Team Chat with an Issue Tracker
+<b>10 · Baithak</b> — Real-Time Team Chat with an Issue Tracker
 <br>
 <i>Team chat and issue tracking in one place, in real time.</i>
 <br>
@@ -168,10 +179,12 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/baithak">Case study</a> · <a href="https://ahmershah.dev/projects/baithak/walkthrough-720.mp4">Video 1:20</a> · <a href="https://github.com/ahmershahdev/baithak">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/karobar-erp"><img src="assets/projects/karobar-erp.webp" width="100%" alt="Karobar ERP — Stock, Sales, Accounts and Payroll for Small Shops — screenshot" /></a>
 <br>
-<b>10 · Karobar ERP</b> — Stock, Sales, Accounts and Payroll for Small Shops
+<b>11 · Karobar ERP</b> — Stock, Sales, Accounts and Payroll for Small Shops
 <br>
 <i>Every rupee and every unit, in balance.</i>
 <br>
@@ -179,12 +192,10 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/karobar-erp">Case study</a> · <a href="https://ahmershah.dev/projects/karobar-erp/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/karobar-erp">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/offlineshelf"><img src="assets/projects/offlineshelf.webp" width="100%" alt="OfflineShelf — Wikipedia Reading Lists for Offline Use — screenshot" /></a>
 <br>
-<b>11 · OfflineShelf</b> — Wikipedia Reading Lists for Offline Use
+<b>12 · OfflineShelf</b> — Wikipedia Reading Lists for Offline Use
 <br>
 <i>Millions of articles. Choose the ones that matter.</i>
 <br>
@@ -192,10 +203,12 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/offlineshelf">Case study</a> · <a href="https://ahmershah.dev/projects/offlineshelf/walkthrough-720.mp4">Video 2:08</a> · <a href="https://github.com/ahmershahdev/offlineshelf">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/marketclock"><img src="assets/projects/marketclock.webp" width="100%" alt="MarketClock — Trading Days and Settlement Dates for 30 Exchanges — screenshot" /></a>
 <br>
-<b>12 · MarketClock</b> — Trading Days API
+<b>13 · MarketClock</b> — Trading Days API
 <br>
 <i>Every trading day, every settlement date.</i>
 <br>
@@ -203,12 +216,10 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/marketclock">Case study</a> · <a href="https://ahmershah.dev/projects/marketclock/walkthrough-720.mp4">Video 1:41</a> · <a href="https://github.com/ahmershahdev/marketclock">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/holidayops"><img src="assets/projects/holidayops.webp" width="100%" alt="HolidayOps — Working-Days API for 250 Countries — screenshot" /></a>
 <br>
-<b>13 · HolidayOps</b> — Working Days API
+<b>14 · HolidayOps</b> — Working Days API
 <br>
 <i>Every working day, in every country.</i>
 <br>
@@ -216,10 +227,12 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/holidayops">Case study</a> · <a href="https://ahmershah.dev/projects/holidayops/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/holidayops">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/zovita"><img src="assets/projects/zovita.webp" width="100%" alt="Zovita+ — Online Pharmacy Platform — screenshot" /></a>
 <br>
-<b>14 · Zovita+</b> — Online Pharmacy Platform
+<b>15 · Zovita+</b> — Online Pharmacy Platform
 <br>
 <i>Care, delivered with calm — a pharmacy that notices what you need.</i>
 <br>
@@ -227,12 +240,10 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/zovita">Case study</a> · <a href="https://ahmershah.dev/projects/zovita/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/zovita">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/bookmymovie"><img src="assets/projects/bookmymovie.webp" width="100%" alt="BookMyMovie — Cinema Ticketing Platform — screenshot" /></a>
 <br>
-<b>15 · BookMyMovie</b> — Cinema Ticketing Platform
+<b>16 · BookMyMovie</b> — Cinema Ticketing Platform
 <br>
 <i>Pick your seat, watch the trailer, and never share it with a stranger.</i>
 <br>
@@ -240,10 +251,12 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/bookmymovie">Case study</a> · <a href="https://ahmershah.dev/projects/bookmymovie/walkthrough-720.mp4">Video 1:27</a> · <a href="https://github.com/ahmershahdev/bookmymovie">Source</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/gleangrid"><img src="assets/projects/gleangrid.webp" width="100%" alt="GleanGrid — Farmers-Market Pre-Orders · Aptech TechWiz 7 — screenshot" /></a>
 <br>
-<b>16 · GleanGrid</b> — Farmers Market Pre-Orders
+<b>17 · GleanGrid</b> — Farmers Market Pre-Orders
 <br>
 <i>Reserve this week’s harvest online, pay the farmer at the stall.</i>
 <br>
@@ -251,12 +264,10 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/gleangrid">Case study</a> · <a href="https://ahmershah.dev/projects/gleangrid/walkthrough-720.mp4">Video 1:37</a> · <a href="https://github.com/ahmershahdev/GleanGrid">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/commerza"><img src="assets/projects/commerza.webp" width="100%" alt="Commerza — Security-First E-commerce Engine — screenshot" /></a>
 <br>
-<b>17 · Commerza</b> — E-Commerce Store
+<b>18 · Commerza</b> — E-Commerce Store
 <br>
 <i>A security-first e-commerce engine, built without a framework.</i>
 <br>
@@ -264,7 +275,6 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 <br>
 <a href="https://ahmershah.dev/projects/commerza">Case study</a> · <a href="https://ahmershah.dev/projects/commerza/walkthrough-720.mp4">Video 1:08</a> · <a href="https://github.com/ahmershahdev/commerza">Source</a> · <a href="https://github.com/ahmershahdev/commerza/wiki">Wiki</a>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -288,8 +298,8 @@ Seventeen projects built solo in 2026. Every one has a case study and a narrated
 | **Backend & data** | Node.js `3 verified` · Express `2 verified` · MongoDB · MySQL `7 verified` · SQL Server `1 verified` · Django `4 shipped` |
 | **Fundamentals** | Data structures & algorithms `5 verified` · OOP `3 verified` |
 | **Platforms & tools** | Git `4 verified` · GitHub `3 verified` · Shopify · SEO `2 verified` |
-| **AI toolkit** | ChatGPT `1 verified` · Codex `6 shipped` · Claude · Claude Code `5 shipped` · Gemini `1 verified` · DeepSeek |
-| **Also in the seventeen projects** | Go · Kubebuilder · Kubernetes · Helm · OpenTelemetry · Rust · BDK · Axum · C++ · Qt · QML · KDE Frameworks · libzim · HTMX · PostgreSQL · SQLite · TypeScript · Flask · Django REST Framework · Django Channels · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
+| **AI toolkit** | ChatGPT `1 verified` · Codex `7 shipped` · Claude · Claude Code `5 shipped` · Gemini `1 verified` · DeepSeek |
+| **Also in the eighteen projects** | Spring Boot · FastAPI · ClamAV · Go · Kubebuilder · Kubernetes · Helm · OpenTelemetry · Rust · BDK · Axum · C++ · Qt · QML · KDE Frameworks · libzim · HTMX · PostgreSQL · SQLite · TypeScript · Flask · Django REST Framework · Django Channels · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
 
 ---
 

@@ -10,7 +10,7 @@ Syed Ahmer Shah.
   (private) or email support@ahmershah.dev.
 - **Daftar, Baithak, OfflineShelf, MarketClock or HolidayOps**: report it privately in that project's repository under
   **Security > Report a vulnerability**, or email support@ahmershah.dev.
-- **ZimShelf, SignetVault, CalendarGate, SighashLab, PO Review Studio, Zovita+, BookMyMovie, GleanGrid or Commerza**: these repositories are archived, so email
+- **Archivell, ZimShelf, SignetVault, CalendarGate, SighashLab, PO Review Studio, Zovita+, BookMyMovie, GleanGrid or Commerza**: these repositories are archived, so email
   support@ahmershah.dev.
 - Please do not open a public issue for a vulnerability.
 - **Impersonation**: the official profiles are the ones listed on [ahmershah.dev](https://ahmershah.dev)

@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -118,6 +118,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### Archivell — Document Management with Approvals and Version History (2026)
+Every version accounted for.
+Archivell is a self-hosted document library. Every document keeps numbered versions, a change can wait for an admin's approval before readers see it, and an audit log records who uploaded, reviewed, restored or downloaded what. Uploads are scanned for malware and opened to check their format before they are stored, and the text inside them is searchable.
+The first commit was on 10 December 2026 and version 1.1.0 followed a day later, through small pull requests that CI limits to 450 changed lines. Codex helped with the code, and the rules that matter, such as a reader never seeing a pending version, are checked by a smoke test that signs in as each role against the real database.
+Role: Solo build with Codex (ChatGPT, GPT-6.2 Sol, medium effort) — Spring Boot API, React workspace, Python file service, PostgreSQL schema, Docker and CI. Stack: Java 21, Spring Boot, React, TypeScript, Python, FastAPI, PostgreSQL, ClamAV, Nginx, Docker Compose, Playwright, GitHub Actions. Security baseline: ClamAV scan before storage, Content checked, not just the extension, SHA-256 verified on download, Pending versions answer 404, No self-approval, Login rate limits.
+Metrics: 55 unit tests: 38 in Java, 17 in Python · 100% line coverage in the Java API and the Python service · 3 roles, each signed in by the smoke and browser tests · 1 pending version allowed per document.
+Highlights: A submitted change stays out of readers' pages, downloads and search until an admin approves it, and the published version stays up in the meantime. History is append-only: restoring an old version adds a new one instead of overwriting anything. Every upload is scanned by ClamAV and opened by a separate Python service before it is stored; if the scanner is down, uploads stop. The audit entry is saved in the same database transaction as the change it describes.
+How it works: The search index is a generated tsvector column on the documents table, built from the title, tags and published text. A pending version's text is kept in the revisions table, so it can't match a search. Approving a version copies its text to the document in the same transaction, and PostgreSQL rebuilds the search vector. Asking for a pending version as a reader returns the same 404 as a version that never existed. Each change locks the document row before it picks the next version number; a unique constraint and a partial unique index allow one pending version per document. File contents are stored in PostgreSQL by SHA-256. Java recomputes the hash on upload and on every download, and refuses a file that doesn't match. An admin can't approve their own submission, and the last active admin can't be deactivated. The Python service rejects macros, embedded files, encrypted PDFs, broken images and files over 10 MB, and its tests cover every line and branch. The Java unit and integration tests together cover all 507 lines and 216 of 243 branches (88.9%). CI builds the whole Compose stack, then runs a smoke test, Playwright at phone and desktop widths, an eight-account concurrency test and a PostgreSQL query-plan check. Known limit: title and tag edits don't go through review yet, and a new document's first version is published straight away.
+Links: Source on GitHub: https://github.com/ahmershahdev/archivell; Case study · Building Archivell: https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals; Article · A draft isn't hidden if search can find it: https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it
 
 ### ZimShelf — An Offline Reader for ZIM Archives on Linux (2026)
 Your reference shelf, readable without a connection.
@@ -489,6 +499,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 41. [A PSBT Is a Claim, Not a Fact](https://ahmershah.dev/blogs/a-psbt-is-a-claim-not-a-fact)
 42. [ZimShelf: An Offline Reader for ZIM Archives on Linux](https://ahmershah.dev/blogs/zimshelf-case-study-offline-zim-reader-for-linux)
 43. [Half a File Is Only Useful If It's the Same File](https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file)
+44. [Archivell: A Document Library Where Publishing Takes Two People](https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals)
+45. [A Draft Isn't Hidden If Search Can Find It](https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -507,8 +519,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (81)
+## All articles (83)
 
+- 2026-12-11 — [A Draft Isn't Hidden If Search Can Find It](https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it) — How to keep unapproved text out of PostgreSQL full-text search, and the ways a review step can still leak: titles, gaps and first uploads. (tags: archivell, postgresql, search, security, java, spring-boot, engineering-logs; 5 min)
+- 2026-12-11 — [Archivell: A Document Library Where Publishing Takes Two People](https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals) — A self-hosted document library in Spring Boot, React and PostgreSQL: version history, approvals, malware scanning, search and an audit log. (tags: archivell, case-study, java, spring-boot, react, postgresql, docker, open-source; 6 min)
 - 2026-12-10 — [Half a File Is Only Useful If It's the Same File](https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file) — Resuming a download needs more than a Range header. If-Range, strong ETags and Content-Range checks, tested in six cases, including one failure. (tags: zimshelf, http, networking, cpp, qt, downloads, engineering-logs; 6 min)
 - 2026-12-10 — [ZimShelf: An Offline Reader for ZIM Archives on Linux](https://ahmershah.dev/blogs/zimshelf-case-study-offline-zim-reader-for-linux) — A Linux reader for ZIM archives in C++, Qt 6 and Kirigami: offline pages, library search, lasting highlights, safe download resume, Docker tests. (tags: zimshelf, case-study, cpp, qt, kde, linux, offline, open-source; 8 min)
 - 2026-12-09 — [A PSBT Is a Claim, Not a Fact](https://ahmershah.dev/blogs/a-psbt-is-a-claim-not-a-fact) — A PSBT is a file someone else wrote. What a multisig signer must verify before signing: amounts, scripts, key origins, change and signatures. (tags: signetvault, bitcoin, psbt, multisig, security, engineering-logs; 7 min)
