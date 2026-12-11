@@ -53,6 +53,7 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 ### Frameworks & UI — Interfaces for the web.
 - Bootstrap: Commerza's storefront and admin grid. Certified by: Full Stack Web Development, Meta Full Stack Developer (Front-End & Back-End), Fullstack Development.
 - Tailwind CSS (basic): Utility-first styling — v4 powers this site.
+- Vue: Wikimedia Codex tables for ranking and work lists.
 - React: Components, hooks, state — the R in MERN and this site's React 19. Certified by: Frontend Developer (React) Certificate, React (Basic) Certificate.
 - Laravel: MVC, Eloquent, queues and Inertia — Zovita+, GleanGrid and BookMyMovie run on Laravel 12.
 
@@ -60,6 +61,7 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 - Node.js: The N in MERN — servers, scripts and build tooling. Certified by: Node.js (Intermediate) Certificate, Node (Basic) Certificate.
 - Express: REST APIs, middleware, auth flows. Certified by: Software Engineer Certificate, REST API (Intermediate) Certificate.
 - MongoDB: Document modelling and aggregation for MERN apps.
+- MariaDB: Transactions and competing editor claims checked on MariaDB.
 - MySQL: Schema design, transactions, row-locking — Commerza's data layer. Certified by: Full-Stack Web Development (PHP, HTML, CSS & JavaScript), Meta Full Stack Developer (Front-End & Back-End), Learning SQL Programming, SQL (Advanced) Certificate, Software Engineer Certificate, SQL (Intermediate) Certificate, SQL (Basic) Certificate.
 - SQL Server: T-SQL and relational design from the Microsoft Full-Stack track. Certified by: Microsoft Full-Stack Developer.
 - Django: Models, QuerySets and the ORM — and knowing when raw SQL earns its place.
@@ -69,14 +71,16 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 - OOP: Encapsulation, inheritance, polymorphism — applied in Java, PHP and JS. Certified by: Amazon Junior Software Developer, Become a Software Developer, Java (Basic) Certificate, Python (Basic) Certificate.
 
 ### Platforms & Tools — Shipping and selling.
+- Docker Compose: Local Django, worker and MariaDB services.
 - Git: Branching, rebasing, disciplined history (learned the hard way). Certified by: Amazon Junior Software Developer, IBM DevOps and Software Engineering, Fullstack Development, Software Engineer Intern Certificate.
+- Playwright: English and Urdu journeys plus concurrency checks with separate sessions.
 - GitHub: PRs, Actions, CI security gates on every push. Certified by: Amazon Junior Software Developer, IBM DevOps and Software Engineering, Software Engineer Intern Certificate.
 - Shopify: Store setup, theme customisation and launch.
 - SEO: Structured data, sitemaps, canonicals, Core Web Vitals. Certified by: IBM DevOps and Software Engineering, Fullstack Development.
 
 ### AI Toolkit — Models I build and think with.
 - ChatGPT: Daily pair-programmer for planning and debugging. Certified by: AI Fundamentals Certification.
-- Codex: Coding agent for implementation and test-backed verification.
+- Codex: Implementation and verification. ArticleGap · GPT-6.2 Sol, high effort.
 - Claude: Long-context reasoning, reviews and writing.
 - Claude Code: Terminal agent — automating development tasks.
 - Gemini: Multimodal research and second opinions. Certified by: AI Fundamentals Certification.
@@ -118,6 +122,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### ArticleGap — WikiProject Gaps and Editing Work Lists (2026)
+Find possible Wikipedia gaps. Share the work.
+ArticleGap finds assessed English Wikipedia articles without a link to a chosen edition. It ranks candidates, shows how each score was calculated and gives editing groups a shared work list.
+I checked the ranking against three hand-picked titles per project. The default helped in a bounded Pakistan sample, and alphabetical order led on Semantic Web. The recorded inputs make both outcomes reproducible.
+Role: Solo build — Django workers, Wikimedia data integration, Vue, MariaDB, Docker and CI. Stack: Python 3.14, Django, Vue, Wikimedia Codex, MediaWiki API, MariaDB, Docker Compose, Playwright, GitHub Actions. Security baseline: Identity-only Wikimedia OAuth, CSRF-checked data changes, Revision-checked claims and notes, Per-IP and per-account run quotas.
+Metrics: 2 recorded WikiProjects in the Urdu ranking pilot · 7 + 12 gap candidates across the two recorded pools · 2 independent editor sessions in the Docker race test · 20 saved counts in a project and language history.
+Highlights: Saved runs show progress, can be resumed, and reopen without querying Wikimedia again. Rankings explain assessment and pageview contributions. Filter, export or read them through a paginated API. Organisers and editors share work lists with claims, notes and publication checks. Urdu uses right-to-left layout. The search target is separate from the interface language.
+How it works: A background worker leases runs and saves progress in the database before publishing ranks and the gap count atomically. The API exposes completed runs by ID, with optional filters and a 100-row page limit. A work item revision and a conditional database update make one claim win when two accounts act together. The Docker fixture checks OAuth sessions, concurrent claims and separate rate limits against MariaDB.
+Links: Source on GitHub: https://github.com/ahmershahdev/articlegap; Case study: https://ahmershah.dev/blogs/articlegap-case-study; Article: https://ahmershah.dev/blogs/a-missing-wikipedia-language-link
 
 ### Archivell — Document Management with Approvals and Version History (2026)
 Every version accounted for.
@@ -501,6 +515,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 43. [Half a File Is Only Useful If It's the Same File](https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file)
 44. [Archivell: A Document Library Where Publishing Takes Two People](https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals)
 45. [A Draft Isn't Hidden If Search Can Find It](https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it)
+46. [A Missing Wikipedia Language Link Is Only a Clue](https://ahmershah.dev/blogs/a-missing-wikipedia-language-link)
+47. [ArticleGap: From WikiProject Assessments to Editing Queues](https://ahmershah.dev/blogs/articlegap-case-study)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -519,8 +535,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (83)
+## All articles (85)
 
+- 2026-12-11 — [ArticleGap: From WikiProject Assessments to Editing Queues](https://ahmershah.dev/blogs/articlegap-case-study) — Django, Wikimedia APIs and MariaDB behind ArticleGap, with mixed ranking results and a two-account concurrency check. (tags: articlegap, case-study, django, wikimedia, vue, mariadb, docker, playwright; 3 min)
+- 2026-12-11 — [A Missing Wikipedia Language Link Is Only a Clue](https://ahmershah.dev/blogs/a-missing-wikipedia-language-link) — A practical look at finding missing Wikipedia articles with language links, redirects and WikiProject assessments. (tags: articlegap, wikipedia, mediawiki, wikidata, urdu, django, open-source; 2 min)
 - 2026-12-11 — [A Draft Isn't Hidden If Search Can Find It](https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it) — How to keep unapproved text out of PostgreSQL full-text search, and the ways a review step can still leak: titles, gaps and first uploads. (tags: archivell, postgresql, search, security, java, spring-boot, engineering-logs; 5 min)
 - 2026-12-11 — [Archivell: A Document Library Where Publishing Takes Two People](https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals) — A self-hosted document library in Spring Boot, React and PostgreSQL: version history, approvals, malware scanning, search and an audit log. (tags: archivell, case-study, java, spring-boot, react, postgresql, docker, open-source; 6 min)
 - 2026-12-10 — [Half a File Is Only Useful If It's the Same File](https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file) — Resuming a download needs more than a Range header. If-Range, strong ETags and Content-Range checks, tested in six cases, including one failure. (tags: zimshelf, http, networking, cpp, qt, downloads, engineering-logs; 6 min)
