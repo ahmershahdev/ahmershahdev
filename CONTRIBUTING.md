@@ -25,6 +25,6 @@ Small fixes (links, typos, alt text) are fine as a pull request. Keep in mind:
 
 ## Anything else
 
-For projects, hiring or questions about the work itself, use
-[ahmershah.dev/#contact](https://ahmershah.dev/#contact) or support@ahmershah.dev. Bugs in one of
+For new projects and hiring, use [sales@ahmershah.dev](mailto:sales@ahmershah.dev); for questions about the work itself, use
+[ahmershah.dev/#contact](https://ahmershah.dev/#contact) or [hey@ahmershah.dev](mailto:hey@ahmershah.dev). Bugs in one of
 the projects belong in that project's own repository.

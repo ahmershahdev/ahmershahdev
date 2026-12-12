@@ -3,7 +3,7 @@
 GitHub profile repository of Syed Ahmer Shah (`github.com/ahmershahdev`). `README.md` is the
 profile page; GitHub Pages serves the repository from `master` at
 <https://ahmershahdev.github.io/ahmershahdev/>. Owner: <https://ahmershah.dev>,
-support@ahmershah.dev.
+hey@ahmershah.dev for general inquiries, support@ahmershah.dev for help.
 
 ## Source of truth
 

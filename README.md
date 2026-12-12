@@ -26,13 +26,13 @@
 
 <p align="center">
   <a href="#02--selected-work"><img src="https://img.shields.io/badge/Projects%20built%20solo-20-4cc22e?style=flat-square&labelColor=0b0d11" alt="20 projects built solo" /></a>
-  <a href="#04--certifications"><img src="https://img.shields.io/badge/Verified%20certificates-29-4cc22e?style=flat-square&labelColor=0b0d11" alt="29 verified certificates" /></a>
+  <a href="#05--certifications"><img src="https://img.shields.io/badge/Verified%20certificates-29-4cc22e?style=flat-square&labelColor=0b0d11" alt="29 verified certificates" /></a>
   <a href="https://ahmershah.dev/blogs"><img src="https://img.shields.io/badge/Articles%20published-87-4cc22e?style=flat-square&labelColor=0b0d11" alt="87 articles published" /></a>
   <img src="https://img.shields.io/github/followers/ahmershahdev?label=GitHub%20followers&style=flat-square&color=1e4fd8&labelColor=0b0d11" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=ahmershahdev&color=1e4fd8&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
-<p align="center"><sub><a href="#01--about">About</a> &nbsp;·&nbsp; <a href="#02--selected-work">Selected work</a> &nbsp;·&nbsp; <a href="#03--stack">Stack</a> &nbsp;·&nbsp; <a href="#04--certifications">Certifications</a> &nbsp;·&nbsp; <a href="#05--education">Education</a> &nbsp;·&nbsp; <a href="#06--find-me-online">Find me online</a></sub></p>
+<p align="center"><sub><a href="#01--about">About</a> &nbsp;·&nbsp; <a href="#02--selected-work">Selected work</a> &nbsp;·&nbsp; <a href="#03--research">Research</a> &nbsp;·&nbsp; <a href="#04--stack">Stack</a> &nbsp;·&nbsp; <a href="#05--certifications">Certifications</a> &nbsp;·&nbsp; <a href="#06--education">Education</a> &nbsp;·&nbsp; <a href="#07--find-me-online">Find me online</a></sub></p>
 
 ---
 
@@ -304,7 +304,15 @@ Twenty projects built solo in 2026. Every one has a case study and a narrated wa
 
 ---
 
-## 03 — Stack
+## 03 — Research
+
+<a href="https://ahmershah.dev/researches"><b>Study 01 · When the moon decides the holiday</b></a><br>
+<sub>An audit of 94 releases of the Python <code>holidays</code> library against Pakistan's official holiday notices, 2007–2026 (266 notice records, 185 holiday-years). Across the 89 primary releases, 68.9% of release × holiday-year pairs matched the full official date set: fixed-date holidays 98.9%, lunar 27.6%. I contribute to the library, which the study discloses.</sub><br>
+<sub>Dataset <a href="https://doi.org/10.5281/zenodo.25132998">doi:10.5281/zenodo.25132998</a> · <a href="https://github.com/ahmershahdev/holiday-library-audit-pakistan">Code and data</a> · <a href="https://orcid.org/0009-0003-8008-8400">ORCID</a> · Manuscript in preparation</sub>
+
+---
+
+## 04 — Stack
 
 <p align="center">
   <a href="https://ahmershah.dev/#skills">
@@ -327,7 +335,7 @@ Twenty projects built solo in 2026. Every one has a case study and a narrated wa
 
 ---
 
-## 04 — Certifications
+## 05 — Certifications
 
 The same 29 credentials shown on [ahmershah.dev](https://ahmershah.dev/#certificates) — every one links to the issuer's own verification page.
 
@@ -365,7 +373,7 @@ The same 29 credentials shown on [ahmershah.dev](https://ahmershah.dev/#certific
 
 ---
 
-## 05 — Education
+## 06 — Education
 
 | Period | Institution | Program |
 |:---|:---|:---|
@@ -376,13 +384,14 @@ The same 29 credentials shown on [ahmershah.dev](https://ahmershah.dev/#certific
 
 ---
 
-## 06 — Find me online
+## 07 — Find me online
 
 [Internet Archive](https://archive.org/details/@syed_ahmer_shah)
 
 <p align="center">
   <a href="https://ahmershah.dev/"><img src="https://img.shields.io/badge/ahmershah.dev-Website-4cc22e?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0d11" alt="Website" /></a>
-  <a href="mailto:support@ahmershah.dev"><img src="https://img.shields.io/badge/support%40ahmershah.dev-Email-4cc22e?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0b0d11" alt="Email support@ahmershah.dev" /></a>
+  <a href="mailto:hey@ahmershah.dev"><img src="https://img.shields.io/badge/hey%40ahmershah.dev-General%20inquiries-4cc22e?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0b0d11" alt="General inquiries at hey@ahmershah.dev" /></a>
+  <a href="mailto:support@ahmershah.dev"><img src="https://img.shields.io/badge/support%40ahmershah.dev-Support-1e4fd8?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0b0d11" alt="Support at support@ahmershah.dev" /></a>
   <a href="https://calendly.com/syedahmershah"><img src="https://img.shields.io/badge/Calendly-Book%20a%20call-1e4fd8?style=for-the-badge&logo=calendly&logoColor=white&labelColor=0b0d11" alt="Book a call on Calendly" /></a>
 </p>
 
