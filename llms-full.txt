@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -71,16 +71,16 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 - OOP: Encapsulation, inheritance, polymorphism — applied in Java, PHP and JS. Certified by: Amazon Junior Software Developer, Become a Software Developer, Java (Basic) Certificate, Python (Basic) Certificate.
 
 ### Platforms & Tools — Shipping and selling.
-- Docker Compose: Local Django, worker and MariaDB services.
+- Docker Compose: Local service containers, repeatable verification and bounded previews.
 - Git: Branching, rebasing, disciplined history (learned the hard way). Certified by: Amazon Junior Software Developer, IBM DevOps and Software Engineering, Fullstack Development, Software Engineer Intern Certificate.
-- Playwright: English and Urdu journeys plus concurrency checks with separate sessions.
+- Playwright: Multilingual journeys and workflow checks in isolated browser sessions.
 - GitHub: PRs, Actions, CI security gates on every push. Certified by: Amazon Junior Software Developer, IBM DevOps and Software Engineering, Software Engineer Intern Certificate.
 - Shopify: Store setup, theme customisation and launch.
 - SEO: Structured data, sitemaps, canonicals, Core Web Vitals. Certified by: IBM DevOps and Software Engineering, Fullstack Development.
 
 ### AI Toolkit — Models I build and think with.
 - ChatGPT: Daily pair-programmer for planning and debugging. Certified by: AI Fundamentals Certification.
-- Codex: Implementation and verification. ArticleGap · GPT-6.2 Sol, high effort.
+- Codex: Implementation and verification across shipped projects.
 - Claude: Long-context reasoning, reviews and writing.
 - Claude Code: Terminal agent — automating development tasks.
 - Gemini: Multimodal research and second opinions. Certified by: AI Fundamentals Certification.
@@ -122,6 +122,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### ClosureImpact — Trading Volume Around Exchange Closures (2026)
+Trace trading volume around an unexpected close.
+ClosureImpact studies whether trading shifts into nearby sessions or to other exchanges after a market closure. Its report and local explorer present estimates, prediction intervals, diagnostics and the evidence behind each result.
+I started with an exchange calendar question and turned it into a study I could test. In the published PSX case, volume was 39.4% above forecast over the first three open sessions, with a prediction interval wide enough to include a drop. A synthetic donor shock then showed how a significant estimate could still fail its comparison checks.
+Role: Solo build · research design, Python estimators, reproducible report and release verification. Stack: Python, pandas, pgmpy, skpro, statsmodels, Streamlit, MkDocs, Docker Compose, Playwright. Security baseline: Bounded CSV and gzip validation, ClamAV scanning in Docker, CSRF-checked uploads, Loopback gateway and rate limits.
+Metrics: 1 published exchange closure case · 3 comparison methods · 4 exchange calendars in the benchmark · 95 Python tests at the release review.
+Highlights: Reviewed notices distinguish the dates an exchange was closed from the dates people learned about it. Three estimators share the same workflow. The report keeps their assumptions and diagnostic failures alongside the point estimates. Known-effect simulations support repeatable comparisons across four exchange calendars. The explorer accepts authorized CSVs and serves reproducible downloads with the estimate, interval and individual check flags.
+How it works: A pgmpy causal graph derives the baseline adjustment set and states the assumptions separately from the fitted results. A fixed-seed benchmark records the simulated truth, prediction intervals and counts of missing fits. The bounded upload pipeline validates CSV and gzip in memory. The local Docker preview uses ClamAV and verifies upload controls. Three isolated browser sessions checked the report, explorer, and distinct synthetic uploads. The report build keeps downloadable tables and diagnostic flags.
+Links: Source on GitHub: https://github.com/ahmershahdev/closureimpact; Case study: https://ahmershah.dev/blogs/closureimpact-case-study-market-closure-volume; Article: https://ahmershah.dev/blogs/a-trading-rebound-can-fail-its-own-checks
 
 ### ArticleGap — WikiProject Gaps and Editing Work Lists (2026)
 Find possible Wikipedia gaps. Share the work.
@@ -517,6 +527,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 45. [A Draft Isn't Hidden If Search Can Find It](https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it)
 46. [A Missing Wikipedia Language Link Is Only a Clue](https://ahmershah.dev/blogs/a-missing-wikipedia-language-link)
 47. [ArticleGap: From WikiProject Assessments to Editing Queues](https://ahmershah.dev/blogs/articlegap-case-study)
+48. [A Trading Rebound Can Fail Its Own Checks](https://ahmershah.dev/blogs/a-trading-rebound-can-fail-its-own-checks)
+49. [ClosureImpact Case Study: Measuring Volume Around Market Closures](https://ahmershah.dev/blogs/closureimpact-case-study-market-closure-volume)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -535,8 +547,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (85)
+## All articles (87)
 
+- 2026-12-12 — [A Trading Rebound Can Fail Its Own Checks](https://ahmershah.dev/blogs/a-trading-rebound-can-fail-its-own-checks) — Two simulations from ClosureImpact show what happens when a comparison market is hit by a separate shock. (tags: closureimpact, causal-inference, synthetic-control, statistics, python, research; 2 min)
+- 2026-12-12 — [ClosureImpact Case Study: Measuring Volume Around Market Closures](https://ahmershah.dev/blogs/closureimpact-case-study-market-closure-volume) — A reproducible study of trading around a PSX closure, with prediction intervals, comparison diagnostics and evidence from a synthetic benchmark. (tags: closureimpact, case-study, causal-inference, python, research, reproducibility; 2 min)
 - 2026-12-11 — [ArticleGap: From WikiProject Assessments to Editing Queues](https://ahmershah.dev/blogs/articlegap-case-study) — Django, Wikimedia APIs and MariaDB behind ArticleGap, with mixed ranking results and a two-account concurrency check. (tags: articlegap, case-study, django, wikimedia, vue, mariadb, docker, playwright; 3 min)
 - 2026-12-11 — [A Missing Wikipedia Language Link Is Only a Clue](https://ahmershah.dev/blogs/a-missing-wikipedia-language-link) — A practical look at finding missing Wikipedia articles with language links, redirects and WikiProject assessments. (tags: articlegap, wikipedia, mediawiki, wikidata, urdu, django, open-source; 2 min)
 - 2026-12-11 — [A Draft Isn't Hidden If Search Can Find It](https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it) — How to keep unapproved text out of PostgreSQL full-text search, and the ways a review step can still leak: titles, gaps and first uploads. (tags: archivell, postgresql, search, security, java, spring-boot, engineering-logs; 5 min)
