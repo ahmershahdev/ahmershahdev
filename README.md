@@ -73,6 +73,8 @@ Twenty-one projects built solo in 2026. Every one has a case study and a narrate
 <a href="https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output">Case study</a> · <a href="https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too">Article</a> · <a href="https://ahmershah.dev/projects/cronwitness/walkthrough-720.mp4">Video 1:15</a> · <a href="https://github.com/ahmershahdev/cronwitness">Source</a> · <a href="https://github.com/ahmershahdev/cronwitness/wiki">Wiki</a>
 <br>
 <sub>Artifact Hub · <a href="https://artifacthub.io/packages/helm/cronwitness/cronwitness">Helm chart</a> · <a href="https://artifacthub.io/packages/headlamp/cronwitness-headlamp/cronwitness">Headlamp plugin</a></sub>
+<br>
+<sub>Source mirrors · <a href="https://gitlab.com/ahmershahdev/cronwitness">GitLab</a> · <a href="https://bitbucket.org/ahmershahdev/cronwitness">Bitbucket</a> · <a href="https://codeberg.org/ahmershahdev/cronwitness">Codeberg</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/closureimpact"><img src="assets/projects/closureimpact.webp" width="100%" alt="ClosureImpact's research report shows the PSX result and its wide prediction interval" /></a>
