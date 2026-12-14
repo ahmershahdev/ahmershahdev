@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-12-12
+Last updated: 2026-12-14
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -22,7 +22,9 @@ Facts: based in Hyderabad, PK; time zone Asia/Karachi (UTC+5); building since 20
 
 ## Contact
 
-- Support / projects: support@ahmershah.dev
+- General inquiries: hey@ahmershah.dev
+- New projects and quotes: sales@ahmershah.dev
+- Support: support@ahmershah.dev
 - Personal: syedahmershahofficial@gmail.com
 - Phone / WhatsApp: +92 370 4831994 (https://wa.me/923704831994)
 - Book a Zoom / Google Meet call: https://calendly.com/syedahmershah
@@ -122,6 +124,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### CronWitness — Kubernetes CronJob Output Verification (2026)
+See what a completed CronJob actually produced.
+CronWitness checks the rows, objects, and HTTP results produced by scheduled Kubernetes jobs. A Witness defines the output a CronJob should produce. Headlamp shows whether the Job finished and whether the output met that expectation.
+The kind demo runs two exports that both finish successfully. The first writes three rows and the second writes zero. That small discrepancy drove the design of the Witness status, the Headlamp run view, and the release checks that verify the exact image installed by Helm.
+Role: Solo build · Python operator, Kubernetes API, Headlamp plugin and release packaging. Stack: Python 3.13, Kopf, Kubernetes, FastAPI, TimescaleDB, React, TypeScript, Headlamp, Helm, kind, Playwright, GitHub Actions. Security baseline: Namespace-scoped operator, Named Secret access, Read-only credentials for output checks, Signed amd64 and arm64 images.
+Metrics: 3 vs 0 rows written by two completed demo Jobs · 4 built-in check types · 4 output verdict states · 2 signed container architectures.
+Highlights: Declare PostgreSQL, MySQL, S3-compatible object, and HTTP checks without changing the Job. Review the Kubernetes result, output verdict, observed value, and check reason in one Headlamp view. Track missed, late, overlapping, and stuck runs with the CronJob's schedule and time zone. Keep recent runs in Witness status. Optional TimescaleDB history and a read-only FastAPI service preserve results for longer.
+How it works: Match Jobs through their controller owner references and the CronJob UID. Mark an older unchecked run Unverified if a newer run finishes first. Checks against a shared output can describe only what is present when they run. Store history by Witness UID, finish time, and Job UID. Output baselines expose the median, spread, and sample count behind an anomaly verdict. The kind demo verifies opposite verdicts for two completed PostgreSQL exports. The browser test checks filtering, run selection, mobile verdict visibility, and the built-in CronJob panel.
+Links: Project documentation: https://cronwitness.ahmershah.dev/; Source on GitHub: https://github.com/ahmershahdev/cronwitness; Case study: https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output; Article: https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too
 
 ### ClosureImpact — Trading Volume Around Exchange Closures (2026)
 Trace trading volume around an unexpected close.
@@ -529,6 +541,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 47. [ArticleGap: From WikiProject Assessments to Editing Queues](https://ahmershah.dev/blogs/articlegap-case-study)
 48. [A Trading Rebound Can Fail Its Own Checks](https://ahmershah.dev/blogs/a-trading-rebound-can-fail-its-own-checks)
 49. [ClosureImpact Case Study: Measuring Volume Around Market Closures](https://ahmershah.dev/blogs/closureimpact-case-study-market-closure-volume)
+50. [A Row Count Has a Timestamp Too](https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too)
+51. [CronWitness Case Study — Verifying Kubernetes Job Output](https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -547,8 +561,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (87)
+## All articles (89)
 
+- 2026-12-14 — [A Row Count Has a Timestamp Too](https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too) — How CronWitness keeps a late measurement from being attributed to the wrong Kubernetes Job. (tags: cronwitness, kubernetes, observability, postgresql, cronjob; 2 min)
+- 2026-12-14 — [CronWitness Case Study — Verifying Kubernetes Job Output](https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output) — A PostgreSQL export, separate execution and output verdicts, and what it took to verify the Helm release. (tags: cronwitness, case-study, kubernetes, python, headlamp, helm; 2 min)
 - 2026-12-12 — [A Trading Rebound Can Fail Its Own Checks](https://ahmershah.dev/blogs/a-trading-rebound-can-fail-its-own-checks) — Two simulations from ClosureImpact show what happens when a comparison market is hit by a separate shock. (tags: closureimpact, causal-inference, synthetic-control, statistics, python, research; 2 min)
 - 2026-12-12 — [ClosureImpact Case Study: Measuring Volume Around Market Closures](https://ahmershah.dev/blogs/closureimpact-case-study-market-closure-volume) — A reproducible study of trading around a PSX closure, with prediction intervals, comparison diagnostics and evidence from a synthetic benchmark. (tags: closureimpact, case-study, causal-inference, python, research, reproducibility; 2 min)
 - 2026-12-11 — [ArticleGap: From WikiProject Assessments to Editing Queues](https://ahmershah.dev/blogs/articlegap-case-study) — Django, Wikimedia APIs and MariaDB behind ArticleGap, with mixed ranking results and a two-account concurrency check. (tags: articlegap, case-study, django, wikimedia, vue, mariadb, docker, playwright; 3 min)
