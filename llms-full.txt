@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-12-14
+Last updated: 2026-12-16
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -124,6 +124,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### DeleteSense — Kubernetes Deletion Impact (2026)
+See what depends on a Kubernetes resource before you delete it.
+DeleteSense traces Kubernetes references before a resource is deleted. It shows the workloads and fields involved, groups effects by when they can surface, and reports gaps caused by denied reads.
+A kind test deletes a Secret used by checkout. The original Pod remains Ready, while a new Pod fails to configure its container. That split shaped the impact categories and the decision to show the reference field in every report.
+Role: Solo build · Rust CLI, Kubernetes admission, policy and release packaging. Stack: Rust, kube-rs, Axum, Tokio, petgraph, Kubernetes, Kubewarden, WebAssembly, Helm, Krew, kind, Playwright, GitHub Actions. Security baseline: Metadata-only Secret discovery, Incomplete reads surface in reports, Warn-first admission, Signed releases.
+Metrics: 1 Ready original Pod after the fixture Secret was deleted · 1 blocked new Pod in the same rollout fixture · 3 effect categories · 3 Artifact Hub packages.
+Highlights: Preview supported resource deletions with kubectl and get JSON output for automation. Trace exact reference fields and distinguish immediate effects, restart failures, and degraded behavior. Read Secret metadata only and report incomplete inspection when permissions prevent reads. Start the full-graph webhook in warn mode or use Kubewarden for supported direct references.
+How it works: The Rust graph crate keeps extraction and effect classification independent of Kubernetes I/O. The kind test asserts that the original Pod stays Ready and the next Pod enters CreateContainerConfigError. A Pods-only identity still sees an existing Pod reference while the report records denied Deployment and target reads. The public site uses sample data. The walkthrough also includes terminal footage from a real disposable cluster.
+Links: Project documentation: https://deletesense.ahmershah.dev/; Source on GitHub: https://github.com/ahmershahdev/deletesense; Case study: https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact; Article: https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails; Krew plugin: https://artifacthub.io/packages/krew/deletesense-krew/deletesense; Helm chart: https://artifacthub.io/packages/helm/deletesense-helm/deletesense; Kubewarden policy: https://artifacthub.io/packages/kubewarden/deletesense-kubewarden/deletesense
 
 ### CronWitness — Kubernetes CronJob Output Verification (2026)
 See what a completed CronJob actually produced.
@@ -543,6 +553,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 49. [ClosureImpact Case Study: Measuring Volume Around Market Closures](https://ahmershah.dev/blogs/closureimpact-case-study-market-closure-volume)
 50. [A Row Count Has a Timestamp Too](https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too)
 51. [CronWitness Case Study — Verifying Kubernetes Job Output](https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output)
+52. [A Kubernetes Delete Can Succeed While the Next Pod Fails](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails)
+53. [DeleteSense Case Study — Predicting Kubernetes Deletion Impact](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -561,8 +573,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (89)
+## All articles (91)
 
+- 2026-12-15 — [A Kubernetes Delete Can Succeed While the Next Pod Fails](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails) — A reproducible Secret deletion shows why Pod readiness, reference checks, and permissions answer different questions before a Kubernetes change. (tags: kubernetes, deletesense, sre, secrets; 3 min)
+- 2026-12-15 — [DeleteSense Case Study — Predicting Kubernetes Deletion Impact](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact) — How a required Secret reference in a real kind test shaped a Rust preflight tool, two admission paths, and signed Kubernetes packages. (tags: deletesense, case-study, kubernetes, rust, helm; 5 min)
 - 2026-12-14 — [A Row Count Has a Timestamp Too](https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too) — How CronWitness keeps a late measurement from being attributed to the wrong Kubernetes Job. (tags: cronwitness, kubernetes, observability, postgresql, cronjob; 5 min)
 - 2026-12-14 — [CronWitness Case Study — Verifying Kubernetes Job Output](https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output) — A PostgreSQL export, separate execution and output verdicts, and what it took to verify the Helm release. (tags: cronwitness, case-study, kubernetes, python, headlamp, helm; 5 min)
 - 2026-12-12 — [A Trading Rebound Can Fail Its Own Checks](https://ahmershah.dev/blogs/a-trading-rebound-can-fail-its-own-checks) — Two simulations from ClosureImpact show what happens when a comparison market is hit by a separate shock. (tags: closureimpact, causal-inference, synthetic-control, statistics, python, research; 2 min)
