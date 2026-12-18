@@ -71,6 +71,8 @@ Twenty-four projects built solo in 2026. Every one has a case study and a narrat
 <sub>Python · sktime · skpro · scikit-base · pandas · NumPy · holidays · hijridate · exchange-calendars · pytest · Hypothesis · MkDocs · Cloudflare Workers · Docker Compose · Playwright · GitHub Actions</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting">Case study</a> · <a href="https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast">Article</a> · <a href="https://ahmershah.dev/projects/holicast/walkthrough-720.mp4">Video 1:16</a> · <a href="https://github.com/ahmershahdev/holicast">Source</a> · <a href="https://holicast.ahmershah.dev/">Live</a> · <a href="https://github.com/ahmershahdev/holicast/releases/tag/v0.1.0">v0.1.0</a>
+<br>
+<sub>Source mirrors · <a href="https://gitlab.com/ahmershahdev/holicast">GitLab</a> · <a href="https://bitbucket.org/ahmershahdev/holicast">Bitbucket</a> · <a href="https://codeberg.org/ahmershahdev/holicast">Codeberg</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/grantlapse"><img src="assets/projects/grantlapse.webp" width="100%" alt="GrantLapse project overview showing time-limited database access" /></a>
