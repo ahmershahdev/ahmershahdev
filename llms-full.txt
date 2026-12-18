@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -124,6 +124,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### GrantLapse — Temporary Database Access (2026)
+Request, approve and automatically remove temporary database access.
+GrantLapse issues a unique temporary login for an independently approved database access request. PostgreSQL, MySQL and SQL Server grants are reconciled through expiry or early revocation, with an audit trail and scoped credential retrieval.
+A database login can survive its ticket, and an open session can survive its password expiry. That gap shaped the controller's cleanup order, restart sweep, immutable request identity and shared database lifecycle contract.
+Role: Solo build · Java operator, database adapters, Angular workspace and release packaging. Stack: Java 21, Quarkus, Quarkus Operator SDK, Angular, TypeScript, PostgreSQL, MySQL, SQL Server, Flyway, Kubernetes, Testcontainers, Helm, OLM, kind, Playwright, GitHub Actions. Security baseline: Authenticated immutable requester, Independent approval, Owned credential Secret, Retryable expiry and session cleanup, Scoped database permissions.
+Metrics: 3 database engines exercised in CI · 5 independent clients in the kind demo · 100 concurrent dashboard reads in the demo · v1.0.1 stable signed release.
+Highlights: Declare database servers, predefined roles, maximum durations and independent approvers using Kubernetes resources. Request, review and revoke access in an Angular workspace using OIDC and PKCE. Disable logins, terminate sessions and remove database principals and credential Secrets, including after controller restarts. Keep an append-only PostgreSQL audit ledger, CSV exports, notification delivery state and removal metrics.
+How it works: The framework-free core validates durations and transitions. Engine adapters share a lifecycle contract with engine-specific identifier quoting and cleanup. Admission stamps the authenticated requester. The decision endpoint and grant issuer independently reject self-approval. The dashboard and credential API hide credentials for requests pending deletion, a boundary hardened in v1.0.1. The kind demo exercises five independent clients and three engines, including 100 concurrent dashboard reads. The portfolio recording uses the browser test fixture with synthetic identities and records.
+Links: Project documentation: https://grantlapse.ahmershah.dev/; Source on GitHub: https://github.com/ahmershahdev/grantlapse; Case study: https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access; Article: https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start; Helm chart: https://artifacthub.io/packages/helm/grantlapse/grantlapse; OLM bundle: https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse
 
 ### DeleteSense — Kubernetes Deletion Impact (2026)
 See what depends on a Kubernetes resource before you delete it.
@@ -555,6 +565,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 51. [CronWitness Case Study — Verifying Kubernetes Job Output](https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output)
 52. [A Kubernetes Delete Can Succeed While the Next Pod Fails](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails)
 53. [DeleteSense Case Study — Predicting Kubernetes Deletion Impact](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact)
+54. [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start)
+55. [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -573,8 +585,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (91)
+## All articles (93)
 
+- 2026-12-18 — [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start) — What building GrantLapse taught me about expiring database logins, existing sessions, interrupted revocation, object ownership, and testing temporary access across three engines. (tags: databases, grantlapse, kubernetes, security, sre; 6 min)
+- 2026-12-18 — [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access) — Building a Java Kubernetes operator that binds database grants to independent approval, removes sessions and credentials, and survives interrupted cleanup across three database engines. (tags: grantlapse, case-study, kubernetes, java, databases; 7 min)
 - 2026-12-15 — [A Kubernetes Delete Can Succeed While the Next Pod Fails](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails) — A reproducible Secret deletion shows why Pod readiness, reference checks, and permissions answer different questions before a Kubernetes change. (tags: kubernetes, deletesense, sre, secrets; 3 min)
 - 2026-12-15 — [DeleteSense Case Study — Predicting Kubernetes Deletion Impact](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact) — How a required Secret reference in a real kind test shaped a Rust preflight tool, two admission paths, and signed Kubernetes packages. (tags: deletesense, case-study, kubernetes, rust, helm; 5 min)
 - 2026-12-14 — [A Row Count Has a Timestamp Too](https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too) — How CronWitness keeps a late measurement from being attributed to the wrong Kubernetes Job. (tags: cronwitness, kubernetes, observability, postgresql, cronjob; 5 min)
