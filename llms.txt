@@ -16,7 +16,7 @@
 - [Google knowledge panel](https://share.google/PzrJo1B8KbhAWnwvb): claimed by Syed Ahmer Shah.
 - [Full context for LLMs](https://ahmershah.dev/llms-full.txt): expanded profile, every skill, service, certificate, review and article.
 - [Projects](https://ahmershah.dev/projects): every project as an exhibit with stack, metrics and a page per project.
-- [Research](https://ahmershah.dev/researches): studies with open data. Study 01 checks three open-source holiday libraries (Python holidays, JavaScript date-holidays, Java Jollyday) against Pakistan's official holiday notices, audits 94 releases of the Python library and compares library calendars in six South Asian countries (dataset: https://doi.org/10.5281/zenodo.25132997; manuscript complete, not yet peer reviewed).
+- [Research](https://ahmershah.dev/researches): studies with open data. Study 01 checks three open-source holiday libraries (Python holidays, JavaScript date-holidays, Java Jollyday) against Pakistan's official holiday notices, audits 94 releases of the Python library and compares library calendars in six South Asian countries (dataset: https://doi.org/10.5281/zenodo.25132997; manuscript under peer review).
 - [Every article](https://ahmershah.dev/blogs#archive-h): the full archive by year; series pages at https://ahmershah.dev/blogs/series/<slug>.
 - [Privacy Policy](https://ahmershah.dev/privacy-policy) · [Terms of Service](https://ahmershah.dev/terms-of-service) · [Sitemap](https://ahmershah.dev/sitemap.xml)
 

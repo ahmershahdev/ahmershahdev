@@ -356,7 +356,7 @@ Twenty-three projects built solo in 2026. Every one has a case study and a narra
 
 <a href="https://ahmershah.dev/researches"><b>Study 01 · When the moon decides the holiday</b></a><br>
 <sub>Three open-source holiday libraries checked against Pakistan's official holiday notices, 2007–2026 (266 notice records, 185 holiday-years). Across 89 primary releases of the Python <code>holidays</code> library, 68.9% of release × holiday-year pairs matched the full official date set: fixed-date holidays 98.9%, lunar 27.6%. In the latest tested releases, JavaScript <code>date-holidays</code> 4.0.1, Java Jollyday 2.25.0 and <code>holidays</code> v0.105 matched 63.8%, 66.5% and 70.8% of holiday-years (lunar: 12.7%, 19.7%, 31.0%). Across six South Asian countries, library pairs listed identical dates in 3 of 240 pair-years. I contribute to <code>holidays</code>, which the study discloses.</sub><br>
-<sub>Dataset (latest v2.0) <a href="https://doi.org/10.5281/zenodo.25132997">doi:10.5281/zenodo.25132997</a> · <a href="https://github.com/ahmershahdev/holiday-library-audit-pakistan">Code and data</a> · <a href="https://orcid.org/0009-0003-8008-8400">ORCID</a> · Manuscript complete</sub>
+<sub>Dataset (latest v2.0) <a href="https://doi.org/10.5281/zenodo.25132997">doi:10.5281/zenodo.25132997</a> · <a href="https://github.com/ahmershahdev/holiday-library-audit-pakistan">Code and data</a> · <a href="https://orcid.org/0009-0003-8008-8400">ORCID</a> · Under peer review</sub>
 
 ---
 
