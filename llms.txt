@@ -125,8 +125,8 @@
 
 ## Articles (93, newest first)
 
-- [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start): What building GrantLapse taught me about expiring database logins, existing sessions, interrupted revocation, object ownership, and testing temporary access across three engines.
-- [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access): Building a Java Kubernetes operator that binds database grants to independent approval, removes sessions and credentials, and survives interrupted cleanup across three database engines.
+- [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start): Lessons from GrantLapse on expiring database logins, existing sessions, interrupted revocation, ownership and recovery across three engines.
+- [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access): Building a Java Kubernetes operator for independently approved database access, reliable expiry, session cleanup and recovery across three engines.
 - [A Kubernetes Delete Can Succeed While the Next Pod Fails](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails): A reproducible Secret deletion shows why Pod readiness, reference checks, and permissions answer different questions before a Kubernetes change.
 - [DeleteSense Case Study — Predicting Kubernetes Deletion Impact](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact): How a required Secret reference in a real kind test shaped a Rust preflight tool, two admission paths, and signed Kubernetes packages.
 - [A Row Count Has a Timestamp Too](https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too): How CronWitness keeps a late measurement from being attributed to the wrong Kubernetes Job.

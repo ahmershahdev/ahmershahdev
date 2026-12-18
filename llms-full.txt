@@ -419,7 +419,7 @@ Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study ·
 - GitHub (@ahmershahdev): https://github.com/ahmershahdev — Commerza and open repos
 - GitLab (@ahmershahdev): https://gitlab.com/ahmershahdev — Mirror of every public repo
 - Bitbucket (ahmershahdev): https://bitbucket.org/ahmershahdev/ — Mirror of every repo
-- Codeberg (@ahmershahdev): https://codeberg.org/ahmershahdev — Archive of the eight case-study projects
+- Codeberg (@ahmershahdev): https://codeberg.org/ahmershahdev — Archived case-study source repositories
 - Google Developer (g.dev/syedahmershah): https://g.dev/syedahmershah — Google Developer Program profile
 - Peerlist (syedahmershah): https://peerlist.io/syedahmershah — Builder profile and projects
 - KDE Invent (@ahmershahdev): https://invent.kde.org/ahmershahdev — KDE community GitLab
@@ -587,8 +587,8 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 
 ## All articles (93)
 
-- 2026-12-18 — [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start) — What building GrantLapse taught me about expiring database logins, existing sessions, interrupted revocation, object ownership, and testing temporary access across three engines. (tags: databases, grantlapse, kubernetes, security, sre; 6 min)
-- 2026-12-18 — [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access) — Building a Java Kubernetes operator that binds database grants to independent approval, removes sessions and credentials, and survives interrupted cleanup across three database engines. (tags: grantlapse, case-study, kubernetes, java, databases; 7 min)
+- 2026-12-18 — [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start) — Lessons from GrantLapse on expiring database logins, existing sessions, interrupted revocation, ownership and recovery across three engines. (tags: databases, grantlapse, kubernetes, security, sre; 6 min)
+- 2026-12-18 — [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access) — Building a Java Kubernetes operator for independently approved database access, reliable expiry, session cleanup and recovery across three engines. (tags: grantlapse, case-study, kubernetes, java, databases; 7 min)
 - 2026-12-15 — [A Kubernetes Delete Can Succeed While the Next Pod Fails](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails) — A reproducible Secret deletion shows why Pod readiness, reference checks, and permissions answer different questions before a Kubernetes change. (tags: kubernetes, deletesense, sre, secrets; 3 min)
 - 2026-12-15 — [DeleteSense Case Study — Predicting Kubernetes Deletion Impact](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact) — How a required Secret reference in a real kind test shaped a Rust preflight tool, two admission paths, and signed Kubernetes packages. (tags: deletesense, case-study, kubernetes, rust, helm; 5 min)
 - 2026-12-14 — [A Row Count Has a Timestamp Too](https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too) — How CronWitness keeps a late measurement from being attributed to the wrong Kubernetes Job. (tags: cronwitness, kubernetes, observability, postgresql, cronjob; 5 min)

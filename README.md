@@ -73,6 +73,8 @@ Twenty-three projects built solo in 2026. Every one has a case study and a narra
 <a href="https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access">Case study</a> · <a href="https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start">Article</a> · <a href="https://ahmershah.dev/projects/grantlapse/walkthrough-720.mp4">Video 1:14</a> · <a href="https://github.com/ahmershahdev/grantlapse">Source</a> · <a href="https://github.com/ahmershahdev/grantlapse/wiki">Wiki</a>
 <br>
 <sub>Artifact Hub · <a href="https://artifacthub.io/packages/helm/grantlapse/grantlapse">Helm chart</a> · <a href="https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse">OLM bundle</a></sub>
+<br>
+<sub>Source mirrors · <a href="https://gitlab.com/ahmershahdev/grantlapse">GitLab</a> · <a href="https://bitbucket.org/ahmershahdev/grantlapse">Bitbucket</a> · <a href="https://codeberg.org/ahmershahdev/grantlapse">Codeberg</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/deletesense"><img src="assets/projects/deletesense.webp" width="100%" alt="DeleteSense traces Secret references and labels their impact on restart" /></a>
