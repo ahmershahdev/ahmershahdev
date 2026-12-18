@@ -125,6 +125,16 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 
 ## Projects
 
+### HoliCast — Calendar-aware Time Series Forecasting (2026)
+Forecast the dates that move.
+HoliCast adds reusable calendar features to existing forecasting models, including distance to holidays, bridge days, Ramadan phases, exchange closures and uncertain dates. Dated observations and weighted candidate scenarios preserve the information available at each forecast origin.
+The German electricity comparison favored holiday-distance features near fixed holidays, but seasonal naive performed best across the Turkish market-supply evaluation. That contrast, together with holiday-specific interval undercoverage, shaped the decision to report each date category, retain strong baselines and state the research limitations explicitly.
+Role: Solo build · Python estimators, temporal evaluation, probabilistic forecasts and documentation delivery. Stack: Python, sktime, skpro, scikit-base, pandas, NumPy, holidays, hijridate, exchange-calendars, pytest, Hypothesis, MkDocs, Cloudflare Workers, Docker Compose, Playwright, GitHub Actions. Security baseline: Fresh CSP nonces, Read-only documentation delivery, Scoped benchmark output paths, Verified dataset hashes, Rate-limit binding and fingerprinted assets.
+Metrics: 5 calendar feature transformers · 4,486 MW German holiday MAE across seven holiday observations · 59 Python tests in the development-preview audit · 5 independent Docker browser users.
+Highlights: Use five independent sktime-compatible transformers with stable output columns across forecast horizons. Combine weighted candidate-date forecasts into a skpro predictive distribution and update the weights after confirmation. Reproduce the German, Turkish and seeded synthetic benchmarks with point-in-time calendar observations and grouped mean absolute errors. Install the v0.1.0 development preview from GitHub with wheel, source archive and verified SHA-256 checksums.
+How it works: Calendar records separate the event day from known_at; the cutoff selects only observations available when issuing the forecast. Historical date revisions use publication dates, while estimated lunar dates are explicitly labelled and retrospective evidence is identified as exploratory. The synthetic and empirical reports include baseline wins and conditional coverage gaps, including limited holiday sample sizes. Five independent Docker browser users exercised the documentation, error recovery, nonce security, accessibility and bounded rate-limit probes. The accessibility scan found unfocusable scrollable benchmark tables; labelled keyboard-focusable groups fixed the problem.
+Links: Project documentation: https://holicast.ahmershah.dev/; Source on GitHub: https://github.com/ahmershahdev/holicast; v0.1.0 preview release: https://github.com/ahmershahdev/holicast/releases/tag/v0.1.0; Case study: https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting; Engineering article: https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast
+
 ### GrantLapse — Temporary Database Access (2026)
 Request, approve and automatically remove temporary database access.
 GrantLapse issues a unique temporary login for an independently approved database access request. PostgreSQL, MySQL and SQL Server grants are reconciled through expiry or early revocation, with an audit trail and scoped credential retrieval.
@@ -567,6 +577,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 53. [DeleteSense Case Study — Predicting Kubernetes Deletion Impact](https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact)
 54. [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start)
 55. [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access)
+56. [A Holiday Date Is Not Enough for a Forecast](https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast)
+57. [HoliCast Case Study: Building Calendar-aware Forecasting](https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -585,8 +597,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (93)
+## All articles (95)
 
+- 2026-12-18 — [A Holiday Date Is Not Enough for a Forecast](https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast) — Why holiday publication dates, fixed feature columns, strong baselines and conditional interval coverage matter when evaluating moving-date forecasts. (tags: forecasting, holicast, python, time-series, testing; 3 min)
+- 2026-12-18 — [HoliCast Case Study: Building Calendar-aware Forecasting](https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting) — Five sktime-compatible transformers, dated holiday records and probabilistic scenarios, with electricity benchmarks and real failure cases. (tags: holicast, case-study, python, forecasting, reproducibility, testing; 5 min)
 - 2026-12-18 — [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start) — Lessons from GrantLapse on expiring database logins, existing sessions, interrupted revocation, ownership and recovery across three engines. (tags: databases, grantlapse, kubernetes, security, sre; 6 min)
 - 2026-12-18 — [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access) — Building a Java Kubernetes operator for independently approved database access, reliable expiry, session cleanup and recovery across three engines. (tags: grantlapse, case-study, kubernetes, java, databases; 7 min)
 - 2026-12-15 — [A Kubernetes Delete Can Succeed While the Next Pod Fails](https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails) — A reproducible Secret deletion shows why Pod readiness, reference checks, and permissions answer different questions before a Kubernetes change. (tags: kubernetes, deletesense, sre, secrets; 3 min)
