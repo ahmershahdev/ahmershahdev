@@ -73,6 +73,8 @@ Twenty-five projects built solo in 2026. Every one has a case study and a narrat
 <a href="https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks">Case study</a> · <a href="https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise">Article</a> · <a href="https://ahmershah.dev/projects/hooklarder/walkthrough-720.mp4">Video 1:51</a> · <a href="https://github.com/ahmershahdev/hooklarder">Source</a> · <a href="https://hooklarder.ahmershah.dev/">Live</a> · <a href="https://github.com/ahmershahdev/hooklarder/releases/tag/v1.0.5">v1.0.5</a>
 <br>
 <sub>Artifact Hub · <a href="https://artifacthub.io/packages/helm/hooklarder/hooklarder">Helm chart</a> · <a href="https://artifacthub.io/packages/tekton-task/hooklarder-tekton/hooklarder-replay">Tekton task</a></sub>
+<br>
+<sub>Source mirrors · <a href="https://gitlab.com/ahmershahdev/hooklarder">GitLab</a> · <a href="https://bitbucket.org/ahmershahdev/hooklarder">Bitbucket</a> · <a href="https://codeberg.org/ahmershahdev/hooklarder">Codeberg</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/holicast"><img src="assets/projects/holicast.webp" width="100%" alt="HoliCast documentation homepage with three weighted holiday forecast scenarios" /></a>
