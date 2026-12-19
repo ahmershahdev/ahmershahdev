@@ -125,6 +125,17 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 
 ## Projects
 
+### HookLarder — Durable Webhook Archive and Replay (2026)
+Keep every webhook, detect format changes and replay on demand.
+HookLarder is a self-hosted webhook archive that verifies original signed bytes, durably accepts events, detects structural payload changes and replays retained events through a controlled delivery queue.
+A provider can exhaust its retry window after a handler fails on a changed payload. This led to a durable intake boundary, immutable event identity, versioned schema observations and a replay workflow that preserves delivery evidence.
+Role: Solo build · Durable intake, delivery recovery, schema inference, console and release packaging. Stack: Node.js 24, TypeScript, NestJS, MongoDB, NATS JetStream, React, Vite, Vitest, Playwright, Docker Compose, Kubernetes, Helm, Tekton, GitHub Actions. Security baseline: Raw-body HMAC verification, AES-256-GCM storage, Per-source redaction and retention, OIDC roles and session-bound CSRF, Destination DNS checks and blocked private addresses by default.
+Metrics: 393 tests passed in December 19 CI · 100% coverage across four measured metrics · 2,250 verified original deliveries in stress run · 4.33 s courier recovery in stress run.
+Highlights: Verify GitHub, generic HMAC, Stripe, Shopify and Standard Webhooks v1 signatures before storing raw bytes. Deliver and retry asynchronously with NATS JetStream, stable event IDs, deduplication and delivery history. Compare versioned payload shapes, review added, removed and retyped fields, and approve or reset baselines. Filter the archive, preview a saved event set and replay at a controlled rate, or exercise it through Tekton. Install v1.0.5 through Docker Compose or signed images, Helm and Tekton packages.
+How it works: Intake acknowledges only after MongoDB persistence. Courier scans pending work and records delivery attempts; delivery remains at least once. Pure TypeScript shape inference merges optional, nullable and heterogeneous array fields. Observations reference the original baseline version. The documented 64-client stress run verified 2,250 original deliveries, including 250 accepted while courier was stopped, with recovery in 4.33 seconds. The December 19, 2026 coverage run passed 393 tests across 49 files and measured 100% coverage per file across all four metrics for 53 application TypeScript sources. Portfolio screenshots and narrated walkthrough use documented synthetic fixture events and redacted samples.
+Project page: https://ahmershah.dev/projects/hooklarder.
+Links: Project documentation: https://hooklarder.ahmershah.dev/; Source on GitHub: https://github.com/ahmershahdev/hooklarder; Case study: https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks; Engineering article: https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise; v1.0.5 release: https://github.com/ahmershahdev/hooklarder/releases/tag/v1.0.5; Helm chart: https://artifacthub.io/packages/helm/hooklarder/hooklarder; Tekton task: https://artifacthub.io/packages/tekton-task/hooklarder-tekton/hooklarder-replay
+
 ### HoliCast — Calendar-aware Time Series Forecasting (2026)
 Forecast the dates that move.
 HoliCast adds reusable calendar features to existing forecasting models, including distance to holidays, bridge days, Ramadan phases, exchange closures and uncertain dates. Dated observations and weighted candidate scenarios preserve the information available at each forecast origin.
@@ -622,6 +633,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 55. [GrantLapse Case Study — Building Temporary Database Access](https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access)
 56. [A Holiday Date Is Not Enough for a Forecast](https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast)
 57. [HoliCast Case Study: Building Calendar-aware Forecasting](https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting)
+58. [A Webhook Success Response Is a Durability Promise](https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise)
+59. [HookLarder Case Study: Building Durable Webhooks](https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -640,8 +653,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (95)
+## All articles (97)
 
+- 2026-12-19 — [A Webhook Success Response Is a Durability Promise](https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise) — Lessons from building HookLarder on durable intake, raw bytes, stable identity, schema changes and controlled replay. (tags: hooklarder, webhooks, typescript, reliability, testing; 7 min; Markdown: https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise/markdown)
+- 2026-12-19 — [HookLarder Case Study: Building Durable Webhooks](https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks) — How I built a self-hosted webhook archive with verified raw bytes, delivery recovery, schema detection and signed releases. (tags: hooklarder, webhooks, typescript, reliability, testing, case-study; 9 min; Markdown: https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks/markdown)
 - 2026-12-18 — [A Holiday Date Is Not Enough for a Forecast](https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast) — Why holiday publication dates, fixed feature columns, strong baselines and conditional interval coverage matter when evaluating moving-date forecasts. (tags: forecasting, holicast, python, time-series, testing; 3 min; Markdown: https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast/markdown)
 - 2026-12-18 — [HoliCast Case Study: Building Calendar-aware Forecasting](https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting) — Five sktime-compatible transformers, dated holiday records and probabilistic scenarios, with electricity benchmarks and real failure cases. (tags: holicast, case-study, python, forecasting, reproducibility, testing; 5 min; Markdown: https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting/markdown)
 - 2026-12-18 — [Database Password Expiry Is Only the Start](https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start) — Lessons from GrantLapse on expiring database logins, existing sessions, interrupted revocation, ownership and recovery across three engines. (tags: databases, grantlapse, kubernetes, security, sre; 6 min; Markdown: https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start/markdown)
