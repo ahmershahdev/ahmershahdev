@@ -36,7 +36,11 @@ files copied from the freshly built site, and the profile wiki's Home, Projects 
   project page), `<b>NN · Name</b>` with the subtitle in `<sub>`, the tagline in `<i>` (from `projects.ts`), the stack as one
   `<sub>` line joined with ` · `, then Case study · Video m:ss (`/projects/<slug>/walkthrough-720.mp4`) · Source. Keep it
   that short: highlights live on the case study, not here.
-- Badge logos: Shields.io `logo=` names; when one is missing, a base64 SVG data URI.
+- Badge logos: Shields.io `logo=` names; when one is missing, a base64 SVG or PNG data URI.
+- Every image is a local file, so nothing breaks when a remote URL changes: badges in `assets/badges/`, the
+  skill icons in `assets/icons/`, the typing line in `assets/typing.svg`. `assets/sources.json` maps each file to the
+  URL it was rendered from; to change a badge, edit that URL, download the SVG over the file and keep the README path.
+  Only the live counters (GitHub followers, profile views) stay remote, because a copy would freeze them.
 - Every image has a descriptive `alt`.
 - `googlefd88f5d13cd71b69.html` is the Google Search Console verification file: never delete it.
 - No emojis. Commit messages describe what changed on the profile.
