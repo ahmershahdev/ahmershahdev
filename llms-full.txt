@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Generated: 2026-12-19
+Generated: 2026-12-20
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -495,6 +495,12 @@ Status: Protocol frozen: Dec 2026; Dataset v1.0: Zenodo; Dataset v2.0: 15 Dec 20
 - Arc.dev (@syedahmershah): https://arc.dev/@syedahmershah — Vetted remote developer
 - AWS Builder Center (@syedahmershah): https://builder.aws.com/community/@syedahmershah — Community articles
 
+### Research
+- ORCID (0009-0003-8008-8400): https://orcid.org/0009-0003-8008-8400 — Persistent researcher ID
+- Google Scholar (user=3bSnhBsAAAAJ): https://scholar.google.com/citations?user=3bSnhBsAAAAJ — Publications and citations
+- OpenReview (~Syed_Ahmer_Shah1): https://openreview.net/profile?id=~Syed_Ahmer_Shah1 — Peer-review profile
+- Zenodo (records by ORCID): https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0003-8008-8400%22 — Open datasets with DOIs
+
 ### Coding & credentials
 - LeetCode (u/syedahmershah): https://leetcode.com/u/syedahmershah — DSA practice
 - HackerRank (syedahmershah): https://www.hackerrank.com/profile/syedahmershah — JS, SQL, SWE-intern certified
@@ -565,7 +571,7 @@ Status: Protocol frozen: Dec 2026; Dataset v1.0: Zenodo; Dataset v2.0: 15 Dec 20
 
 ## Site
 
-Built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, three.js / React Three Fiber, GSAP + ScrollTrigger and Lenis; hosted on Vercel. Includes an on-site assistant ("Ahmer") that answers only from this data. The contact form is checked on the server and delivered through Resend; the sender gets one confirmation email.
+Built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, three.js / React Three Fiber, GSAP + ScrollTrigger and Lenis; hosted on Vercel. Includes an on-site assistant ("Ahmer") that answers only from this data. The contact form is checked on the server and delivered through Resend; accepted submissions receive a reference, and a generic confirmation email is attempted.
 
 Google knowledge panel (claimed): https://share.google/PzrJo1B8KbhAWnwvb
 
