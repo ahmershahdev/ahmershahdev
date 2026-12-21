@@ -1,0 +1,78 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.658
+Rack Ledger records the history of
+server deployments. This sample workspace shows
+
+00:00:05.658 --> 00:00:11.316
+the image, source and status of
+each attempt, from successful runs to
+
+00:00:11.316 --> 00:00:13.202
+failed or outstanding work.
+
+00:00:13.733 --> 00:00:18.608
+Use the server and image search
+or filter by status, then open
+
+00:00:18.608 --> 00:00:21.451
+a recorded deployment to inspect its
+evidence.
+
+00:00:25.233 --> 00:00:30.448
+This failed sample deployment prepared a
+node and wrote an image before
+
+00:00:30.448 --> 00:00:35.662
+network provisioning timed out. The ordered
+steps preserve the error, timing and
+
+00:00:35.662 --> 00:00:37.401
+context for an operator.
+
+00:00:37.933 --> 00:00:44.219
+Repeat submissions use stable event identifiers.
+A deployment transaction updates the sequence
+
+00:00:44.219 --> 00:00:50.505
+and hash chain together, and verification
+compares the retained count and head.
+
+00:00:50.505 --> 00:00:55.220
+This guards evidence consistency within the
+database trust boundary.
+
+00:00:55.733 --> 00:01:01.677
+The responsive dashboard keeps its filters
+and deployment links available on narrow
+
+00:01:01.677 --> 00:01:07.621
+screens. The isolated offline page is
+cached separately from private workspace data.
+
+00:01:08.133 --> 00:01:15.092
+Five independent Docker operators exercised five
+hundred deployments, including retries, role restrictions
+
+00:01:15.092 --> 00:01:22.050
+and verification. All five thousand seven
+hundred and thirty expected responses matched
+
+00:01:22.050 --> 00:01:29.009
+their statuses. This was a disposable
+local stack, not a production capacity
+
+00:01:29.009 --> 00:01:29.589
+promise.
+
+00:01:30.100 --> 00:01:35.536
+The release starts a non-root demo
+container and checks the health endpoint
+
+00:01:35.536 --> 00:01:40.971
+and dashboard. The published image is
+signed with Sigstore. Find the installation
+
+00:01:40.971 --> 00:01:46.407
+guide, case study and engineering article
+on the Rack Ledger project page.

@@ -125,6 +125,17 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 
 ## Projects
 
+### RackLedger — Auditable Server Deployment History (2026)
+Trace every deployment, investigate recurring failures and verify the event chain.
+RackLedger records server deployment attempts, ordered steps, status changes, durations and errors across infrastructure tools, with project-scoped access and verifiable event history.
+A lost acknowledgment, duplicate event or late transition can corrupt deployment evidence when the history service treats every request as a fresh write. RackLedger makes retries, explicit state transitions, database constraints and integrity verification part of the application contract.
+Role: Solo build · API microversions, event integrity, PostgreSQL concurrency, dashboard and release verification. Stack: Python, Flask, SQLAlchemy, Alembic, PostgreSQL, SQLite, oslo.config, oslo.policy, OpenStackClient, cliff, tox, stestr, Sphinx, Playwright, Docker Compose, GitHub Actions, Sigstore. Security baseline: Project-scoped tokens and oslo.policy roles, Session-bound CSRF and fresh CSP nonces, Bounded requests and atomic database rate limits, Bound SQL values and escaped templates, Non-root read-only container, Private no-store and isolated offline cache.
+Metrics: 500 deployment workloads · 5,730 matched responses · 340/340 measured Python branches · 1M benchmark events.
+Highlights: Register servers and record deployment attempts with image, actor, source, timestamps and ordered steps. Ingest events idempotently, enforce valid transitions and verify the SHA-256 event chain before and after archive retention. Investigate recurring failure groups, compare median and p95 step timings and navigate bounded keyset pages. Expose microversions 1.0 and 1.1, a typed Python client, an OpenStackClient extension and an Ironic history importer. Exercise five independent Docker operators, cross-browser workflows, authorization, input bounds and offline recovery. Install the signed v1.0.2 OCI image or checksummed offline archive; the Artifact Hub container repository is registered for catalog indexing.
+How it works: PostgreSQL row locks and uniqueness constraints protect the deployment sequence and globally unique event identity. The associated state, step, failure group, webhook outbox and hash head changes commit together. The 1,000,000-event PostgreSQL benchmark recorded bounded query plans for project history, server history, event and step pagination. Five disposable operator containers completed 500 deployment workloads with 5,730 matched HTTP statuses and per-user p95 latency of 146.55–164.21 ms in the local stress run. The v1.0.1 audit measured 1,353 of 1,353 Python statements and 340 of 340 branches. Eight JavaScript tests covered 100% of measured browser and edge-proxy lines, functions and branches. The screenshots show seeded demonstration data. Hash chains verify consistency against a retained head and do not independently establish producer truth or resist an unrestricted database administrator.
+Project page: https://ahmershah.dev/projects/rackledger.
+Links: RackLedger dashboard: https://rackledger.ahmershah.dev/; Source on GitHub: https://github.com/ahmershahdev/rackledger; Case study: https://ahmershah.dev/blogs/rackledger-case-study-auditable-deployment-history; Engineering article: https://ahmershah.dev/blogs/a-deployment-history-is-only-useful-if-retries-are-safe; Artifact Hub container image: https://artifacthub.io/packages/container/rackledger/rackledger
+
 ### RestoreJury — Automated Database Backup Restore Testing (2026)
 Verify that your backups recover and retain the evidence.
 RestoreJury schedules PostgreSQL and MySQL backup restore trials in isolated Kubernetes workspaces, validates recovered data with read-only SQL and retains verifiable recovery verdicts, timings and data freshness.
@@ -654,6 +665,8 @@ Architecture, debugging, databases and the calls behind each build: my series on
 59. [RestoreJury Case Study — Proof That a Backup Restores](https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification)
 59. [HookLarder Case Study: Building Durable Webhooks](https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks)
 60. [A Backup Is Only as Good as Its Restore](https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore)
+61. [RackLedger Case Study — Deployment History You Can Verify](https://ahmershah.dev/blogs/rackledger-case-study-auditable-deployment-history)
+62. [A Deployment History Is Only Useful if Retries Are Safe](https://ahmershah.dev/blogs/a-deployment-history-is-only-useful-if-retries-are-safe)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -672,8 +685,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (99)
+## All articles (101)
 
+- 2026-12-21 — [A Deployment History Is Only Useful if Retries Are Safe](https://ahmershah.dev/blogs/a-deployment-history-is-only-useful-if-retries-are-safe) — Practical lessons on retry-safe deployment events, PostgreSQL concurrency, hash-chain verification, failure analysis and production security. (tags: rackledger, python, postgresql, reliability, testing; 7 min; Markdown: https://ahmershah.dev/blogs/a-deployment-history-is-only-useful-if-retries-are-safe/markdown)
+- 2026-12-21 — [RackLedger Case Study — Deployment History You Can Verify](https://ahmershah.dev/blogs/rackledger-case-study-auditable-deployment-history) — RackLedger case study covering PostgreSQL concurrency, idempotent event ingest, hash chains, five-user Docker testing and secure delivery. (tags: rackledger, case-study, openstack, python, reliability; 6 min; Markdown: https://ahmershah.dev/blogs/rackledger-case-study-auditable-deployment-history/markdown)
 - 2026-12-21 — [A Backup Is Only as Good as Its Restore](https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore) — Lessons from RestoreJury on checksums, semantic restore tests, failure classification, recovery timing and durable evidence. (tags: restorejury, databases, kubernetes, reliability, testing; 7 min; Markdown: https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore/markdown)
 - 2026-12-21 — [RestoreJury Case Study — Proof That a Backup Restores](https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification) — Building RestoreJury with Java, Kubernetes, PostgreSQL and React to verify database backups and retain recovery evidence. (tags: restorejury, case-study, kubernetes, java, databases; 8 min; Markdown: https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification/markdown)
 - 2026-12-19 — [A Webhook Success Response Is a Durability Promise](https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise) — Lessons from building HookLarder on durable intake, raw bytes, stable identity, schema changes and controlled replay. (tags: hooklarder, webhooks, typescript, reliability, testing; 7 min; Markdown: https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise/markdown)
