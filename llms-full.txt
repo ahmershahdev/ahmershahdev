@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Generated: 2026-12-20
+Generated: 2026-12-21
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -124,6 +124,17 @@ Also offered: free 20-minute discovery calls on Zoom / Google Meet via https://c
 - Studio / B2B listings (a small team can work under Ahmer for bigger scopes): Clutch (https://clutch.co/profile/syed-ahmer-shah), G2 (https://www.g2.com/products/syed-ahmer-shah/), Trustpilot (https://www.trustpilot.com/review/ahmershah.dev), DesignRush (https://www.designrush.com/agency/profile/syed-ahmer-shah), TechBehemoths (https://techbehemoths.com/company/syed-ahmer-shah), Edverise (https://edverise.com/profile/syed-ahmer-shah), Feedbax (https://feedbax.ai/profile/syed-ahmer-shah), Contra (studio) (https://contra.com/company/syed-ahmer-shah_6d22c4)
 
 ## Projects
+
+### RestoreJury — Automated Database Backup Restore Testing (2026)
+Verify that your backups recover and retain the evidence.
+RestoreJury schedules PostgreSQL and MySQL backup restore trials in isolated Kubernetes workspaces, validates recovered data with read-only SQL and retains verifiable recovery verdicts, timings and data freshness.
+A backup can have a matching checksum and still contain truncated SQL. Recovery validation therefore exercises the actual database engine, verifies business-relevant results and distinguishes a bad backup from a trial that could not finish. Temporary workspaces and retryable evidence publication make the test repeatable.
+Role: Solo build · Kubernetes reconciliation, database restore engines, evidence API, dashboard and packaging. Stack: Java 21, Spring Boot 4, Java Operator SDK, PostgreSQL, MySQL, Flyway, React, TypeScript, Vite, Testcontainers, Kubernetes, Helm, OLM, Prometheus, GitHub Actions, Sigstore. Security baseline: Read-only backup credentials, Restricted isolated restore namespaces, Default-deny network policy, Read-only SQL and statement timeout, Separate ingestion/read tokens and OIDC roles, Evidence hash-chain verification.
+Metrics: 2 database engines · 3 terminal verdicts · 5 working phases · 2 custom resource kinds.
+Highlights: Schedule logical restores from read-only S3-compatible storage, with SHA-256 verification, Gzip and optional Tink encryption. Run PostgreSQL and MySQL restores in restricted namespaces with default-deny networking, quotas and finalizer cleanup. Compare read-only SQL checks to expected values, measure phase durations and track optional data age. Record Passed, Failed and Error outcomes independently, with a PostgreSQL hash-chain integrity check and JSON or printable HTML evidence reports. Review recovery evidence through the React dashboard, OIDC viewer/operator roles, metrics and changed-verdict notifications. Install signed v1.0.0 runtime images and the signed chart v1.0.1; the Helm and OLM repositories are registered on Artifact Hub for indexing.
+How it works: A RestoreTrial defines generation-specific input and schedule; a TrialRun records the isolated execution and verdict through five explicit working phases. The kind demo restores a good backup and rejects a truncated SQL dump with valid stored-object checksums for both fixtures. SQL checks use a read-only database identity and five-second statement timeout. The reconciler preserves Error for incomplete execution and Failed for bad data evidence. Completed evidence is persisted before delivery, so an ambiguous response retries the same payload. The finalizer retries cleanup before removal. Screens and narrated walkthrough use documented synthetic evidence from the packaged application; the displayed recovery time and data age are fixture values.
+Project page: https://ahmershah.dev/projects/restorejury.
+Links: RestoreJury dashboard: https://restorejury.ahmershah.dev/; Source on GitHub: https://github.com/ahmershahdev/restorejury; Case study: https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification; Engineering article: https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore; Artifact Hub Helm chart: https://artifacthub.io/packages/helm/restorejury/restorejury; Artifact Hub OLM operator: https://artifacthub.io/packages/olm/restorejury-operator/restorejury
 
 ### HookLarder — Durable Webhook Archive and Replay (2026)
 Keep every webhook, detect format changes and replay on demand.
@@ -640,7 +651,9 @@ Architecture, debugging, databases and the calls behind each build: my series on
 56. [A Holiday Date Is Not Enough for a Forecast](https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast)
 57. [HoliCast Case Study: Building Calendar-aware Forecasting](https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting)
 58. [A Webhook Success Response Is a Durability Promise](https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise)
+59. [RestoreJury Case Study — Proof That a Backup Restores](https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification)
 59. [HookLarder Case Study: Building Durable Webhooks](https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks)
+60. [A Backup Is Only as Good as Its Restore](https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore)
 
 ### AI vs Reality
 I put AI coding tools against real engineering problems to see where they help, where they break, and what still needs a human engineer.
@@ -659,8 +672,10 @@ PHP vs Node, React vs HTMX, Java vs C#: languages and frameworks compared on spe
 4. [Java vs C#: Optimizing Docker for Kubernetes](https://ahmershah.dev/blogs/java-vs-c-optimizing-docker-for-kubernetes)
 5. [Is Node.js Still Enough? When to Move Your Backend to Rust](https://ahmershah.dev/blogs/is-node-js-still-enough-when-to-move-your-backend-to-rust)
 
-## All articles (97)
+## All articles (99)
 
+- 2026-12-21 — [A Backup Is Only as Good as Its Restore](https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore) — Lessons from RestoreJury on checksums, semantic restore tests, failure classification, recovery timing and durable evidence. (tags: restorejury, databases, kubernetes, reliability, testing; 7 min; Markdown: https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore/markdown)
+- 2026-12-21 — [RestoreJury Case Study — Proof That a Backup Restores](https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification) — Building RestoreJury with Java, Kubernetes, PostgreSQL and React to verify database backups and retain recovery evidence. (tags: restorejury, case-study, kubernetes, java, databases; 8 min; Markdown: https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification/markdown)
 - 2026-12-19 — [A Webhook Success Response Is a Durability Promise](https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise) — Lessons from building HookLarder on durable intake, raw bytes, stable identity, schema changes and controlled replay. (tags: hooklarder, webhooks, typescript, reliability, testing; 7 min; Markdown: https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise/markdown)
 - 2026-12-19 — [HookLarder Case Study: Building Durable Webhooks](https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks) — How I built a self-hosted webhook archive with verified raw bytes, delivery recovery, schema detection and signed releases. (tags: hooklarder, webhooks, typescript, reliability, testing, case-study; 9 min; Markdown: https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks/markdown)
 - 2026-12-18 — [A Holiday Date Is Not Enough for a Forecast](https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast) — Why holiday publication dates, fixed feature columns, strong baselines and conditional interval coverage matter when evaluating moving-date forecasts. (tags: forecasting, holicast, python, time-series, testing; 3 min; Markdown: https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast/markdown)
