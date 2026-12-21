@@ -70,9 +70,11 @@ Twenty-seven projects built solo in 2026. Every one has a case study and a narra
 <br>
 <sub>Python · Flask · SQLAlchemy · Alembic · PostgreSQL · SQLite · oslo.config · oslo.policy · OpenStackClient · cliff · tox · stestr · Sphinx · Playwright · Docker Compose · GitHub Actions · Sigstore</sub>
 <br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/article.html">Article</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/walkthrough-720.mp4">Video 1:47</a> · <a href="https://github.com/ahmershahdev/rackledger">Source</a> · <a href="https://rackledger.ahmershah.dev/">Live</a> · <a href="https://github.com/ahmershahdev/rackledger/releases/tag/v1.0.2">v1.0.2</a>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/article.html">Article</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/walkthrough-720.mp4">Video 1:47</a> · <a href="https://github.com/ahmershahdev/rackledger">Source (archived)</a> · <a href="https://rackledger.ahmershah.dev/">Live</a> · <a href="https://github.com/ahmershahdev/rackledger/releases/tag/v1.0.2">v1.0.2</a>
 <br>
-<sub>Artifact Hub · <a href="https://artifacthub.io/packages/container/rackledger/rackledger">Container image</a></sub>
+<sub>Artifact Hub · <a href="https://artifacthub.io/packages/container/rackledger/rackledger">Signed, Verified Publisher</a></sub>
+<br>
+<sub>Source mirrors · <a href="https://gitlab.com/ahmershahdev/rackledger">GitLab (archived)</a> · <a href="https://codeberg.org/ahmershahdev/rackledger">Codeberg (archived)</a> · <a href="https://bitbucket.org/ahmershahdev/rackledger">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/restorejury"><img src="assets/projects/restorejury.webp" width="100%" alt="RestoreJury synthetic recovery overview showing passed, failed and error verdicts" /></a>
