@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Civictwine case study — Two trays of seedlings · Syed Ahmer Shah</title>
+<meta name="description" content="Sofia asks for help. Lily offers. Follow both screens through a change of plans, a race to assign the job and five rounds of Docker testing.">
+<link rel="canonical" href="https://ahmershah.dev/blogs/civictwine-case-study-two-trays-of-seedlings">
+<link rel="icon" href="icon.webp">
+<link rel="stylesheet" href="civictwine.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Project">
+<a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Civictwine</a>
+<div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div>
+</nav>
+<main id="main">
+<article>
+<small>Case study · 10 min read</small>
+<h1>Civictwine case study — Two trays of seedlings</h1><p class="lede">How a neighbor’s offer becomes a commitment, seen from both sides of the help board</p>
+<p>By Syed Ahmer Shah · 30 December 2026</p>
+<img src="choose.webp" alt="Sofia can accept Lily Chen’s offer to water the seedlings on Friday" width="1920" height="1080">
+<p>“Can you water the two trays by the garden gate before noon? The blue can is under the bench.”</p>
+<p>That is the request I typed into Civictwine for the <a href="./">project walkthrough</a>. I could have put it in the neighborhood feed. Someone might reply “I can probably do it.” Someone else might leave a heart. By Friday morning, the person who owns the seedlings would still have an excellent reason to walk over and check.</p>
+<p>I wanted the help board to answer a question that a thread of replies leaves open. Who, if anyone, has agreed to go?</p>
+<p>I built Civictwine as a local neighborhood network with a React website, an Expo mobile client and a shared TypeScript API. Maplewood, its residents and their conversations are fictional. The results here come from running the software with those accounts. I have no figures for how often real neighbors would volunteer or whether more seedlings would survive.</p>
+<h2>The first screen I needed was the second person’s</h2>
+<p>I opened two browser sessions. Sofia Rivera would ask for help and Lily Chen would offer it. I kept Sofia’s page open when I switched to Lily. That small choice made the exercise considerably more useful.</p>
+<p>In a single browser, signing out and back in causes a fresh load. If the request has changed in the database, the new page will probably be right. The person who has been watching the original page for five minutes may still be looking at the old version. I wanted to know what that person could see and what they could still do.</p>
+<p>Sofia gave the request a short title, “Water the seedlings on Friday.” The details named the trays, the deadline and the watering can. The public garden made a good place to stage the example. There was no need to put a home address, a phone number or a time when a house would be empty into a group post.</p>
+<p><img loading="lazy" width="1920" height="1080" src="request.webp" alt="Sofia’s request form describes the two trays and the blue watering can"></p>
+<p>Lily could read the request in Maplewood. Her first action was <strong>Offer to help</strong>. After she pressed it, the card gave her a way to withdraw. I went back to Sofia’s page. Lily’s name appeared there beside <strong>Accept offer</strong>.</p>
+<p>Those two buttons describe the same moment. One person is free to change her mind. The other is free to choose her. Keeping both possibilities open is useful. It also creates the most important race in the workflow.</p>
+<h2>What if Lily changes her mind?</h2>
+<p>Imagine Lily remembers a dentist appointment just as Sofia reaches for the accept button. A design that checks only which controls are visible will let both people come away with a plausible story. Lily withdrew. Sofia accepted. Neither knows who is bringing the water.</p>
+<p>I put the decision in the API. A pending offer has a request and a volunteer. The request holds the chosen assignee. When an action arrives, the server looks up the request inside the active group and locks the row while it checks the current state. The outcome depends on which change succeeds first.</p>
+<p>If the withdrawal wins, Lily’s offer disappears and Sofia gets a notice. Sofia’s old choice can no longer be accepted. If the assignment wins, the request already has an assignee. Lily’s withdrawal is refused. The application can tell the two apart even if both screens were a little behind.</p>
+<p>There is an uncomfortable consequence. Lily can have a real emergency after she has been chosen. Removing the withdrawal button does nothing to solve that emergency. The current guidance is to message the requester. A pending offer is easy to take back. A committed job needs an explicit conversation.</p>
+<p>That is where I would spend the next design session. I would ask two people to arrange a replacement and watch for the point at which each believed the responsibility had moved. Would Sofia want to accept the replacement herself? Should the original volunteer stay visible until somebody else agrees? The existing test suite cannot settle those questions.</p>
+<p><img loading="lazy" width="1920" height="1080" src="offered.webp" alt="Lily can withdraw while her offer is pending in Maplewood"></p>
+<h2>The person doing the work closes it</h2>
+<p>For the recorded run, Sofia accepted. Lily’s card changed from <strong>Withdraw offer</strong> to <strong>Mark complete</strong>. The confirmation on Sofia’s side named Lily. A neighbor visiting the board could now see the request was taken.</p>
+<p>I gave the completion action to the person who does the work. Sofia might be away from the garden until the evening. Lily knows when she has put the watering can back. Making Sofia close the task would leave the board looking unfinished for as long as she was away.</p>
+<p>There is a limit to what this means. The system records that Lily marked the job complete. It cannot verify the state of the soil. That is one reason I kept the final step separate. After completion, Sofia can leave one piece of public feedback. In the demo she thanks Lily for putting the can back under the bench.</p>
+<p>On the first recording pass, the completed card moved down the list. The screen showed the start of the feedback field and cut off the action underneath it. I had a capture of the right page at the wrong moment. I repeated the sequence and brought the feedback control into view. You can see the same request title further down the board in the finished walkthrough.</p>
+<p>The same movement matters in the browser test. An assertion against the first card is a poor way to track a job that moves when its status changes. The two-session test finds the article by the request title in each window. It checks the final message from Lily’s side and makes sure Sofia’s feedback field is gone.</p>
+<p><img loading="lazy" width="1920" height="1080" src="done.webp" alt="Lily’s view of the completed request and Sofia’s public thank-you"></p>
+<h2>Keeping the two windows in agreement</h2>
+<p>One early temptation with a live interface is to make the update itself carry everything the other screen needs. For this project, a change to a group can affect several people in different ways. Sending the same complete card to everybody would require the sender to anticipate which parts of the card each recipient should see.</p>
+<p>The browser instead listens for a signal that a group has changed. PostgreSQL holds the records. Redis carries the refresh signal. The API delivers updates to the browser over a server-sent event stream. The browser asks for a fresh view using its own session. The read has to pass the group’s access checks.</p>
+<p>A signal can arrive twice. A laptop can sleep through it. A tab can also reconnect after a person has been suspended. Treating a signal as a reason to ask again means the client can recover by reading current data. It also means the cost of reading the board matters every time somebody else acts.</p>
+<p>The message tests exercise one consequence. One browser misses a private message during a disconnect. After it reconnects, the message must appear once. In the Docker workflow, five people send messages around a ring. Each account should see the two messages involving that person. A shared group gives them somewhere to meet. It does not put everyone in the same private conversation.</p>
+<h2>A report about the Saturday market</h2>
+<p>The same distinction between members came up in moderation. In the walkthrough, Sofia reports a market announcement and asks whether the opening time is current. Marcus Reed, a manager, opens the review queue. He can read the report and the relevant post. He dismisses the report, then checks the entry in the activity history.</p>
+<p>I deliberately picked a mundane question. A tool that only demonstrates obviously abusive content makes removal look like the natural end of every review. A stale opening time might call for a correction, or the post might still be accurate. A reviewer needs a way to leave it up.</p>
+<p>Marcus also belongs to a private group that Sofia cannot discover in the same way. His role in one group should never be enough to make him the reviewer everywhere. The role tests check what the manager and moderator can open in Maplewood, then try the private board with each account. Only the manager in that particular fixture belongs there.</p>
+<p>The hardest review to demonstrate alone is one where the person holding the moderation controls is involved. A reviewer cannot decide a report they submitted. Automated checks can also hold a submission for a second person. The browser suite tries withdrawal, decline and publication with independent accounts. In a very small group, waiting for another eligible reviewer is a real operating constraint.</p>
+<p><img loading="lazy" width="1920" height="1080" src="review.webp" alt="A manager sees the market announcement, Sofia’s question and the available review actions"></p>
+<h2>Five people, then a different person in each role</h2>
+<p>The first useful stress test was easy to describe. Set up five accounts. Give one of them a request. Have two volunteers offer. Submit competing choices and inspect the result from both sides.</p>
+<p>A successful test needs one accepted assignment, a conflict for the competing choice and a way for the chosen volunteer to finish the job. Two green responses could be evidence of a bug. The same is true of a retry. If a phone sends the same post twice after losing a response, I want to find one post in the group.</p>
+<p>I put the longer journey into a <a href="https://github.com/ahmershahdev/civictwine/blob/main/tests/workflows.mjs">Docker client</a>. The client uses HTTP sessions. It cannot fix a test by editing a database row. One run starts with five people, then repeats with two teams of five. The other registers five temporary people and rotates the resident, organizer, manager, volunteer and moderator roles over five groups.</p>
+<p>Rotation was worth the extra time. If the same person is always the manager, it is easy to miss a permission accidentally tied to the account. The rotation also leaves enough history to test recovery. The clients enroll an authenticator, use a recovery code, check that an old session has stopped working and eventually delete the temporary accounts. A fixture manager takes over each group before they leave.</p>
+<p>The five-account run after the test client’s sorting fix issued 784 requests. Across the team, all 29 group command types ran successfully. The 95th percentile was 392 milliseconds and the slowest response took about 2.4 seconds. The five-then-ten run made 706 requests with a 378 millisecond 95th percentile. Those figures include response decoding in the client. They say very little about scrolling on a low-end phone.</p>
+<h2>The failure I would keep in the report</h2>
+<p>During one run I had a browser suite, container cleanup and a role benchmark competing for the same workstation. Fifteen HTTP requests failed out of 486. The ten-user phase reached 6.61 seconds at the 95th percentile. On another attempt the benchmark never hit the rate limit it was supposed to test. It had started after a different workload had used the same address quota.</p>
+<p>The fixes to the measurement procedure were quite ordinary. Give each benchmark its own disposable project. Start with a fresh quota window. Keep the other heavy jobs out of the run. Record which clients share an address and which accounts they use.</p>
+<p>The isolated role run passed 500 checks. Of the 300 requests in its burst, 56 received the expected rate-limit response. All ten sessions completed the recovery phase. That result gives me a repeatable starting point. It does not establish a single cause for the earlier timeouts. I kept both results in the <a href="https://github.com/ahmershahdev/civictwine/blob/main/docs/VERIFICATION.md">verification record</a>.</p>
+<p>A separate investigation turned up an expensive database query. Loading the board could involve ranking reservations for events outside the viewer’s group. I wrote up the before-and-after query plans and the small cancellation example in <a href="article.html">Who Gets the Next Seat?</a>.</p>
+<h2>The test I still want to run</h2>
+<p>The three browser engines passed 23 scenarios each. Some deliberately control a network response to show an error that is awkward to reproduce on demand. The native component tests simulate platform services. A clean runner exported the mobile bundles. The current evidence stops short of standalone device tests, a screen-reader session with a user or a neighborhood using the app for real work.</p>
+<p>My next test would need two people and a change of plans. I would give one person the garden request and ask the other to volunteer. After the offer is accepted, I would tell the volunteer that Friday is no longer possible. Then I would leave them alone with the two screens.</p>
+<p>At the end I would ask each person, separately, who is going to water the seedlings. If they give different answers, I know which part of Civictwine to work on next.</p>
+
+</article>
+</main>
+<footer><a href="https://ahmershah.dev">Syed Ahmer Shah</a><a href="https://ahmershah.dev/projects/civictwine">Portfolio exhibit</a><a href="https://github.com/ahmershahdev/civictwine">Source on GitHub</a></footer>
+</body>
+</html>

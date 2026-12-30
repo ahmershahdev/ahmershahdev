@@ -1,0 +1,585 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.646
+A team sends in its quarterly access
+review on Friday afternoon.
+
+00:00:03.646 --> 00:00:07.292
+An auditor opens it on Monday and asks a
+simple question.
+
+00:00:07.292 --> 00:00:08.686
+Who approved these permissions?
+
+00:00:08.686 --> 00:00:11.688
+The file lists two accounts and their
+access levels.
+
+00:00:11.688 --> 00:00:13.404
+Can we close the finding?
+
+00:00:13.404 --> 00:00:17.050
+Keep that question in mind as we walk
+through Audit Fletch.
+
+00:00:17.590 --> 00:00:20.701
+We're looking at a local demonstration
+with fictional records.
+
+00:00:20.701 --> 00:00:24.478
+I built this workspace to show how
+control owners, reviewers and
+
+00:00:24.478 --> 00:00:27.256
+auditors make different decisions about
+the same work.
+
+00:00:27.256 --> 00:00:28.700
+Start with the overview.
+
+00:00:28.700 --> 00:00:30.143
+Two actions are open.
+
+00:00:30.143 --> 00:00:32.587
+One piece of evidence still needs
+review.
+
+00:00:32.587 --> 00:00:35.365
+Those numbers tell us where to look
+first.
+
+00:00:35.905 --> 00:00:38.538
+Switch to the dark theme and read the
+
+00:00:38.538 --> 00:00:39.963
+caption beneath control coverage.
+
+00:00:39.963 --> 00:00:42.375
+Two of the four controls are approved.
+
+00:00:42.375 --> 00:00:44.459
+Fifty percent describes this particular
+register.
+
+00:00:44.459 --> 00:00:46.434
+It says nothing about whether the
+
+00:00:46.434 --> 00:00:48.188
+business meets an external standard.
+
+00:00:48.188 --> 00:00:50.821
+A reviewer should be able to explain a
+
+00:00:50.821 --> 00:00:53.233
+number before forwarding it to a
+manager.
+
+00:00:53.773 --> 00:00:56.878
+Open Controls and look for Quarterly
+access governance.
+
+00:00:56.878 --> 00:01:00.354
+The register also contains controls for
+vendor onboarding, business
+
+00:01:00.354 --> 00:01:01.968
+continuity and incident management.
+
+00:01:01.968 --> 00:01:06.563
+A short reference gives people a common
+way to discuss an item.
+
+00:01:06.563 --> 00:01:09.171
+It also helps when two teams describe
+
+00:01:09.171 --> 00:01:11.530
+the same task in different words.
+
+00:01:12.070 --> 00:01:14.393
+Imagine the only thing you remember from
+
+00:01:14.393 --> 00:01:16.493
+a meeting is the word quarterly.
+
+00:01:16.493 --> 00:01:18.262
+Type that into workspace search.
+
+00:01:18.262 --> 00:01:20.694
+The suggestions panel offers the
+matching title.
+
+00:01:20.694 --> 00:01:22.795
+You can also search by reference,
+
+00:01:22.795 --> 00:01:24.563
+description or eligible evidence text.
+
+00:01:24.563 --> 00:01:27.218
+I wanted the reviewer to reach the same
+
+00:01:27.218 --> 00:01:29.650
+record from any of those starting
+points.
+
+00:01:30.190 --> 00:01:33.971
+At phone width, the space for a query
+competes with two buttons.
+
+00:01:33.971 --> 00:01:36.459
+Watch how the suggestion opens below the
+field.
+
+00:01:36.459 --> 00:01:38.947
+Use the down arrow to reach a result,
+
+00:01:38.947 --> 00:01:41.137
+and Escape to return to the query.
+
+00:01:41.137 --> 00:01:45.118
+When the network drops, the person can
+still see what they typed and
+
+00:01:45.118 --> 00:01:46.412
+submit the full search.
+
+00:01:46.952 --> 00:01:48.421
+Here is the control.
+
+00:01:48.421 --> 00:01:52.495
+It calls for a quarterly review of
+account permissions and asks the
+
+00:01:52.495 --> 00:01:53.964
+owner to retain evidence.
+
+00:01:53.964 --> 00:01:57.810
+Before opening any attachment, I would
+write down the decision we
+
+00:01:57.810 --> 00:01:58.941
+need to reconstruct.
+
+00:01:58.941 --> 00:02:00.410
+Which accounts were examined?
+
+00:02:00.410 --> 00:02:02.219
+What access did each retain?
+
+00:02:02.219 --> 00:02:04.368
+Who took responsibility for approving
+it?
+
+00:02:04.908 --> 00:02:07.620
+Follow the link to the December evidence
+request.
+
+00:02:07.620 --> 00:02:11.528
+A request gives the contributor a place
+to respond and gives the
+
+00:02:11.528 --> 00:02:14.240
+owner a way to track what is missing.
+
+00:02:14.240 --> 00:02:15.650
+Look at the status.
+
+00:02:15.650 --> 00:02:17.385
+Submitted means material has arrived.
+
+00:02:17.385 --> 00:02:19.665
+The owner still needs a decision about
+
+00:02:19.665 --> 00:02:21.400
+whether it answers the request.
+
+00:02:21.940 --> 00:02:25.253
+The December log is a small synthetic
+spreadsheet export.
+
+00:02:25.253 --> 00:02:28.921
+It contains a restricted administrator
+and a read only user.
+
+00:02:28.921 --> 00:02:31.880
+Both rows say that somebody performed a
+review.
+
+00:02:31.880 --> 00:02:34.838
+I can verify the entries against the
+file.
+
+00:02:34.838 --> 00:02:38.151
+I still cannot identify an approver from
+those columns.
+
+00:02:38.151 --> 00:02:40.399
+That distinction drives the next step.
+
+00:02:40.939 --> 00:02:45.085
+On a phone the attachment details come
+before the workflow controls.
+
+00:02:45.085 --> 00:02:47.767
+This demonstration uses the local file
+mode.
+
+00:02:47.767 --> 00:02:51.914
+In the isolated worker setup, a file
+waits while an inspection
+
+00:02:51.914 --> 00:02:54.230
+service checks it and extracts text.
+
+00:02:54.230 --> 00:02:56.426
+A completed inspection makes the content
+
+00:02:56.426 --> 00:02:58.377
+available to an authorized reviewer.
+
+00:02:58.377 --> 00:03:01.425
+The evidence decision still belongs to
+that person.
+
+00:03:01.965 --> 00:03:04.022
+Workspace rules let an administrator
+require
+
+00:03:04.022 --> 00:03:06.535
+proof before an action goes to review.
+
+00:03:06.535 --> 00:03:10.649
+Consider what happens if a contributor
+attaches a new file and the
+
+00:03:10.649 --> 00:03:12.134
+processor briefly goes offline.
+
+00:03:12.134 --> 00:03:15.675
+The team needs to know that the work is
+waiting.
+
+00:03:15.675 --> 00:03:19.447
+A temporary service outage should never
+look like a decision about
+
+00:03:19.447 --> 00:03:20.588
+the contributor's work.
+
+00:03:21.128 --> 00:03:23.878
+To check that behavior, I stopped the
+
+00:03:23.878 --> 00:03:25.877
+processor in a disposable workspace.
+
+00:03:25.877 --> 00:03:27.876
+Four sample files entered retry.
+
+00:03:27.876 --> 00:03:30.250
+After recovery, three passed and the
+
+00:03:30.250 --> 00:03:32.250
+deliberately malformed sample was
+rejected.
+
+00:03:32.250 --> 00:03:34.875
+I also tested a second worker receiving
+
+00:03:34.875 --> 00:03:37.249
+the same job during an inspection.
+
+00:03:37.249 --> 00:03:41.124
+The test recorded one inspection attempt
+and one signed event.
+
+00:03:41.664 --> 00:03:44.965
+Now follow a related example from the
+audit register.
+
+00:03:44.965 --> 00:03:47.087
+The internal governance review has a
+
+00:03:47.087 --> 00:03:48.619
+finding about missing documentation.
+
+00:03:48.619 --> 00:03:51.212
+The audit gives that finding a scope.
+
+00:03:51.212 --> 00:03:54.158
+A checklist tells the auditor what to
+examine.
+
+00:03:54.158 --> 00:03:56.281
+Sample notes explain which records the
+
+00:03:56.281 --> 00:03:58.520
+auditor selected and what they observed.
+
+00:03:58.520 --> 00:04:01.113
+The reviewer can then question the
+selection.
+
+00:04:01.653 --> 00:04:03.189
+Here is finding eleven.
+
+00:04:03.189 --> 00:04:04.725
+Read its title aloud.
+
+00:04:04.725 --> 00:04:06.261
+Access review documentation gap.
+
+00:04:06.261 --> 00:04:10.635
+That wording matters because we have a
+record of the permissions, yet
+
+00:04:10.635 --> 00:04:12.526
+the approval trail is incomplete.
+
+00:04:12.526 --> 00:04:16.783
+A useful finding should make it possible
+for another person to say
+
+00:04:16.783 --> 00:04:19.384
+exactly what evidence would change their
+mind.
+
+00:04:19.924 --> 00:04:21.733
+The linked action asks someone to
+
+00:04:21.733 --> 00:04:23.341
+document approval and owner assignment.
+
+00:04:23.341 --> 00:04:26.456
+Compare its due date with the deadline
+on the finding.
+
+00:04:26.456 --> 00:04:30.477
+An action can be late even when the
+parent finding still has time.
+
+00:04:30.477 --> 00:04:34.799
+This is why I kept a separate owner,
+state and due date for each
+
+00:04:34.799 --> 00:04:36.406
+piece of follow up work.
+
+00:04:36.946 --> 00:04:40.686
+Try to close the finding while a linked
+action is open.
+
+00:04:40.686 --> 00:04:42.775
+The workflow keeps the parent open.
+
+00:04:42.775 --> 00:04:46.624
+Once the required proof is reviewed,
+close the action, then the
+
+00:04:46.624 --> 00:04:48.492
+finding, and finally the audit.
+
+00:04:48.492 --> 00:04:51.792
+That order lets the auditor explain
+which decision justified each
+
+00:04:51.792 --> 00:04:53.882
+step when someone comes back later.
+
+00:04:54.422 --> 00:04:56.332
+Policies presented a similar problem.
+
+00:04:56.332 --> 00:04:58.841
+A person can read the current document
+
+00:04:58.841 --> 00:05:01.468
+while a reviewer is preparing a
+revision.
+
+00:05:01.468 --> 00:05:05.528
+If I show that person the next version,
+their earlier attestation
+
+00:05:05.528 --> 00:05:08.872
+should still point to the words they
+actually read.
+
+00:05:08.872 --> 00:05:10.664
+The test workspace exercises two
+
+00:05:10.664 --> 00:05:12.456
+approval cycles with a separate
+
+00:05:12.456 --> 00:05:12.933
+reviewer.
+
+00:05:13.473 --> 00:05:17.334
+The risk register gives us another route
+into the access review.
+
+00:05:17.334 --> 00:05:21.423
+Excessive privileged access has a
+likelihood of four and an impact of
+
+00:05:21.423 --> 00:05:22.898
+five in the sample.
+
+00:05:22.898 --> 00:05:26.759
+The linked action here asks for
+privileged identities to be reviewed.
+
+00:05:26.759 --> 00:05:28.804
+That is a different assignment from
+
+00:05:28.804 --> 00:05:30.620
+documenting who approved the review.
+
+00:05:31.160 --> 00:05:34.890
+At tablet width you can still compare
+the two risks and their
+
+00:05:34.890 --> 00:05:35.614
+treatment states.
+
+00:05:35.614 --> 00:05:38.412
+I use this view to check whether a
+shorter
+
+00:05:38.412 --> 00:05:40.690
+screen changes the meaning of the table.
+
+00:05:40.690 --> 00:05:44.314
+Look at the row labels, the visible
+status and the date.
+
+00:05:44.314 --> 00:05:45.868
+The relationship between those three
+
+00:05:45.868 --> 00:05:47.525
+should survive a smaller display.
+
+00:05:48.065 --> 00:05:48.918
+Open Reports.
+
+00:05:48.918 --> 00:05:51.114
+Compare the open issues and accepted
+
+00:05:51.114 --> 00:05:53.797
+evidence with the records we just
+visited.
+
+00:05:53.797 --> 00:05:56.847
+The read only observer can inspect
+permitted reports.
+
+00:05:56.847 --> 00:05:59.530
+Another role can have a different view.
+
+00:05:59.530 --> 00:06:03.557
+In the role exercise I compared twenty
+four exported files against
+
+00:06:03.557 --> 00:06:06.606
+the records their respective users could
+actually see.
+
+00:06:07.146 --> 00:06:10.149
+A report also needs to survive the
+handoff.
+
+00:06:10.149 --> 00:06:12.673
+I saved a signed sandbox receipt and
+
+00:06:12.673 --> 00:06:15.315
+checked it against a freshly restored
+copy.
+
+00:06:15.315 --> 00:06:17.957
+The smaller drill matched fifty three
+records,
+
+00:06:17.957 --> 00:06:20.239
+sixty four events and three artifacts.
+
+00:06:20.239 --> 00:06:22.521
+The same operator controlled both
+databases.
+
+00:06:22.521 --> 00:06:25.044
+A receiving team still needs to check
+
+00:06:25.044 --> 00:06:27.326
+delivery under its own retention rules.
+
+00:06:27.866 --> 00:06:29.885
+Testing the smaller layout caught a
+
+00:06:29.885 --> 00:06:32.351
+problem that looked fine in a
+screenshot.
+
+00:06:32.351 --> 00:06:36.388
+A keyboard user could activate the skip
+link and still be left
+
+00:06:36.388 --> 00:06:37.845
+outside the main content.
+
+00:06:37.845 --> 00:06:40.648
+Giving the destination a focus target
+fixed that.
+
+00:06:40.648 --> 00:06:43.787
+We repeated the keyboard check in three
+browser engines.
+
+00:06:43.787 --> 00:06:47.262
+Physical device and spoken feedback
+checks remain with a reviewer.
+
+00:06:47.802 --> 00:06:50.220
+Back on the overview, the two open
+
+00:06:50.220 --> 00:06:51.979
+actions now mean something specific.
+
+00:06:51.979 --> 00:06:54.727
+One asks for a review of privileged
+access.
+
+00:06:54.727 --> 00:06:57.146
+The other asks for a documented
+approval.
+
+00:06:57.146 --> 00:07:01.214
+Both belong in the same workspace, and
+closing one would leave the
+
+00:07:01.214 --> 00:07:02.313
+other question unanswered.
+
+00:07:02.313 --> 00:07:06.051
+That is the most important lesson I took
+from this build.
+
+00:07:06.591 --> 00:07:08.771
+This is a supervised local
+demonstration.
+
+00:07:08.771 --> 00:07:11.985
+You can explore the screenshots, read
+the case study
+
+00:07:11.985 --> 00:07:14.854
+for the design decisions, or open the
+engineering
+
+00:07:14.854 --> 00:07:17.378
+article for the worker and database
+tests.
+
+00:07:17.378 --> 00:07:20.361
+As you go, try the original question
+yourself.
+
+00:07:20.361 --> 00:07:24.721
+Which record would you show to explain
+who approved access, and why?

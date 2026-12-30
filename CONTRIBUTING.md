@@ -23,6 +23,25 @@ Small fixes (links, typos, alt text) are fine as a pull request. Keep in mind:
 - No emojis. Badge logos use Shields.io `logo=` names, or a base64 data URI when the brand is not in
   Simple Icons.
 
+## Review workflow
+
+- Work on a short-lived branch. Every commit, including a documentation or
+  asset correction, must reach `master` through a pull request. Direct pushes
+  to `master` are prohibited.
+- Keep commits small to medium and focused on one reviewable change. Keep
+  related corrections together. Split independent changes into separate PRs.
+- Add comments only when a critical constraint or a non-obvious decision would
+  otherwise be lost. Keep review comments specific and actionable.
+- Review the diff and check project links, images, anchors and credential
+  counts. Preview layout changes at desktop and phone widths. Include the
+  checks and any outstanding issues in the PR.
+- Include wiki changes as a patch or page diff in the profile PR. Apply the
+  reviewed pages to the separate wiki after approval.
+- Keep drafts, private repositories, credentials and unpublished assets out of
+  public changes. Verify public mirror URLs and preserve their exact casing.
+- Follow the [code of conduct](CODE_OF_CONDUCT.md) in issues, reviews and
+  discussions.
+
 ## Anything else
 
 For new projects and hiring, use [sales@ahmershah.dev](mailto:sales@ahmershah.dev); for questions about the work itself, use

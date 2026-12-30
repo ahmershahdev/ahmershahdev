@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.621
+Chunkkeel is a Java twenty-one object storage prototype. It combines a persistent B plus tree,
+
+00:00:07.621 --> 00:00:15.242
+content-addressed chunks, verified replicas, and an authenticated browser console. This walkthrough uses actual screenshots from
+
+00:00:15.242 --> 00:00:16.766
+the local project.
+
+00:00:17.250 --> 00:00:24.012
+The operator dashboard separates logical object bytes from unique chunks and physical replica bytes. It
+
+00:00:24.012 --> 00:00:30.774
+shows operational health and provides a path to object management, replica inspection, and maintenance. The
+
+00:00:30.774 --> 00:00:34.381
+console and command-line client use the same service.
+
+00:00:35.000 --> 00:00:43.577
+At phone width, users can upload an object, navigate stored files, and inspect retained versions.
+
+00:00:43.577 --> 00:00:52.153
+Uploads support checksum-verified resumable parts, conditional writes, and operation identifiers. Deleting creates a tombstone, while
+
+00:00:52.153 --> 00:00:56.156
+restoring retained content publishes a new version.
+
+00:00:56.750 --> 00:01:04.442
+Chunk identities are derived from the account namespace and raw content. Consistent hashing chooses distinct
+
+00:01:04.442 --> 00:01:12.134
+available nodes. The engine requires two verified replica writes before publishing an immutable manifest. Every
+
+00:01:12.134 --> 00:01:16.236
+download verifies reconstructed bytes against the expected digest.
+
+00:01:16.500 --> 00:01:23.055
+In an isolated Docker Compose cluster, an actual process kill and a network partition each
+
+00:01:23.055 --> 00:01:29.609
+degraded three chunks. Repair restored all three copies and returned to zero degraded chunks, while
+
+00:01:29.609 --> 00:01:36.164
+all three objects remained byte-for-byte intact. The recorded recovery times were about thirteen and eight
+
+00:01:36.164 --> 00:01:36.601
+seconds.
+
+00:01:37.250 --> 00:01:44.602
+The release gate combines fifty-five Surefire tests and fourteen Failsafe integration tests. All thirteen hundred
+
+00:01:44.602 --> 00:01:51.954
+and eighty measured Java branches and all two hundred and fifty-eight measured browser script branches
+
+00:01:51.954 --> 00:01:58.326
+were covered. Chromium, Firefox, WebKit, concurrent stress, smoke, and soak workflows also passed.
+
+00:01:59.000 --> 00:02:07.938
+Chunkkeel deliberately uses one coordinator. The local topology demonstrates node-process failure isolation. Stronger physical failure-domain
+
+00:02:07.938 --> 00:02:16.876
+guarantees and multi-coordinator consensus would require additional infrastructure and engineering. The project remains a local
+
+00:02:16.876 --> 00:02:19.855
+release, with no hosted deployment.
+
+00:02:20.250 --> 00:02:27.990
+The signed version zero point one point one release includes the executable jar, checksum, runtime
+
+00:02:27.990 --> 00:02:35.730
+software bill of materials, and verification evidence. The case study describes the complete project, and
+
+00:02:35.730 --> 00:02:43.470
+the engineering article explains the storage acknowledgment contract. Explore the source, documentation, and recorded experiments.

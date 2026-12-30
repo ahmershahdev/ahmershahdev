@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Civictwine — Who Gets the Next Seat? · Syed Ahmer Shah</title>
+<meta name="description" content="Follow a cancellation through a PostgreSQL waitlist, then see why the order of event IDs changed the cost of reading the board.">
+<link rel="canonical" href="https://ahmershah.dev/blogs/civictwine-who-gets-the-next-seat">
+<link rel="icon" href="icon.webp">
+<link rel="stylesheet" href="civictwine.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Project">
+<a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Civictwine</a>
+<div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div>
+</nav>
+<main id="main">
+<article>
+<small>Engineering article · 9 min read</small>
+<h1>Civictwine — Who Gets the Next Seat?</h1><p class="lede">A cancellation, a waitlist and two very different PostgreSQL query plans</p>
+<p>By Syed Ahmer Shah · 30 December 2026</p>
+<img src="events.webp" alt="Maplewood event dates with RSVP controls and a separate attendance count for each event" width="1920" height="1080">
+<p>A garden workshop has three seats. Maya, Ravi and Ben are going. Lily is first on the waiting list. Sofia is behind her.</p>
+<p>Maya cancels. Whose phone should light up?</p>
+<p>It takes a second to say Lily. It takes a little longer to explain why a perfectly reasonable database query might send that message to Sofia instead. Delete Maya’s reservation, sort the remaining names, skip three seats and take the first person waiting. You get Sofia. By the time you asked the question, Lily had already moved up.</p>
+<p>I used that example to think through the event queue in <a href="./">Civictwine</a>, a local neighborhood app. It gave me a better test than “the event still has three people going.” That check passes even when the wrong person gets told to turn up with gardening gloves.</p>
+<h2>Two lists on a piece of paper</h2>
+<p>Write the names in arrival order and draw a line below the third one.</p>
+<pre><code class="language-text">Before Maya cancels       After Maya cancels
+
+1  Maya                   1  Ravi
+2  Ravi                   2  Ben
+3  Ben                    3  Lily
+-------------------       -------------------
+4  Lily                   4  Sofia
+5  Sofia
+</code></pre>
+<p>Cover the left column. The right column tells you who can attend. Can you tell which of the three just got a seat? You could guess Lily, assuming one confirmed guest canceled. The same right column could also come from a list with Maya in fourth place. In that history, nobody got a new seat.</p>
+<p>That missing history is the useful part of the exercise. To send a promotion notice, the server needs to know whether the departing guest held a seat and who was immediately outside the cutoff. Both facts are cheap to collect just before the deletion.</p>
+<p>There is another reason to keep both columns around when writing a test. If the application sends Lily the correct notice but leaves her screen saying “Waitlisted,” she still has to ask the organizer. A test should check the message and the resulting reservation independently.</p>
+<h2>Store the order once</h2>
+<p>Each occurrence has a row in the events table. A reservation in PostgreSQL carries an event ID, a person ID and a generated integer called position. The pair of event and person is the primary key. A separate index starts with the event and continues with position.</p>
+<p>The name “position” can be misleading. Imagine these are the values in the database for that workshop.</p>
+<pre><code class="language-text">Maya     41
+Ravi     44
+Ben      45
+Lily     52
+Sofia    58
+</code></pre>
+<p>There are five people. Nobody is fifty-eighth in line. Other events use the same identity sequence. A canceled reservation also leaves a gap. What matters is that sorting these five values gives the order in which the requests were admitted to this queue.</p>
+<p>For the person looking at the page, the number that matters is the rank among the reservations that still exist for this particular date. The board uses a window function to calculate it. Here is the small version I would run while investigating one event.</p>
+<pre><code class="language-sql">SELECT person, position,
+       row_number() OVER (ORDER BY position) AS place
+FROM rsvps
+WHERE event = $1
+ORDER BY position
+</code></pre>
+<p>After Maya leaves, Lily keeps the stored value 52. The query returns a place of three. There is no need to update Ravi, Ben, Lily and Sofia just because Maya changed her plans.</p>
+<p>The distinction also settles what happens if Maya comes back. She submits a new RSVP. Her earlier row is gone, so the new one puts her behind Sofia. A product that promises a grace period for accidental cancellations would need a different rule. Restoring the old value behind the scenes would quietly take a place away from somebody else.</p>
+<p><img loading="lazy" width="1920" height="1080" src="events.webp" alt="The Maplewood events board with a separate attendance count and RSVP action for each date"></p>
+<h2>What the cancel button actually does</h2>
+<p>The <a href="https://github.com/ahmershahdev/civictwine/blob/main/server/activities.ts">attendance handler</a> first looks up a future event inside the active community. It locks the event row for the transaction. If the event has started or the supplied ID belongs to another group, the handler stops. For a guest, the relationship with the organizer also has to pass the application’s checks.</p>
+<p>For a cancellation the handler reads at most four names in our three-seat example. The actual query takes the capacity plus one as a parameter.</p>
+<pre><code class="language-sql">SELECT person
+FROM rsvps
+WHERE event = $1
+ORDER BY position
+LIMIT $2
+</code></pre>
+<p>The first three names answer “Did this person have a seat?” The fourth supplies the recipient if a seat opens. The code keeps that small result while it deletes the caller’s reservation. When both conditions hold, it writes a notice for the fourth person in the same transaction.</p>
+<p>Try the other cases with the paper lists. If Sofia leaves, her name does not appear among those first four. Her reservation can still be deleted. There is no reason to tell Lily anything. If Lily leaves, her name appears in fourth place, outside the seated group. Sofia becomes first in line. She still has to wait.</p>
+<p>If there are exactly three people and Maya leaves, there is no fourth name. The next visitor sees an available seat. Sending an announcement to everybody who once looked at the event would be a different feature with very different privacy implications.</p>
+<p>One small point about that notice matters when demonstrating this locally. It is a record the app can show. A test that finds it in the board response says nothing about whether an operating system displayed a notification on a locked phone.</p>
+<h2>Two people hit Cancel</h2>
+<p>Now let Maya and Ravi cancel from their own devices. Imagine two copies of the handler reading the original four names at the same time. Both find their caller in the seated group. Both find Lily fourth. If they finish independently, Lily could get two notices while Sofia gets none.</p>
+<p>Civictwine takes a lock on the community row when applying a group command. The attendance handler also locks its event. A competing command that needs the same lock has to wait. By the time the second cancellation reads the queue, the first successful transaction has changed it.</p>
+<p>If Maya goes first, Lily moves up. Ravi’s cancellation then finds Sofia fourth. Reverse the order of the two cancellations and the same two people end up with seats. There is no business reason to insist that Maya’s device must win because her tap happened a fraction of a second earlier. Neither device knows when the other request reached the server.</p>
+<p>That community lock has a cost. An unrelated write in Maplewood can wait behind work on the garden event. I would look at time spent waiting for that lock before making a claim about a neighborhood with thousands of active members. The small concurrent tests described below establish specific outcomes. They cannot tell me how long that queue of writers will get on a busy evening.</p>
+<h2>The response that never arrived</h2>
+<p>Suppose Maya’s phone loses its connection just after the cancellation commits. The screen still shows a spinner. She tries again.</p>
+<p>There are two separate questions here. Did the server already finish this operation? Does Maya currently have a reservation? In the simple case, the answer to the first is yes and to the second is no. It is tempting to treat the missing reservation as sufficient evidence. Add one more action and the distinction becomes obvious.</p>
+<p>Maya opens the website on a laptop and joins the queue again. Her phone reconnects and repeats the earlier cancellation. A fresh instruction to delete Maya’s current row would now undo the choice she just made on the laptop.</p>
+<p>The <a href="https://github.com/ahmershahdev/civictwine/blob/main/server/community.ts">command handler</a> records an operation ID for the person making the request. A fingerprint includes the group and the parsed action. When a matching receipt already exists, the server can acknowledge a replay without applying the command again. Reusing the ID with a changed payload produces a conflict. The receipt and the change share a transaction, so a failed change cannot leave a receipt claiming success.</p>
+<p>This protection depends on the client preserving the operation ID for a retry and the receipt still being present. A new tap with a new ID is a new instruction. I would keep the laptop example as a separate regression scenario for any client that queues cancellations offline. The native demo’s offline work centers on text drafts. It would be misleading to describe this thought experiment as a recorded mobile test.</p>
+<h2>The assertion that caught my attention</h2>
+<p>In the <a href="https://github.com/ahmershahdev/civictwine/blob/main/tests/api.test.ts">API suite</a>, five and then ten independent users compete for three seats. The interesting part comes after the requests settle. The test asks each account for its own view, finds the person who actually got position one and cancels that reservation. It checks what happens to the person who actually got position four.</p>
+<p>Choosing those people from the results makes the test repeatable without scripting the answer. If I name the first request in an array as the winner, I am testing a scheduling assumption. Change the machine, connection pool or process startup order and that assumption can stop holding.</p>
+<p>The <a href="https://github.com/ahmershahdev/civictwine/blob/main/tests/workflows.mjs">Docker workflow</a> uses a second arrangement. Five accounts race for two seats. Their positions, sorted numerically, must be one through five. After the first person cancels, the former third person must see position two and a notice that a spot opened. A bug that produces five successful HTTP responses and five identical positions has nowhere to hide in that check.</p>
+<p>I would also run the two-cancellation example by hand when reviewing a change to the lock order. Write down the two promoted identities before the run. Compare the notices for each account, including the people who should receive nothing. Counting two messages across the entire group would let the duplicate-Lily failure pass.</p>
+<h2>Why a neighborhood feed was ranking strangers</h2>
+<p>There was another cost hiding on the read side. The earlier board query described a ranking over reservations partitioned by event, then joined that result to the events the viewer could see. That sounds close to the single-event query above. The difference showed up when the relevant event IDs came late in the index.</p>
+<p>In a rolled-back PostgreSQL 17 experiment, I added a thousand unrelated events with ten reservations each. Three visible events had four reservations apiece. With the visible IDs first, the previous plan took 0.704 milliseconds and the revised one took 0.743. I would have learned almost nothing by stopping there.</p>
+<p>Putting the visible IDs last changed the result. The earlier plan processed 10,041 rows in its window operation and took 64.661 milliseconds. The revised plan took 0.537 milliseconds. It selects up to a hundred eligible future events first, then uses a lateral subquery to count and rank the reservations for each selected event. In that example it ranked four rows per visible event.</p>
+<p>I compared the two result sets with EXCEPT ALL in both directions. That check matters because a faster board that drops an empty event would be a poor trade. The <a href="https://github.com/ahmershahdev/civictwine/blob/main/docs/VERIFICATION.md">measurement record</a> gives the setup and limitations. These were individual query timings on a shared workstation. Nobody’s browser suddenly became a hundred times faster.</p>
+<h2>What I would put in a bug report</h2>
+<p>If Lily says she was promised a place and the page still shows her waiting, I would start with the event occurrence, the two ranks either side of the cancellation and the intended recipient. I would ask whether the screen refreshed and whether the action was retried. I would leave private messages and unrelated member names out of the report.</p>
+<p>That is a short investigation compared with reconstructing a whole afternoon of activity. The two columns on paper tell you exactly where to look. If the right person moved up, inspect delivery and refresh. If the wrong person got the message, look at when the handler asked who was fourth.</p>
+<p>For a different kind of handoff in the same neighborhood, the <a href="case-study.html">Civictwine case study</a> follows a volunteer who can change her mind right up to the moment somebody accepts her offer.</p>
+
+</article>
+</main>
+<footer><a href="https://ahmershah.dev">Syed Ahmer Shah</a><a href="https://ahmershah.dev/projects/civictwine">Portfolio exhibit</a><a href="https://github.com/ahmershahdev/civictwine">Source on GitHub</a></footer>
+</body>
+</html>

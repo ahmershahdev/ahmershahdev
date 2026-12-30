@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:05.510
+In Leafquay, two copies of Dune cost 4,380 rupees before a discount.
+
+00:00:05.510 --> 00:00:11.132
+Let's follow that order from the first search to the final stock count.
+
+00:00:11.900 --> 00:00:16.288
+The local store starts with sixty four books across fifteen genres.
+
+00:00:16.288 --> 00:00:21.723
+The price under each cover lets a reader compare books without opening every page.
+
+00:00:22.500 --> 00:00:24.647
+Type Dune in the search field.
+
+00:00:24.647 --> 00:00:29.084
+The cover and Frank Herbert's name help identify the edition.
+
+00:00:29.084 --> 00:00:32.878
+Keyboard users can press the down arrow, then Enter.
+
+00:00:33.700 --> 00:00:35.228
+Look beside the price.
+
+00:00:35.228 --> 00:00:37.659
+There are twelve copies available.
+
+00:00:37.659 --> 00:00:44.328
+The store checks this number again at checkout, because somebody else could buy the book first.
+
+00:00:45.100 --> 00:00:47.875
+Watch the bag counter at the top right.
+
+00:00:47.875 --> 00:00:50.437
+Adding a copy leaves the book open.
+
+00:00:50.437 --> 00:00:55.703
+A short confirmation appears below, and the reader can add a second copy.
+
+00:00:56.500 --> 00:01:01.004
+Here the bag shows two copies, at 2,190 rupees each.
+
+00:01:01.004 --> 00:01:03.948
+We can still change the quantity.
+
+00:01:03.948 --> 00:01:07.933
+At this point the store has reserved nothing.
+
+00:01:08.700 --> 00:01:15.558
+For this local demonstration, a simple sum and a code in a test mailbox verify the email flow.
+
+00:01:15.558 --> 00:01:18.403
+No customer email leaves the computer.
+
+00:01:19.200 --> 00:01:22.070
+The address and phone number are fictional.
+
+00:01:22.070 --> 00:01:25.407
+Entering the coupon READ10 takes ten percent off.
+
+00:01:25.407 --> 00:01:29.612
+The server calculates the discount again from the current bag.
+
+00:01:30.400 --> 00:01:34.760
+The receipt shows a discount of 438 rupees.
+
+00:01:34.760 --> 00:01:38.005
+That brings the total to 3,942.
+
+00:01:38.005 --> 00:01:42.467
+The order now exists, and the bag is empty.
+
+00:01:43.300 --> 00:01:46.421
+The account page records the order as placed.
+
+00:01:46.421 --> 00:01:49.126
+The reader can cancel before shipping.
+
+00:01:49.126 --> 00:01:54.812
+If staff deliver the order, the reader can request a return within fourteen days.
+
+00:01:55.600 --> 00:01:59.970
+Back on the book page, stock has dropped from twelve to ten.
+
+00:01:59.970 --> 00:02:04.413
+In a separate test, thirty buyers competed for seven copies.
+
+00:02:04.413 --> 00:02:09.657
+Seven orders succeeded, and the other buyers received a stock conflict.

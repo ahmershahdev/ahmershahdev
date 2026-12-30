@@ -1,0 +1,268 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.971
+A patient has a video appointment on Monday. A family member helps
+
+00:00:04.971 --> 00:00:09.941
+with paperwork, and the clinic has one room left. In this tour,
+
+00:00:09.941 --> 00:00:14.912
+follow the same visit through three different workspaces.
+
+00:00:14.912 --> 00:00:19.516
+Careplank runs on this computer. Every name, appointment and
+
+00:00:19.516 --> 00:00:24.120
+document in the walkthrough is synthetic. The public page lets
+
+00:00:24.120 --> 00:00:28.724
+someone explore the product before choosing a demo role.
+
+00:00:28.724 --> 00:00:34.212
+Here is Alex Morgan's overview. Look at the large blue panel. It
+
+00:00:34.212 --> 00:00:39.699
+answers three questions a patient might have on Sunday evening.
+
+00:00:39.699 --> 00:00:45.186
+When is my appointment? Who will I see? How do I get there?
+
+00:00:45.186 --> 00:00:49.394
+On a phone, Alex can reach the visit without reading every
+
+00:00:49.394 --> 00:00:53.601
+statistic. The same appointment appears in the schedule. Both
+
+00:00:53.601 --> 00:00:57.809
+views use the same underlying booking.
+
+00:00:57.809 --> 00:01:02.258
+Before the call, Alex has a task to prepare questions. A clinician
+
+00:01:02.258 --> 00:01:06.707
+sets the follow up and the patient can mark it complete. The task
+
+00:01:06.707 --> 00:01:11.157
+has its own history of changes.
+
+00:01:11.157 --> 00:01:15.949
+When two windows show the same task, each holds a revision number.
+
+00:01:15.949 --> 00:01:20.742
+The server checks it again when someone submits a change. A stale
+
+00:01:20.742 --> 00:01:25.534
+window has to get the latest version before trying again.
+
+00:01:25.534 --> 00:01:30.032
+The provider directory is also the starting point for a new visit.
+
+00:01:30.032 --> 00:01:34.529
+Here it is in dark mode. Search by name or specialty and use View
+
+00:01:34.529 --> 00:01:39.026
+availability to check a clinician's schedule.
+
+00:01:39.026 --> 00:01:42.979
+Imagine two people opening this screen at once. A time that looks
+
+00:01:42.979 --> 00:01:46.932
+available here can disappear before either person presses Book.
+
+00:01:46.932 --> 00:01:50.885
+The directory can help them choose. The database decides who gets
+
+00:01:50.885 --> 00:01:54.839
+the slot.
+
+00:01:54.839 --> 00:01:58.753
+In the local booking test ten clients requested the same slot. One
+
+00:01:58.753 --> 00:02:02.667
+booking succeeded. The other nine received a conflict. Checking
+
+00:02:02.667 --> 00:02:06.581
+the number of saved appointments is as important as counting
+
+00:02:06.581 --> 00:02:10.495
+responses.
+
+00:02:10.495 --> 00:02:15.019
+Alex can move an appointment or cancel it. A change can affect
+
+00:02:15.019 --> 00:02:19.544
+several calendars. A new time needs to work for the patient and
+
+00:02:19.544 --> 00:02:24.068
+the clinician, and for any room already assigned.
+
+00:02:24.068 --> 00:02:28.251
+This is the administrator's view of the synthetic clinic. It
+
+00:02:28.251 --> 00:02:32.434
+groups appointment counts, requests and consent review. A separate
+
+00:02:32.434 --> 00:02:36.616
+scheduler role handles the room and provider schedule. Each role
+
+00:02:36.616 --> 00:02:40.799
+has its own allowed actions.
+
+00:02:40.799 --> 00:02:45.237
+The server checks the clinic on each operation. A second clinic
+
+00:02:45.237 --> 00:02:49.674
+can have a perfectly valid account and still have no right to act
+
+00:02:49.674 --> 00:02:54.112
+on this visit. The tests include that distinction.
+
+00:02:54.112 --> 00:02:58.006
+Back in the patient workspace, Alex opens a conversation with
+
+00:02:58.006 --> 00:03:01.900
+Doctor Chen. The conversation has a specific recipient. The server
+
+00:03:01.900 --> 00:03:05.795
+checks that the two people have a permitted connection before
+
+00:03:05.795 --> 00:03:09.689
+accepting the message.
+
+00:03:09.689 --> 00:03:14.581
+A new message creates a notification. Marking it read updates the
+
+00:03:14.581 --> 00:03:19.474
+conversation. A retry of the same submission should leave a single
+
+00:03:19.474 --> 00:03:24.366
+copy. The integration test checks the saved rows.
+
+00:03:24.366 --> 00:03:28.962
+The waiting room is tied to a scheduled visit. Both people confirm
+
+00:03:28.962 --> 00:03:33.557
+readiness before connecting. The local demo uses the application
+
+00:03:33.557 --> 00:03:38.153
+server for signaling and the browser for the media connection.
+
+00:03:38.153 --> 00:03:41.904
+A browser can reject a video playback request after a call ends.
+
+00:03:41.904 --> 00:03:45.654
+That delayed error once covered the end message. The client now
+
+00:03:45.654 --> 00:03:49.405
+checks which connection raised the error before telling the
+
+00:03:49.405 --> 00:03:53.155
+patient to tap again.
+
+00:03:53.155 --> 00:03:57.497
+After the visit Alex can open a summary. A revision preserves the
+
+00:03:57.497 --> 00:04:01.840
+earlier version. An edit made by one clinician cannot silently
+
+00:04:01.840 --> 00:04:06.182
+replace a different clinician's work.
+
+00:04:06.182 --> 00:04:10.408
+A document can contain more than its extension suggests. The
+
+00:04:10.408 --> 00:04:14.634
+upload path checks the format, then keeps the bytes in quarantine
+
+00:04:14.634 --> 00:04:18.860
+until the scanner returns a clean result.
+
+00:04:18.860 --> 00:04:22.910
+The container test stops the scanner, sends a harmless synthetic
+
+00:04:22.910 --> 00:04:26.961
+file and checks that it stays unavailable. After recovery the same
+
+00:04:26.961 --> 00:04:31.011
+pending file can be checked again. A clean result still requires
+
+00:04:31.011 --> 00:04:35.061
+permission to download.
+
+00:04:35.061 --> 00:04:39.714
+Alex can grant Taylor access for a limited time. This screen shows
+
+00:04:39.714 --> 00:04:44.366
+who has access and when it ends. The caregiver signs in separately
+
+00:04:44.366 --> 00:04:49.019
+and sees only the information covered by the grant.
+
+00:04:49.019 --> 00:04:52.838
+Suppose Taylor still has the records page open when Alex removes
+
+00:04:52.838 --> 00:04:56.657
+access. The next export request must check permission again. In
+
+00:04:56.657 --> 00:05:00.476
+the test the request fails even though the address of the record
+
+00:05:00.476 --> 00:05:04.296
+stays the same.
+
+00:05:04.296 --> 00:05:08.129
+There is a practical limit. Removing access can stop the next
+
+00:05:08.129 --> 00:05:11.961
+download. It cannot bring back a file already saved on another
+
+00:05:11.961 --> 00:05:15.794
+device. That distinction matters when explaining the sharing
+
+00:05:15.794 --> 00:05:19.627
+control.
+
+00:05:19.627 --> 00:05:24.065
+A follow up can have a due date and a reminder. Careplank keeps
+
+00:05:24.065 --> 00:05:28.502
+the reminder tied to the relevant task. The patient can return
+
+00:05:28.502 --> 00:05:32.939
+here after the appointment to check what is left.
+
+00:05:32.939 --> 00:05:37.160
+The local preview passed fifty server tests and thirty one browser
+
+00:05:37.160 --> 00:05:41.380
+tests. The booking test measures competing writes. A separate load
+
+00:05:41.380 --> 00:05:45.601
+test checks repeated reads of this overview. The two results
+
+00:05:45.601 --> 00:05:49.821
+answer different questions.
+
+00:05:49.821 --> 00:05:53.541
+Android and iOS open this same workspace in their own browser
+
+00:05:53.541 --> 00:05:57.260
+views. The platform controls the device lock and media
+
+00:05:57.260 --> 00:06:00.979
+permissions. Simulator results cover only the scenarios that
+
+00:06:00.979 --> 00:06:04.699
+actually ran.
+
+00:06:04.699 --> 00:06:08.643
+To repeat this tour, start the local demo with synthetic data.
+
+00:06:08.643 --> 00:06:12.587
+Open one browser profile for the patient and another for the
+
+00:06:12.587 --> 00:06:16.531
+clinician. Compare the same appointment, then try changing access
+
+00:06:16.531 --> 00:06:20.476
+from the care circle.
