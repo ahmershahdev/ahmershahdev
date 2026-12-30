@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.458
+Trailhatch is an academic travel planning application built with Django and React.
+
+00:00:05.458 --> 00:00:11.826
+The journal opens with cinematic photography and a clear invitation to discover somewhere new.
+
+00:00:11.826 --> 00:00:17.284
+Its catalogue contains forty-six destinations and two hundred and forty-two curated activities.
+
+00:00:17.284 --> 00:00:23.197
+The screenshots show the working local application using synthetic travel and account data.
+
+00:00:24.708 --> 00:00:30.641
+The railway story combines an original landscape with a dimensional miniature train illustration.
+
+00:00:30.641 --> 00:00:33.836
+Horizontal storytelling makes the destinations feel connected.
+
+00:00:33.836 --> 00:00:41.594
+The pause control and reduced motion support let the traveler enjoy the content at their own pace.
+
+00:00:41.594 --> 00:00:45.702
+The same visual language carries through the destination guides.
+
+00:00:47.208 --> 00:00:50.957
+The Explore screen makes the large catalogue manageable.
+
+00:00:50.957 --> 00:00:55.643
+Search, region filters and paging help travelers narrow their choices.
+
+00:00:55.643 --> 00:01:03.140
+The custom dropdown enhances a native select so its value stays synchronized with the server form.
+
+00:01:03.140 --> 00:01:08.762
+Destination photography is credited, and costs and seasonal information are illustrative estimates.
+
+00:01:10.292 --> 00:01:16.346
+The catalogue adapts to phone width and preserves its search and filter workflow.
+
+00:01:16.346 --> 00:01:21.469
+Actual desktop and mobile browser journeys were checked during the release.
+
+00:01:21.469 --> 00:01:27.990
+Keyboard navigation, meaningful labels, focus feedback and reduced motion are part of the design.
+
+00:01:27.990 --> 00:01:32.181
+Formal accessibility conformance evaluation remains a future academic target.
+
+00:01:33.708 --> 00:01:38.842
+The registration form shows username availability, password strength and matching feedback.
+
+00:01:38.842 --> 00:01:43.975
+The account activates only after verification of a random six-digit code.
+
+00:01:43.975 --> 00:01:50.042
+The server stores a keyed digest, limits attempts and consumes the code once.
+
+00:01:50.042 --> 00:01:56.575
+Local mail and a session-bound challenge allow the complete demonstration without real provider keys.
+
+00:01:58.083 --> 00:02:03.505
+The planner collects destination, dates, traveler count, budget, pace and preferences.
+
+00:02:03.505 --> 00:02:07.448
+A React preview updates the estimate before generation.
+
+00:02:07.448 --> 00:02:18.784
+The server validates each value, ranks candidate activities using a reproducible synthetic preference model, and searches bounded routes under duration and budget constraints.
+
+00:02:20.292 --> 00:02:25.651
+The generated itinerary can be edited, regenerated and restored from revisions.
+
+00:02:25.651 --> 00:02:31.010
+Conditional version updates prevent stale edits from overwriting a collaborator's changes.
+
+00:02:31.010 --> 00:02:34.421
+A creation request identifier makes retries safe.
+
+00:02:34.421 --> 00:02:42.704
+Viewer and editor permissions, revocable read-only links, PDF and calendar exports support the rest of the journey.
+
+00:02:44.208 --> 00:02:51.898
+The release passed twenty-seven Django tests and both SQLite and MySQL integration jobs in GitHub Actions.
+
+00:02:51.898 --> 00:02:56.223
+Local five and ten client journeys included competing edits.
+
+00:02:56.223 --> 00:03:02.951
+The synthetic model scored seventy-eight point seven five percent on four hundred holdout examples.
+
+00:03:02.951 --> 00:03:08.237
+Real provider credentials, production hosting and formal academic assessment remain pending.
