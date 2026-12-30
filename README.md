@@ -32,7 +32,7 @@
   <img src="https://komarev.com/ghpvc/?username=ahmershahdev&color=1e4fd8&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
-<p align="center"><sub><a href="#01--about">About</a> &nbsp;·&nbsp; <a href="#02--selected-work">Selected work</a> &nbsp;·&nbsp; <a href="#03--research">Research</a> &nbsp;·&nbsp; <a href="#04--stack">Stack</a> &nbsp;·&nbsp; <a href="#05--certifications">Certifications</a> &nbsp;·&nbsp; <a href="#06--education">Education</a> &nbsp;·&nbsp; <a href="#07--find-me-online">Find me online</a> &nbsp;·&nbsp; <a href="https://github.com/ahmershahdev/ahmershahdev/wiki">Wiki</a></sub></p>
+<p align="center"><sub><a href="#01--about">About</a> &nbsp;·&nbsp; <a href="#aptech-projects">Aptech projects</a> &nbsp;·&nbsp; <a href="#02--selected-work">Selected work</a> &nbsp;·&nbsp; <a href="#03--research">Research</a> &nbsp;·&nbsp; <a href="#04--stack">Stack</a> &nbsp;·&nbsp; <a href="#05--certifications">Certifications</a> &nbsp;·&nbsp; <a href="#06--education">Education</a> &nbsp;·&nbsp; <a href="#07--find-me-online">Find me online</a> &nbsp;·&nbsp; <a href="https://github.com/ahmershahdev/ahmershahdev/wiki">Wiki</a></sub></p>
 
 ---
 
@@ -51,6 +51,62 @@ const ahmer = {
   motto: "Design, Sync, Energize.",
 };
 ```
+
+### Aptech projects
+
+Four projects for semesters 3–6 of the Advanced Diploma in Software Engineering.
+The GitHub repositories are archived.
+
+<table>
+<tr>
+<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/rosterquill/"><img src="projects/rosterquill/icon.webp" width="48" alt="Rosterquill walkthrough and screenshots" /></a><br><sub>Sem&nbsp;3</sub></td>
+<td>
+<strong><a href="https://ahmershah.dev/projects/rosterquill">Rosterquill</a></strong> · Institute management
+<br>
+Track admissions, attendance and grades in one workspace.
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/rosterquill/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rosterquill/walkthrough-720.mp4">Video 2:36</a> · <a href="https://github.com/ahmershahdev/rosterquill">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/rosterquill">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/rosterquill">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/rosterquill">Bitbucket</a></sub>
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/trainrug/"><img src="projects/trainrug/icon.webp" width="48" alt="Trainrug walkthrough and screenshots" /></a><br><sub>Sem&nbsp;4</sub></td>
+<td>
+<strong><a href="https://ahmershah.dev/projects/trainrug">Trainrug</a></strong> · Fitness and coaching
+<br>
+Plan workouts, log sets and review progress with a coach.
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/trainrug/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/trainrug/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/trainrug">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/trainrug">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/trainrug">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/trainrug">Bitbucket</a></sub>
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/"><img src="projects/leafquay/icon.webp" width="48" alt="Leafquay walkthrough and screenshots" /></a><br><sub>Sem&nbsp;5</sub></td>
+<td>
+<strong><a href="https://ahmershah.dev/projects/leafquay">Leafquay</a></strong> · Online bookstore
+<br>
+Follow an order from checkout to delivery and returns.
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/walkthrough-720.mp4">Video 2:10</a> · <a href="https://github.com/ahmershahdev/leafquay">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/leafquay">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/leafquay">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/leafquay">Bitbucket</a></sub>
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/trailhatch/"><img src="projects/trailhatch/icon.webp" width="48" alt="Trailhatch walkthrough and screenshots" /></a><br><sub>Sem&nbsp;6</sub></td>
+<td>
+<strong><a href="https://ahmershah.dev/projects/trailhatch">Trailhatch</a></strong> · Travel planning
+<br>
+Build a trip with friends and restore earlier itineraries.
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/trailhatch/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/trailhatch/walkthrough-720.mp4">Video 3:10</a> · <a href="https://github.com/ahmershahdev/trailhatch">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/trailhatch">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/trailhatch">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/trailhatch">Bitbucket</a></sub>
+</td>
+</tr>
+</table>
 
 ---
 
