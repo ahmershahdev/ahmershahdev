@@ -36,5 +36,5 @@ article img{margin:2rem 0}
 article p{color:inherit}
 pre{overflow:auto;background:#021021;border-radius:10px;padding:20px;font-size:.94rem}
 li{max-width:76ch;margin:.8rem 0}
-@media(hover:hover){a:hover{text-decoration:underline}.actions a:hover{color:#47c6f2}}
+@media(hover:hover){a:hover{text-decoration:underline}.actions a:not(:first-child):hover{color:#47c6f2}}
 @media(max-width:850px){.hero,.related,.page{grid-template-columns:minmax(0,1fr);gap:2rem}.phone{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}nav,nav div{gap:16px}nav div{font-size:.9rem}article{font-size:1.1rem}figcaption{font-size:.85rem}}

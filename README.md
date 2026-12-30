@@ -61,7 +61,7 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ahmershahdev/auditfletch/wiki"><img src="assets/projects/auditfletch.webp" width="100%" alt="Auditfletch dashboard with control coverage, evidence awaiting review and open work" /></a>
+<a href="https://ahmershah.dev/projects/auditfletch"><img src="assets/projects/auditfletch.webp" width="100%" alt="Auditfletch dashboard with control coverage, evidence awaiting review and open work" /></a>
 <br>
 <b>01 · Auditfletch</b> — Audit Evidence and Remediation
 <br>
@@ -91,7 +91,7 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ahmershahdev/restorejury/wiki"><img src="assets/projects/restorejury.webp" width="100%" alt="RestoreJury synthetic recovery overview showing passed, failed and error verdicts" /></a>
+<a href="https://ahmershah.dev/projects/restorejury"><img src="assets/projects/restorejury.webp" width="100%" alt="RestoreJury synthetic recovery overview showing passed, failed and error verdicts" /></a>
 <br>
 <b>03 · RestoreJury</b> — Automated Database Backup Restore Testing
 <br>
@@ -99,7 +99,7 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <br>
 <sub>Java 21 · Spring Boot 4 · Java Operator SDK · PostgreSQL · MySQL · Flyway · React · TypeScript · Vite · Testcontainers · Kubernetes · Helm · OLM · Prometheus · GitHub Actions · Sigstore</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification">Case study</a> · <a href="https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore">Article</a> · <a href="https://ahmershah.dev/projects/restorejury/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/restorejury">GitHub</a> · <a href="https://github.com/ahmershahdev/restorejury/wiki/Kind-demo">Demo guide</a> · <a href="https://github.com/ahmershahdev/restorejury/releases/tag/v1.0.0">v1.0.0</a>
+<a href="https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification">Case study</a> · <a href="https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore">Article</a> · <a href="https://ahmershah.dev/projects/restorejury/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/restorejury">GitHub</a> · <a href="https://github.com/ahmershahdev/restorejury/wiki">Wiki</a> · <a href="https://github.com/ahmershahdev/restorejury/wiki/Kind-demo">Demo guide</a> · <a href="https://github.com/ahmershahdev/restorejury/releases/tag/v1.0.0">v1.0.0</a>
 <br>
 <sub>Artifact Hub · <a href="https://artifacthub.io/packages/helm/restorejury/restorejury">Helm chart</a> · <a href="https://artifacthub.io/packages/olm/restorejury-operator/restorejury">OLM operator</a></sub>
 <br>
