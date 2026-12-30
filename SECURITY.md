@@ -8,10 +8,13 @@ Syed Ahmer Shah.
 
 - **This repository**: use [Report a vulnerability](https://github.com/ahmershahdev/ahmershahdev/security/advisories/new)
   (private) or email support@ahmershah.dev.
-- **Daftar, Baithak, OfflineShelf, MarketClock or HolidayOps**: report it privately in that project's repository under
-  **Security > Report a vulnerability**, or email support@ahmershah.dev.
-- **Rosterquill, Trainrug, Leafquay, Trailhatch, Careplank, RackLedger, HookLarder, HoliCast, GrantLapse, CronWitness, Archivell, ZimShelf, SignetVault, CalendarGate, SighashLab, PO Review Studio, Zovita+, BookMyMovie, GleanGrid or Commerza**: these repositories are archived, so email
-  support@ahmershah.dev.
+- **Active projects** — Baithak, Karobar ERP, OfflineShelf, MarketClock, HolidayOps. Use the
+  repository’s private vulnerability reporting form if available, or email support@ahmershah.dev.
+- **Archived projects** — Civictwine, Cartfletch, Careplank, Trailhatch, Trainrug, Rosterquill,
+  Leafquay, Chunkkeel, Auditfletch, RackLedger, RestoreJury, HookLarder, HoliCast, GrantLapse,
+  DeleteSense, CronWitness, ClosureImpact, ArticleGap, Archivell, ZimShelf, SignetVault, Headlamp
+  OpenTelemetry Plugin, Holiday Atlas, CalendarGate, SighashLab, PO Review Studio, Daftar, Zovita+,
+  BookMyMovie, GleanGrid, Commerza. Email support@ahmershah.dev directly.
 - Please do not open a public issue for a vulnerability.
 - **Impersonation**: the official profiles are the ones listed on [ahmershah.dev](https://ahmershah.dev)
   and in this README. Report anything else claiming to be Syed Ahmer Shah to support@ahmershah.dev.
