@@ -1,0 +1,39 @@
+.source-mirrors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.25rem;
+  width: 100%;
+  margin-top: 1rem;
+  border-top: 1px solid var(--line, var(--stroke));
+  padding-top: 0.75rem;
+  font-size: 0.9375rem;
+}
+
+.source-mirrors span {
+  font-weight: 600;
+}
+
+.source-mirrors a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.source-mirrors a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.source-mirrors a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (max-width: 32rem) {
+  .source-mirrors span {
+    width: 100%;
+    text-align: left;
+  }
+}
