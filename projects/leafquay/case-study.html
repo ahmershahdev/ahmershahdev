@@ -5,6 +5,7 @@
 <meta name="description" content="A bookstore case study covering the bag interaction, local verification, a disappearing error message and the limits of automated Flutter tests."><link rel="canonical" href="https://ahmershah.dev/blogs/leafquay-case-study-designing-a-bookstore-that-recovers">
 <meta property="og:title" content="Leafquay Case Study — Designing for Recovery"><meta property="og:image" content="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/walkthrough.webp">
 <link rel="icon" href="icon.webp"><link rel="stylesheet" href="leafquay.css">
+<link rel="stylesheet" href="../mirrors.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Leafquay Case Study — Designing for Recovery","description":"A bookstore case study covering the bag interaction, local verification, a disappearing error message and the limits of automated Flutter tests.","url":"https://ahmershah.dev/blogs/leafquay-case-study-designing-a-bookstore-that-recovers","author":{"@type":"Person","name":"Syed Ahmer Shah","url":"https://ahmershah.dev"}}</script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Leafquay"><a class="brand" href="./"><img src="icon.webp" width="38" height="38" alt="">Leafquay</a><div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Engineering article</a><a href="case-study.html">Case study</a></div></nav>
@@ -43,5 +44,12 @@
 <p>I would give a reader a bag containing two books, change the price of one from a staff session and watch what they do when checkout asks them to review the bag. Can they identify which title changed? Do they know whether an order was placed? I would repeat the exercise with a screen reader and compare the information announced with what a sighted reader can see.</p>
 <p>I would also interrupt a purchase on a native mobile build and reopen the app. The Flutter tests used simulated secure storage, and the phone-sized screenshots show the responsive website. I still need platform evidence for the actual key store, file picker and recovery after the operating system closes the application.</p>
 <p>The moment I would revisit first is the one just after an uncertain purchase. A clear route back to the latest receipt could save someone from placing a second order. That is the same design question I started with when the bag opened too early. What does the reader need to know before the next click?</p>
-<p class="back"><a href="./">Back to Leafquay</a></p></article></main><footer>Syed Ahmer Shah · <a href="https://ahmershah.dev">Portfolio</a> · <a href="https://github.com/ahmershahdev">GitHub</a></footer>
+<p class="back"><a href="./">Back to Leafquay</a></p></article></main><footer>Syed Ahmer Shah · <a href="https://ahmershah.dev">Portfolio</a> · <a href="https://github.com/ahmershahdev">GitHub</a>
+<div class="source-mirrors" role="navigation" aria-label="Leafquay source mirrors">
+  <span>Source mirrors</span>
+  <a href="https://gitlab.com/ahmershahdev/leafquay">GitLab</a>
+  <a href="https://codeberg.org/ahmershahdev/leafquay">Codeberg</a>
+  <a href="https://bitbucket.org/ahmershahdev/leafquay">Bitbucket</a>
+</div>
+</footer>
 </body></html>

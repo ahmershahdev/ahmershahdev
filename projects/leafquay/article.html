@@ -5,6 +5,7 @@
 <meta name="description" content="How Leafquay handles competing orders, stale inventory edits and lost checkout responses with SQLite transactions and buyer-specific request keys."><link rel="canonical" href="https://ahmershah.dev/blogs/leafquay-when-two-readers-buy-the-last-book">
 <meta property="og:title" content="When Two Readers Buy the Last Book in Leafquay"><meta property="og:image" content="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/walkthrough.webp">
 <link rel="icon" href="icon.webp"><link rel="stylesheet" href="leafquay.css">
+<link rel="stylesheet" href="../mirrors.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"When Two Readers Buy the Last Book in Leafquay","description":"How Leafquay handles competing orders, stale inventory edits and lost checkout responses with SQLite transactions and buyer-specific request keys.","url":"https://ahmershah.dev/blogs/leafquay-when-two-readers-buy-the-last-book","author":{"@type":"Person","name":"Syed Ahmer Shah","url":"https://ahmershah.dev"}}</script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Leafquay"><a class="brand" href="./"><img src="icon.webp" width="38" height="38" alt="">Leafquay</a><div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Engineering article</a><a href="case-study.html">Case study</a></div></nav>
@@ -49,5 +50,12 @@ WHERE id = ? AND active = 1 AND stock &gt;= ?
 <p>I would give the conflict screen a line-by-line explanation. A reader should be able to see which book changed, the earlier and current prices, and whether reducing a quantity would make the order possible. That would require retaining a safe representation of the earlier quote alongside its digest. A digest can establish that two versions differ without explaining the difference.</p>
 <p>I would also test interruptions at deliberately chosen points, especially immediately after the commit. Replaying an HTTP request exercises the database rule. Closing a mobile process and reopening it tests whether a person can actually recover their order.</p>
 <p>That distinction changed the way I review checkout code. I now follow a copy of a book through the bag, the transaction, the receipt and a possible return. At every step I ask which stored fact would let the next person explain what happened. The <a href="case-study.html">project case study</a> covers how those decisions shaped the screens readers and staff use.</p>
-<p class="back"><a href="./">Back to Leafquay</a></p></article></main><footer>Syed Ahmer Shah · <a href="https://ahmershah.dev">Portfolio</a> · <a href="https://github.com/ahmershahdev">GitHub</a></footer>
+<p class="back"><a href="./">Back to Leafquay</a></p></article></main><footer>Syed Ahmer Shah · <a href="https://ahmershah.dev">Portfolio</a> · <a href="https://github.com/ahmershahdev">GitHub</a>
+<div class="source-mirrors" role="navigation" aria-label="Leafquay source mirrors">
+  <span>Source mirrors</span>
+  <a href="https://gitlab.com/ahmershahdev/leafquay">GitLab</a>
+  <a href="https://codeberg.org/ahmershahdev/leafquay">Codeberg</a>
+  <a href="https://bitbucket.org/ahmershahdev/leafquay">Bitbucket</a>
+</div>
+</footer>
 </body></html>
