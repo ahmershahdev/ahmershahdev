@@ -13,7 +13,7 @@ nav{padding:24px 0;min-height:90px}.logo{gap:11px;font-size:1.35rem;letter-spaci
 nav a,.links a,footer a,.teaser,.toc a{text-decoration:none}nav a:hover,.toc a:hover,footer a:hover{text-decoration:underline}
 .navlinks,footer,.links{font-size:.95rem;font-weight:540}
 .navlinks a{color:#c3d2e8;padding:.45rem 0}.navlinks a[aria-current]{color:#fff;text-decoration:underline;text-decoration-color:#7ecafa;text-underline-offset:9px}
-header{border-block:1px solid var(--stroke);background:linear-gradient(108deg,#061529 1%,#10294aeb 32%,#12355586 64%,#07234124),url('summit.webp') center right/cover}
+header{border-block:1px solid var(--stroke);background:linear-gradient(108deg,#061529 1%,#10294aeb 32%,#12355586 64%,#07234124),url('../assets/images/backgrounds/summit.webp') center right/cover}
 .intro{display:grid;align-items:center;grid-template-columns:minmax(0,.93fr) minmax(0,1.16fr);gap:5%;padding:clamp(60px,7vw,116px) 0}
 .eyebrow,.counter small,.toc strong,.eyetag{font:600 .84rem/1.4 Consolas,monospace;text-transform:uppercase;letter-spacing:.11em;color:#a4daff}
 .intro h1,.editor h1{margin:22px 0 25px}.intro .introtext{max-width:49ch;color:#f3f8ff;font-size:clamp(1.15rem,1.4vw,1.46rem);line-height:1.52;letter-spacing:-.012em}

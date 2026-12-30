@@ -30,9 +30,12 @@ This guide applies to people, Codex, Claude and other assistants. GitHub shows
 
 ## Keep the sources aligned
 
-- Keep standalone exhibits in `projects/<slug>/` with their HTML, styles,
-  images, videos and captions. Archiving source code does not retire Pages
-  URLs. Preserve RackLedger’s paths and keep Rosterquill’s OCI package private.
+- In `projects/<slug>/`, keep the three HTML pages, `walkthrough-720.mp4`
+  and `walkthrough.vtt` at their published URLs. Put styles in `css/`, scripts
+  in `js/` and images under `assets/images/` by purpose (logo, screenshots,
+  posters, diagrams, covers or backgrounds). Use `projects/css/mirrors.css`
+  for shared mirror styles. Check CSS URLs, social previews and JSON-LD.
+- Keep archived exhibits online and Rosterquill’s OCI package private.
 - Use `certificates.ts` and `skills.ts` for credentials and links. Show seven
   certificates and collapse the rest. Sync badges and related wiki pages.
 - Store images locally in each repository except live counters. Record SVG

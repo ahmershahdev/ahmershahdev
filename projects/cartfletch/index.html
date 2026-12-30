@@ -6,13 +6,13 @@
   <title>Cartfletch — From finish to refund · Syed Ahmer Shah</title>
   <meta name="description" content="Cartfletch is a local marketplace sandbox. Shoppers compare finishes and track orders. Sellers handle inventory and shipments, while support staff review returns.">
   <link rel="canonical" href="https://ahmershah.dev/projects/cartfletch">
-  <link rel="icon" href="icon.webp">
-  <link rel="stylesheet" href="cartfletch.css">
-<link rel="stylesheet" href="../mirrors.css">
+  <link rel="icon" href="assets/images/logo/icon.webp">
+  <link rel="stylesheet" href="css/cartfletch.css">
+<link rel="stylesheet" href="../css/mirrors.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Project"><a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Cartfletch</a>
+<nav aria-label="Project"><a class="brand" href="./"><img alt="" src="assets/images/logo/icon.webp" width="36" height="36">Cartfletch</a>
 <div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div></nav>
 <main id="main">
 <div class="hero">
@@ -20,27 +20,27 @@
 <p class="lede">Follow one purchase from a color choice to a refund.</p>
 <p>One storefront, multiple sellers and an Expo app share a Node.js and SQLite backend. All payments and orders in this demo are simulated.</p>
 <div class="actions"><a href="#walkthrough">Watch the demo · 1:44</a><a href="case-study.html">Read the case study</a></div></div>
-<a href="lamp.webp"><img src="lamp.webp" width="1600" height="900" alt="Cobalt Halo Dome lamp and seven finishes on the storefront"></a>
+<a href="assets/images/screenshots/lamp.webp"><img src="assets/images/screenshots/lamp.webp" width="1600" height="900" alt="Cobalt Halo Dome lamp and seven finishes on the storefront"></a>
 </div>
 <section id="walkthrough"><h2>When a card is declined</h2>
-<video controls playsinline preload="metadata" poster="walkthrough.webp" width="1280" height="720"><source src="walkthrough-720.mp4" type="video/mp4"><track kind="captions" src="walkthrough.vtt" srclang="en" label="English" default></video>
+<video controls playsinline preload="metadata" poster="assets/images/posters/walkthrough.webp" width="1280" height="720"><source src="walkthrough-720.mp4" type="video/mp4"><track kind="captions" src="walkthrough.vtt" srclang="en" label="English" default></video>
 <p>Recorded in Chromium with synthetic checkout details and a computer-generated voice. <a href="walkthrough-720.mp4">Open the video</a> · <a href="walkthrough.vtt">English captions</a></p></section>
 <section><h2>What the tests showed</h2><div class="related"><a href="article.html"><small>Engineering article · 7 min read</small><h3>How a $20 return became a $17.85 refund</h3>Three units, one coupon and two people approving the same return.</a><a href="case-study.html"><small>Case study · 8 min read</small><h3>Cartfletch case study — From finish to refund</h3>What happens to a shopper's choices when checkout fails?</a></div>
 <p>Ten clients requested all remaining stock. One order succeeded and nine conflicted. The same checkout key returned the original order. This was a local API test. <a href="https://github.com/ahmershahdev/cartfletch/blob/main/docs/QUALITY.md">Review the test setup and limits</a>.</p></section>
-<section><h2>Shopping on the web</h2><div class="gallery page"><figure><a href="catalog.webp"><img loading="lazy" src="catalog.webp" width="1600" height="900" alt="Product cards with prices, comparison controls and saved items"></a><figcaption>Product cards with prices, comparison controls and saved items</figcaption></figure>
-<figure><a href="headphones.webp"><img loading="lazy" src="headphones.webp" width="1600" height="900" alt="Saved headphones with stock, price and service links"></a><figcaption>Saved headphones with stock, price and service links</figcaption></figure></div></section>
-<section><h2>From bag to refund</h2><div class="gallery page"><figure><a href="bag.webp"><img loading="lazy" src="bag.webp" width="1600" height="900" alt="A guest bag with one pair of headphones"></a><figcaption>A guest bag with one pair of headphones</figcaption></figure>
-<figure><a href="checkout.webp"><img loading="lazy" src="checkout.webp" width="1600" height="900" alt="Shipping details and the order summary before submission"></a><figcaption>Shipping details and the order summary before submission</figcaption></figure>
-<figure><a href="decline.webp"><img loading="lazy" src="decline.webp" width="1600" height="900" alt="Simulated payment decline with the delivery form intact"></a><figcaption>Simulated payment decline with the delivery form intact</figcaption></figure>
-<figure><a href="receipt.webp"><img loading="lazy" src="receipt.webp" width="1600" height="900" alt="Confirmed guest order and payment summary"></a><figcaption>Confirmed guest order and payment summary</figcaption></figure>
-<figure><a href="refund.webp"><img loading="lazy" src="refund.webp" width="1600" height="900" alt="The same order after cancellation and a sandbox refund"></a><figcaption>The same order after cancellation and a sandbox refund</figcaption></figure>
-<figure><a href="returns.webp"><img loading="lazy" src="returns.webp" width="1600" height="900" alt="Return steps and the order lookup for a signed-out shopper"></a><figcaption>Return steps and the order lookup for a signed-out shopper</figcaption></figure></div></section>
-<section><h2>On a narrow screen</h2><div class="gallery phone"><figure><a href="lamp-mobile.webp"><img loading="lazy" src="lamp-mobile.webp" width="390" height="844" alt="Halo Dome with seven finish choices on a phone"></a><figcaption>Halo Dome with seven finish choices on a phone</figcaption></figure>
-<figure><a href="catalog-mobile.webp"><img loading="lazy" src="catalog-mobile.webp" width="390" height="844" alt="Product cards with prices, comparison controls and saved items on a phone"></a><figcaption>Product cards with prices, comparison controls and saved items on a phone</figcaption></figure>
-<figure><a href="headphones-mobile.webp"><img loading="lazy" src="headphones-mobile.webp" width="390" height="844" alt="Saved headphones with stock, price and service links on a phone"></a><figcaption>Saved headphones with stock, price and service links on a phone</figcaption></figure>
-<figure><a href="warranty-mobile.webp"><img loading="lazy" src="warranty-mobile.webp" width="390" height="844" alt="Warranty guide with instructions for reporting a fault on a phone"></a><figcaption>Warranty guide with instructions for reporting a fault on a phone</figcaption></figure></div></section>
-<section><h2>After delivery</h2><div class="gallery service"><figure><a href="warranty.webp"><img loading="lazy" src="warranty.webp" width="1600" height="900" alt="Warranty guide with instructions for reporting a fault"></a><figcaption>Warranty guide with instructions for reporting a fault</figcaption></figure>
-<figure><a href="returns-mobile.webp"><img loading="lazy" src="returns-mobile.webp" width="390" height="844" alt="Return steps and the order lookup for a signed-out shopper on a phone"></a><figcaption>Return steps and the order lookup for a signed-out shopper on a phone</figcaption></figure></div></section>
+<section><h2>Shopping on the web</h2><div class="gallery page"><figure><a href="assets/images/screenshots/catalog.webp"><img loading="lazy" src="assets/images/screenshots/catalog.webp" width="1600" height="900" alt="Product cards with prices, comparison controls and saved items"></a><figcaption>Product cards with prices, comparison controls and saved items</figcaption></figure>
+<figure><a href="assets/images/screenshots/headphones.webp"><img loading="lazy" src="assets/images/screenshots/headphones.webp" width="1600" height="900" alt="Saved headphones with stock, price and service links"></a><figcaption>Saved headphones with stock, price and service links</figcaption></figure></div></section>
+<section><h2>From bag to refund</h2><div class="gallery page"><figure><a href="assets/images/screenshots/bag.webp"><img loading="lazy" src="assets/images/screenshots/bag.webp" width="1600" height="900" alt="A guest bag with one pair of headphones"></a><figcaption>A guest bag with one pair of headphones</figcaption></figure>
+<figure><a href="assets/images/screenshots/checkout.webp"><img loading="lazy" src="assets/images/screenshots/checkout.webp" width="1600" height="900" alt="Shipping details and the order summary before submission"></a><figcaption>Shipping details and the order summary before submission</figcaption></figure>
+<figure><a href="assets/images/screenshots/decline.webp"><img loading="lazy" src="assets/images/screenshots/decline.webp" width="1600" height="900" alt="Simulated payment decline with the delivery form intact"></a><figcaption>Simulated payment decline with the delivery form intact</figcaption></figure>
+<figure><a href="assets/images/screenshots/receipt.webp"><img loading="lazy" src="assets/images/screenshots/receipt.webp" width="1600" height="900" alt="Confirmed guest order and payment summary"></a><figcaption>Confirmed guest order and payment summary</figcaption></figure>
+<figure><a href="assets/images/screenshots/refund.webp"><img loading="lazy" src="assets/images/screenshots/refund.webp" width="1600" height="900" alt="The same order after cancellation and a sandbox refund"></a><figcaption>The same order after cancellation and a sandbox refund</figcaption></figure>
+<figure><a href="assets/images/screenshots/returns.webp"><img loading="lazy" src="assets/images/screenshots/returns.webp" width="1600" height="900" alt="Return steps and the order lookup for a signed-out shopper"></a><figcaption>Return steps and the order lookup for a signed-out shopper</figcaption></figure></div></section>
+<section><h2>On a narrow screen</h2><div class="gallery phone"><figure><a href="assets/images/screenshots/lamp-mobile.webp"><img loading="lazy" src="assets/images/screenshots/lamp-mobile.webp" width="390" height="844" alt="Halo Dome with seven finish choices on a phone"></a><figcaption>Halo Dome with seven finish choices on a phone</figcaption></figure>
+<figure><a href="assets/images/screenshots/catalog-mobile.webp"><img loading="lazy" src="assets/images/screenshots/catalog-mobile.webp" width="390" height="844" alt="Product cards with prices, comparison controls and saved items on a phone"></a><figcaption>Product cards with prices, comparison controls and saved items on a phone</figcaption></figure>
+<figure><a href="assets/images/screenshots/headphones-mobile.webp"><img loading="lazy" src="assets/images/screenshots/headphones-mobile.webp" width="390" height="844" alt="Saved headphones with stock, price and service links on a phone"></a><figcaption>Saved headphones with stock, price and service links on a phone</figcaption></figure>
+<figure><a href="assets/images/screenshots/warranty-mobile.webp"><img loading="lazy" src="assets/images/screenshots/warranty-mobile.webp" width="390" height="844" alt="Warranty guide with instructions for reporting a fault on a phone"></a><figcaption>Warranty guide with instructions for reporting a fault on a phone</figcaption></figure></div></section>
+<section><h2>After delivery</h2><div class="gallery service"><figure><a href="assets/images/screenshots/warranty.webp"><img loading="lazy" src="assets/images/screenshots/warranty.webp" width="1600" height="900" alt="Warranty guide with instructions for reporting a fault"></a><figcaption>Warranty guide with instructions for reporting a fault</figcaption></figure>
+<figure><a href="assets/images/screenshots/returns-mobile.webp"><img loading="lazy" src="assets/images/screenshots/returns-mobile.webp" width="390" height="844" alt="Return steps and the order lookup for a signed-out shopper on a phone"></a><figcaption>Return steps and the order lookup for a signed-out shopper on a phone</figcaption></figure></div></section>
 </main>
 <footer><a href="https://ahmershah.dev">Syed Ahmer Shah</a><a href="https://github.com/ahmershahdev/cartfletch">Source on GitHub</a><a href="https://github.com/ahmershahdev/cartfletch/wiki">Engineering wiki</a>
 <div class="source-mirrors" role="navigation" aria-label="Cartfletch source mirrors">

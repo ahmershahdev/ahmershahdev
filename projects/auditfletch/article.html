@@ -13,14 +13,14 @@
 <meta property="og:url" content="https://ahmershah.dev/blogs/auditfletch-one-file-two-workers">
 <meta property="og:image" content="https://ahmershah.dev/blog/auditfletch-one-file-two-workers/cover-d6dd4791.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/webp" href="icon.webp">
-<link rel="stylesheet" href="auditfletch.css">
-<link rel="stylesheet" href="../mirrors.css">
+<link rel="icon" type="image/webp" href="assets/images/logo/icon.webp">
+<link rel="stylesheet" href="css/auditfletch.css">
+<link rel="stylesheet" href="../css/mirrors.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "One File, Two Workers, One Recorded Outcome", "headline": "One File, Two Workers, One Recorded Outcome", "description": "How I used Django updates, a two-minute lease and a two-connection test to handle duplicate evidence jobs in Auditfletch, with worker outage and queue results.", "url": "https://ahmershah.dev/blogs/auditfletch-one-file-two-workers", "image": "https://ahmershah.dev/blog/auditfletch-one-file-two-workers/cover-d6dd4791.webp", "author": {"@type": "Person", "name": "Syed Ahmer Shah", "url": "https://ahmershah.dev"}, "datePublished": "2026-12-26"}</script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<nav class="wrap" aria-label="Auditfletch"><a class="logo" href="./"><img src="icon.webp" alt="" width="39" height="39">Auditfletch</a><div class="navlinks"><a href="index.html">Project</a><a href="index.html#walkthrough">Walkthrough</a><a href="article.html" aria-current="page">Article</a><a href="case-study.html">Case study</a></div></nav>
+<nav class="wrap" aria-label="Auditfletch"><a class="logo" href="./"><img src="assets/images/logo/icon.webp" alt="" width="39" height="39">Auditfletch</a><div class="navlinks"><a href="index.html">Project</a><a href="index.html#walkthrough">Walkthrough</a><a href="article.html" aria-current="page">Article</a><a href="case-study.html">Case study</a></div></nav>
 <main id="main" tabindex="-1">
 <header><div class="wrap editor"><p class="eyebrow">Engineering article &nbsp; / &nbsp; Auditfletch</p><h1>One File, Two Workers, One Recorded Outcome</h1><p class="lede">Why the most revealing assertion runs before the first worker has finished.</p><p class="by">Syed Ahmer Shah &nbsp; &middot; &nbsp; 26 December 2026 &nbsp; &middot; &nbsp; 8 min read</p></div></header>
 <div class="wrap reading"><aside class="toc" aria-label="Contents"><strong>In this engineering article</strong><a href="#the-user-has-a-different-clock-from-the-worker">The user has a different clock from the worker</a><a href="#what-goes-wrong-when-both-workers-read-first">What goes wrong when both workers read first</a><a href="#ask-the-database-to-decide-who-proceeds">Ask the database to decide who proceeds</a><a href="#a-slow-worker-can-come-back">A slow worker can come back</a><a href="#make-the-timing-part-of-the-test">Make the timing part of the test</a><a href="#four-files-that-came-back-and-one-batch-that-timed-out">Four files that came back, and one batch that timed out</a><a href="#what-i-would-measure-next">What I would measure next</a></aside>
@@ -31,7 +31,7 @@
 <p>A contributor submits a CSV to an evidence request. The web application needs enough time to check the form, associate it with the right workspace, store the submission and return a useful page. A processor might have to wait for another file, contact an inspection service and spend time reading a difficult image. Those delays have very different distributions.</p>
 <p>There is a temptation to simplify a small demonstration by doing all the work in the request handler. That gives the contributor a clean success or error page. It also makes the web request carry the entire delay. If the browser loses its connection just as processing finishes, the contributor has a perfectly reasonable reason to submit the same file again.</p>
 <p>I split the work at the point where the application has a durable record of what arrived. In the isolated Compose setup a background worker can pick up that record. The person looking at the request can tell that an upload exists before the system is prepared to use its contents. The local development mode has a different file path, so I used the isolated stack for the recovery exercises.</p>
-<p><img loading="lazy" src="evidence.webp" alt="An evidence item with a December access log, its file details and a separate review decision."></p>
+<p><img loading="lazy" src="assets/images/screenshots/evidence.webp" alt="An evidence item with a December access log, its file details and a separate review decision."></p>
 <p>There are two decisions here that need different tests. The processor can say it finished reading a file. A reviewer can decide that the file has no bearing on the request. In my sample the CSV lists two accounts. The absence of an approver is meaningful to the reviewer even if every byte was read successfully.</p>
 <h2 id="what-goes-wrong-when-both-workers-read-first">What goes wrong when both workers read first</h2>
 <p>Suppose a queue sends the same evidence identifier to two workers. Each starts by reading the pending row. Both observe the state as queued. Both decide to inspect it. Giving each final write its own transaction would keep a half-written row from leaking out. It would still let each worker believe that it had been elected to do the work.</p>

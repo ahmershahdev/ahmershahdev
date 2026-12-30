@@ -6,19 +6,19 @@
   <title>How a $20 return became a $17.85 refund · Syed Ahmer Shah</title>
   <meta name="description" content="How Cartfletch divides discounts and tax, handles two competing return approvals and checks the buyer's refund against the seller's balance.">
   <link rel="canonical" href="https://ahmershah.dev/blogs/cartfletch-the-seventeen-dollar-refund">
-  <link rel="icon" href="icon.webp">
-  <link rel="stylesheet" href="cartfletch.css">
-<link rel="stylesheet" href="../mirrors.css">
+  <link rel="icon" href="assets/images/logo/icon.webp">
+  <link rel="stylesheet" href="css/cartfletch.css">
+<link rel="stylesheet" href="../css/mirrors.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Project"><a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Cartfletch</a>
+<nav aria-label="Project"><a class="brand" href="./"><img alt="" src="assets/images/logo/icon.webp" width="36" height="36">Cartfletch</a>
 <div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div></nav>
 <main id="main">
 <article><small>Engineering article · 7 min read</small>
 <h1>How a $20 return became a $17.85 refund</h1><p class="lede">Three units, one coupon and two people approving the same return.</p>
 <p>By Syed Ahmer Shah · <time datetime="2026-12-29">29 December 2026</time></p>
-<img src="headphones.webp" width="1600" height="900" alt="Cartfletch product page with stock, price and returns guidance for headphones">
+<img src="assets/images/screenshots/headphones.webp" width="1600" height="900" alt="Cartfletch product page with stock, price and returns guidance for headphones">
 <p>Two support agents open the same return. Each sees a customer asking to send back one item. Each approves it. A few seconds later, one of them presses the button again because the browser seemed to hang.</p>
 <p>What should appear on the receipt?</p>
 <p>I can give a fairly precise answer for one order in <a href="./">Cartfletch</a>. The customer should see $17.85 refunded. The seller should have $24 available. The warehouse should have one more unit. The other two attempts to approve the return should get a conflict.</p>
