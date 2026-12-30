@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One File, Two Workers, One Recorded Outcome | Syed Ahmer Shah</title>
+<meta name="description" content="How I used Django updates, a two-minute lease and a two-connection test to handle duplicate evidence jobs in Auditfletch, with worker outage and queue results.">
+<link rel="canonical" href="https://ahmershah.dev/blogs/auditfletch-one-file-two-workers">
+<meta name="theme-color" content="#080e1b">
+<meta property="og:title" content="One File, Two Workers, One Recorded Outcome">
+<meta property="og:description" content="How I used Django updates, a two-minute lease and a two-connection test to handle duplicate evidence jobs in Auditfletch, with worker outage and queue results.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ahmershah.dev/blogs/auditfletch-one-file-two-workers">
+<meta property="og:image" content="https://ahmershah.dev/blog/auditfletch-one-file-two-workers/cover-d6dd4791.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/webp" href="icon.webp">
+<link rel="stylesheet" href="auditfletch.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "One File, Two Workers, One Recorded Outcome", "headline": "One File, Two Workers, One Recorded Outcome", "description": "How I used Django updates, a two-minute lease and a two-connection test to handle duplicate evidence jobs in Auditfletch, with worker outage and queue results.", "url": "https://ahmershah.dev/blogs/auditfletch-one-file-two-workers", "image": "https://ahmershah.dev/blog/auditfletch-one-file-two-workers/cover-d6dd4791.webp", "author": {"@type": "Person", "name": "Syed Ahmer Shah", "url": "https://ahmershah.dev"}, "datePublished": "2026-12-26"}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="wrap" aria-label="Auditfletch"><a class="logo" href="./"><img src="icon.webp" alt="" width="39" height="39">Auditfletch</a><div class="navlinks"><a href="index.html">Project</a><a href="index.html#walkthrough">Walkthrough</a><a href="article.html" aria-current="page">Article</a><a href="case-study.html">Case study</a></div></nav>
+<main id="main" tabindex="-1">
+<header><div class="wrap editor"><p class="eyebrow">Engineering article &nbsp; / &nbsp; Auditfletch</p><h1>One File, Two Workers, One Recorded Outcome</h1><p class="lede">Why the most revealing assertion runs before the first worker has finished.</p><p class="by">Syed Ahmer Shah &nbsp; &middot; &nbsp; 26 December 2026 &nbsp; &middot; &nbsp; 8 min read</p></div></header>
+<div class="wrap reading"><aside class="toc" aria-label="Contents"><strong>In this engineering article</strong><a href="#the-user-has-a-different-clock-from-the-worker">The user has a different clock from the worker</a><a href="#what-goes-wrong-when-both-workers-read-first">What goes wrong when both workers read first</a><a href="#ask-the-database-to-decide-who-proceeds">Ask the database to decide who proceeds</a><a href="#a-slow-worker-can-come-back">A slow worker can come back</a><a href="#make-the-timing-part-of-the-test">Make the timing part of the test</a><a href="#four-files-that-came-back-and-one-batch-that-timed-out">Four files that came back, and one batch that timed out</a><a href="#what-i-would-measure-next">What I would measure next</a></aside>
+<article class="prose"><p>One of the tests in <a href="index.html">Auditfletch</a> deliberately leaves a worker hanging. A file is already in the middle of inspection. A second connection delivers the same job. Before I let the first worker continue, I ask the database three questions. Is the file still being inspected? Has any extracted text appeared? Has anyone written a decision into the workspace history?</p>
+<p>The answers I want are yes, no and no. Waiting until both workers finish would make this a much weaker test. A second writer might briefly expose a result, then have the first one overwrite it. I would see the right final value in a database row and miss the moment when a reviewer saw the wrong thing.</p>
+<p>This article walks through the <a href="https://github.com/ahmershahdev/auditfletch/blob/main/governance/inspection.py">inspection code</a> behind that test. I will use one small access review file, two database connections and a clock. You can reason about most of the design with a pencil before you start any services.</p>
+<h2 id="the-user-has-a-different-clock-from-the-worker">The user has a different clock from the worker</h2>
+<p>A contributor submits a CSV to an evidence request. The web application needs enough time to check the form, associate it with the right workspace, store the submission and return a useful page. A processor might have to wait for another file, contact an inspection service and spend time reading a difficult image. Those delays have very different distributions.</p>
+<p>There is a temptation to simplify a small demonstration by doing all the work in the request handler. That gives the contributor a clean success or error page. It also makes the web request carry the entire delay. If the browser loses its connection just as processing finishes, the contributor has a perfectly reasonable reason to submit the same file again.</p>
+<p>I split the work at the point where the application has a durable record of what arrived. In the isolated Compose setup a background worker can pick up that record. The person looking at the request can tell that an upload exists before the system is prepared to use its contents. The local development mode has a different file path, so I used the isolated stack for the recovery exercises.</p>
+<p><img loading="lazy" src="evidence.webp" alt="An evidence item with a December access log, its file details and a separate review decision."></p>
+<p>There are two decisions here that need different tests. The processor can say it finished reading a file. A reviewer can decide that the file has no bearing on the request. In my sample the CSV lists two accounts. The absence of an approver is meaningful to the reviewer even if every byte was read successfully.</p>
+<h2 id="what-goes-wrong-when-both-workers-read-first">What goes wrong when both workers read first</h2>
+<p>Suppose a queue sends the same evidence identifier to two workers. Each starts by reading the pending row. Both observe the state as queued. Both decide to inspect it. Giving each final write its own transaction would keep a half-written row from leaking out. It would still let each worker believe that it had been elected to do the work.</p>
+<p>The expensive part of this mistake is easy to spot. An image has just gone through optical character recognition twice. The harder part is explaining the two history entries later. Were there two submissions? Did an operator request another inspection? Did the retry process accept a different file? The user would have to infer intent from two apparently legitimate events.</p>
+<p>I first wrote down what should remain true if we removed the queue altogether. Two callers should be able to invoke the same operation with the same file identifier while only one of them starts the inspection during a live claim. That moved the responsibility into the database, which all of the callers already share.</p>
+<h2 id="ask-the-database-to-decide-who-proceeds">Ask the database to decide who proceeds</h2>
+<p>Here is the beginning of the worker, with the update expanded for readability. The eligible rows come from a Django queryset. They include newly queued work and records whose scheduled retry or inspection lease is due.</p>
+<pre><code class="language-python">now = timezone.now()
+lease = now + timedelta(minutes=2)
+claimed = pending_files().filter(pk=pk).update(
+    scan_state=&quot;scanning&quot;,
+    retry_at=lease,
+    extracted_text=&quot;&quot;,
+    fields={},
+)
+if not claimed:
+    return
+</code></pre>
+<p>The question is whether this statement changed a row. With a fresh inspection already underway, the other delivery finds nothing eligible to change. It returns before calling the processor. The active worker can read the stored content and begin its external work without keeping an application transaction open across the network call.</p>
+<p>I also clear the previous extraction when the claim succeeds. Imagine a reviewer has an earlier version of the file open in a search result. A piece of old text beside a fresh progress message could look like evidence from the new inspection. Clearing the two derived fields together makes the intermediate state easier to explain and easier to test.</p>
+<p>The timestamp plays two roles. A scanning row uses it to say when another worker may recover a job that has stopped making progress. A retry row uses it to say when the next attempt should become eligible. If you build a queue monitor, read the state alongside the timestamp. A future date beside a retry means the scheduler is waiting deliberately.</p>
+<h2 id="a-slow-worker-can-come-back">A slow worker can come back</h2>
+<p>Take a sheet of paper and draw two columns. At noon, worker A claims a file until 12:02. Suppose an external operation stalls. At 12:03, worker B reclaims the same file with a new deadline of 12:05. Now imagine that worker A receives a perfectly well-formed response and comes back first.</p>
+<p>Checking only the file identifier and the word scanning would let that old response through. The current worker is inspecting the very same file, so checking the file digest alone would also miss the difference. I need enough information to distinguish the particular claim that did the work.</p>
+<p>The save step filters by primary key, scanning state, lease timestamp and the digest that the worker read. The application updates the row only if all four still agree. In our example the deadline changed when worker B took over. The old worker can finish its external call, but it no longer has a matching row to update.</p>
+<p>The worker enters a short transaction for the save and locks the organization before appending to its journal. It writes a scan event only when the update succeeds. An older response that no longer owns the claim gets no event. If the journal write fails, the database can roll back the update with it.</p>
+<p>That last condition is the one I would look for in a code review. A perfectly good conditional update followed by an unconditional activity entry would still tell a misleading story. A person reading the journal would see an inspection outcome that the file never acquired.</p>
+<h2 id="make-the-timing-part-of-the-test">Make the timing part of the test</h2>
+<p>I use two synchronization events in the <a href="https://github.com/ahmershahdev/auditfletch/blob/main/governance/tests.py">concurrency test</a>. One announces that the first delivery has reached the inspection call. The other gives it permission to return. Between those signals the test invokes the worker function again through a different connection.</p>
+<p>At that point the second delivery has returned. The test reads the file again and checks the transient state. Then it releases the first worker, waits for the result and checks the attempt count, text, outstanding retry time and recorded event. The inspection stand-in must have received a single call. The event must refer to the expected record and pass the project&#39;s event verification function.</p>
+<p>This ordering lets me run the test on a slow machine. A fixed sleep would make correctness depend on how soon the operating system scheduled the other thread. The explicit signals tell the test when to look. The timeouts exist to terminate a stalled run. The first worker is released even if an assertion fails, and its connection is closed when it exits.</p>
+<p>Both SQLite and PostgreSQL passed the overlap exercise. The stand-in makes the schedule repeatable. I used a different exercise to find out what happens with real services running in containers.</p>
+<h2 id="four-files-that-came-back-and-one-batch-that-timed-out">Four files that came back, and one batch that timed out</h2>
+<p>I stopped the inspection service in a disposable stack and submitted four synthetic files. All four waited for retry. After the service came back and due work was dispatched, three files passed and the expected malformed JSON file was classified as invalid. Each finished on its second attempt. Retrying a connection failure preserved the distinction between an unavailable service and a bad input.</p>
+<p>A larger exercise gave me a more awkward result. A batch of 500 files took 272.52 seconds and produced 499 clean results and one expected format error. I also submitted a collection of 22 documents while the queue was busy. Its 150-second observation window elapsed. After the queue drained, the same collection finished in 4.33 seconds. All 18 additional extraction and digest checks passed.</p>
+<p>A single red result called &quot;document failed&quot; would have encouraged me to look at the decoder. The useful diagnostic was the number of items in each state when the timer expired. I changed the <a href="https://github.com/ahmershahdev/auditfletch/blob/main/scripts/inspection_qualification.py">qualification script</a> to report that information before the content assertions. A person can now distinguish time spent waiting for a worker from a file that actually reached a terminal error.</p>
+<h2 id="what-i-would-measure-next">What I would measure next</h2>
+<p>A lease lets a second worker recover abandoned work. It also means that two external calls can run if the original one outlives its lease. Only the current claim should be able to publish its outcome. This implementation makes a narrower promise than exactly one physical execution across every possible interruption.</p>
+<p>I would measure the age of the oldest queued item alongside the distribution of actual processing times by format. A long queue of tiny files calls for a different response from one image that consistently takes longer than its lease. I would also keep the two-worker test even if the queue implementation changed. It describes an outcome a reviewer can observe without knowing which message broker delivered the job.</p>
+<p>If you want to try this on the example, open the <a href="index.html">December access review</a>. Ask what the contributor can see while a file waits, what a second worker may change, and what the history should show once the inspection finishes. The last question is still a human one. Did the log actually establish who approved the access?</p>
+<p><a href="case-study.html">Read the case study about the missing approval</a> or <a href="https://github.com/ahmershahdev/auditfletch/wiki/Qualification">inspect the measured worker runs</a>.</p>
+<div class="readnext"><a href="./">Project overview</a><a href="case-study.html">Case study &rarr;</a></div></article></div>
+</main>
+<footer class="wrap"><span>Built by <a href="https://ahmershah.dev">Syed Ahmer Shah</a></span>
+<a href="https://github.com/ahmershahdev/auditfletch">Source on GitHub</a><a href="https://github.com/ahmershahdev/auditfletch/wiki/Workflows">Workflow guide</a><a href="#top">Back to top ?</a></footer>
+</body>
+</html>
