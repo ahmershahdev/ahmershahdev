@@ -27,7 +27,7 @@
 <p align="center">
   <a href="#02--selected-work"><img src="assets/badges/projects-built-solo.svg" alt="28 projects built solo" /></a>
   <a href="#05--certifications"><img src="assets/badges/verified-certificates.svg" alt="29 verified certificates" /></a>
-  <a href="https://ahmershah.dev/blogs"><img src="assets/badges/articles-published.svg" alt="115 articles written" /></a>
+  <a href="https://ahmershah.dev/blogs"><img src="assets/badges/articles-published.svg" alt="119 articles written" /></a>
   <img src="https://img.shields.io/github/followers/ahmershahdev?label=GitHub%20followers&style=flat-square&color=1e4fd8&labelColor=0b0d11" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=ahmershahdev&color=1e4fd8&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
