@@ -16,10 +16,10 @@ owns every fact. This repository copies it; it never invents numbers.
 | Certificates and the skill ↔ certificate links | `src/content/certificates.ts`, `skills.ts` |
 | `llms.txt`, `llms-full.txt` | copied unchanged from the live site's `/llms.txt` and `/llms-full.txt` |
 | Palette | portfolio brand: `#0b0d11`, `#4cc22e`, `#1e4fd8` |
-| `assets/projects/*.webp` | a 1280 x 720 WebP screenshot per project, named after the project slug |
+| `assets/projects/*.webp` | a 1280 x 720 WebP screenshot per listed project, named after the project slug |
 
-When a project, certificate or count changes on the portfolio, update every place here in the same
-commit: the typing line, the intro sentence, the badge row (platforms, certificates, articles), the
+When a project, certificate or count changes, prepare the matching updates for the same release,
+including the typing line, the intro sentence, the badge row (platforms, certificates, articles), the
 Selected work section, the banner's `<desc>`, both llms files, and the matching wiki pages
 (`ahmershahdev.wiki.git`: Home, Projects, Certifications, Skills, Contact).
 
@@ -28,13 +28,16 @@ the portfolio first, where its chat assistant answers, skills and README are req
 `npm run check:projects -- --profile ../ahmershahdev` must pass. It checks this README's card order, the badge,
 the intro count, `assets/projects/<slug>.webp` and the banner `<desc>` against `projects.ts`. Also: the Stack table's
 "Also in the N projects" row and AI toolkit counts, SECURITY.md's archived list when the repo is archived, both llms
-files copied from the freshly built site, and the profile wiki's Home, Projects (with Video links) and Skills pages.
+files copied after the matching deployment, and the profile wiki's Home, Projects (with Video links) and Skills pages.
 
 ## Rules
 
+- Follow the review workflow in CONTRIBUTING.md. Every change to master requires a pull request.
+- Give each listed project one mirror row with GitLab, Codeberg and Bitbucket in that order. Verify the exact repository URLs.
+- Keep the first seven certificates visible. Put the remaining credentials in one disclosure and update its count.
 - Selected work is a two-column HTML `<table>`, one card per project in portfolio order: screenshot (links to the
   project page), `<b>NN · Name</b>` with the subtitle in `<sub>`, the tagline in `<i>` (from `projects.ts`), the stack as one
-  `<sub>` line joined with ` · `, then Case study · Video m:ss (`/projects/<slug>/walkthrough-720.mp4`) · Source. Keep it
+  `<sub>` line joined with ` · `, then Case study · Video m:ss (`/projects/<slug>/walkthrough-720.mp4`) · GitHub. Keep it
   that short: highlights live on the case study, not here.
 - Badge logos: Shields.io `logo=` names; when one is missing, a base64 SVG or PNG data URI.
 - Every image is a local file, so nothing breaks when a remote URL changes: badges in `assets/badges/`, the
@@ -45,10 +48,46 @@ files copied from the freshly built site, and the profile wiki's Home, Projects 
 - `googlefd88f5d13cd71b69.html` is the Google Search Console verification file: never delete it.
 - No emojis. Commit messages describe what changed on the profile.
 
-## Status
+## Publication and intentional 404s
 
-Last updated: 2026-12-22. RackLedger added as project 01 with four real sample screenshots, a 1:47 narrated walkthrough, a six-minute case study and seven-minute article. The public project mirror and links are served from GitHub Pages; the portfolio changes remain local as requested. The v1.0.2 OCI release is signed and its Artifact Hub package displays Signed and Verified Publisher badges; Official status request #5011 is pending. GitHub, GitLab and Codeberg are archived, with Bitbucket retaining the matching source snapshot. Codex now shows 15 shipped. RestoreJury added as project 01 with three real fixture screenshots, narrated walkthrough, an engineering article and case study. Portfolio changes are awaiting deployment; the signed OCI chart and OLM bundle are published, and both Artifact Hub repos are indexed and Verified Publishers. Helm chart 1.0.1 carries the Signed badge; Official status request #5010 is pending. Codex now shows 14 shipped. HookLarder added as project 01 with documented product and console screenshots, a narrated walkthrough, a technical article, a case study and verified Helm and Tekton packages. HookLarder is archived on GitHub, GitLab and Codeberg; Bitbucket is a matching source mirror. Codex now shows 13 shipped. HoliCast added as project 01 with a narrated walkthrough, a technical article, a case study, a v0.1.0 GitHub preview and live Cloudflare documentation. HoliCast is archived on GitHub, GitLab and Codeberg; Bitbucket is a source mirror. Codex now shows 12 shipped. GrantLapse added as project 01 with a narrated dashboard fixture walkthrough, a technical article, a case study and verified Helm and OLM packages. GrantLapse is archived on GitHub, GitLab and Codeberg; Bitbucket is a source mirror. Codex now shows 11 shipped. DeleteSense added as project 01 with a narrated walkthrough, a technical article, a case study and links to the Krew, Helm and Kubewarden packages. CronWitness added as project 01 (Kubernetes CronJob output verification, a Headlamp interface, a narrated walkthrough, a case study and a technical article). CronWitness is archived on GitHub, GitLab and Codeberg. Bitbucket is a source mirror. Codex now shows 10 shipped. ClosureImpact added as project 01 (exchange closures, reproducible estimates, a case study, article and walkthrough). Codex now shows 9 shipped. ArticleGap added as project 01 (Django, Wikimedia APIs, Vue and MariaDB, with a case study, article and walkthrough). Archivell was added before it (document management in Java and Spring Boot, built solo with Codex on GPT-6.2 Sol at medium effort; case study, "A draft isn't hidden if search can find it" article and a 1:38 walkthrough; Codex now shows 7 shipped; archived, so listed in SECURITY.md). ZimShelf added before it (offline ZIM reader for Linux in C++ and Qt, built with Codex and Claude Code at medium effort; case study, "Half a file is only useful if it's the same file" article and a 1:38 walkthrough; Codex now shows 6 shipped and Claude Code 5; archived, so listed in SECURITY.md). SignetVault added before it (Rust and BDK 2-of-3 multisig coordinator for Bitcoin signet, built with Codex on GPT-6.2 Sol at high effort; case study, "A PSBT is a claim, not a fact" article and a 1:33 walkthrough; Codex now shows 5 shipped; archived, so listed in SECURITY.md). Headlamp OpenTelemetry Plugin and Holiday Atlas were added before it. CalendarGate added as project 01 (Go and Kubebuilder Kubernetes operator for holiday-aware rollout freezes, built with Codex on GPT-6.2 Sol at medium effort; case study, article and a 1:33 walkthrough; Codex now shows 2 shipped). SighashLab added before it (Rust and React Bitcoin protocol workbench built with Codex; case study, article and a 1:22 walkthrough; Codex now shows 1 shipped). PO Review Studio added before it (Qt 6 and KDE desktop tool for reviewing .po translations; case study, article and a 1:20 walkthrough); README counts say projects, not platforms. Daftar added before it (verifiable archive of official holiday notices; case study, article and a 1:20 walkthrough). 29 certificates (HackerRank and DataCamp added; none that expire, no Credly badges); Stack table shows proof (verified certificates or case studies), not self-rated dots. Project subtitles and stacks match projects.ts; Google Play developer page in Career and Contact. Twenty-seven projects: RackLedger, RestoreJury, HookLarder, HoliCast, GrantLapse, DeleteSense, CronWitness, ClosureImpact, ArticleGap, Archivell, ZimShelf, SignetVault, Headlamp OpenTelemetry Plugin, Holiday Atlas, CalendarGate, SighashLab, PO Review Studio, Daftar, Baithak, Karobar ERP, OfflineShelf, MarketClock, HolidayOps, Zovita+, BookMyMovie, GleanGrid,
-Commerza (all 2026). 29 certificates, LeetCode 676 solved, 101 articles written (97 deployed on the portfolio until its next update), Zovita+ 211 tests. Wiki
-enabled as a short reference mirror of the README. No releases or tags: this is a profile page, not
-software. `master` is protected by the "Protect master" ruleset (no deletion, no force push).
-CONTRIBUTING.md and SECURITY.md cover corrections and reports.
+The owner schedules portfolio releases around the Vercel ISR limit to keep the site online.
+Project pages, case studies, articles and videos can be ready locally while their public
+URLs intentionally return HTTP 404.
+
+- Check the local portfolio and release status before treating a 404 as a defect. Preserve
+  pending content and its planned URLs. Investigate failures on previously published pages.
+- Never trigger a deployment, rebuild, cache purge, revalidation or repeated requests to
+  clear a pending 404. Use local checks during the publication hold.
+- Keep unpublished projects, links, assets and related counts out of public PRs. Prepare
+  independent fixes against the published baseline. Review the exact diff, including
+  badges, the banner, screenshots, wiki pages and both llms files. Avoid blanket staging.
+- Once the owner authorizes publication, verify the destination pages and media before
+  exposing their links. Synchronize the released project cards, totals and wiki. Obtain
+  separate approval for each commit, push, PR and publication.
+
+## Local repositories and assets
+
+- The wiki is a separate Git repository at `ahmershahdev.wiki/`. The profile excludes it via
+  `.git/info/exclude`. Use `git -C ahmershahdev.wiki status` for wiki work. Never stage the
+  wiki directory in the profile or convert it to a submodule. Restore the local exclusion
+  before placing the wiki inside a new profile checkout.
+- `projects/<slug>/` holds standalone GitHub Pages exhibits including HTML, styles,
+  screenshots, captions and video. Keep each exhibit together. The portfolio checker
+  requires the archive-only pages even though they have no README cards.
+  Every standalone project must also appear in the portfolio’s full `/projects` index.
+  Reserve `assets/projects/<slug>.webp` for listed cards.
+- The wiki stores its own referenced assets in its separate Git history. Check references,
+  project consistency and both Git worktrees after cleanup.
+
+## Local release notes
+
+- `projects/rackledger/` is published on GitHub Pages. Preserve its public paths.
+- Keep Auditfletch in the selected projects. Use `archiveOnlyProjects` in the portfolio
+  for the archive-only exhibits.
+- The owner authorized publication of Rosterquill's source and candidate release.
+  Keep its OCI package private. Use the signed v0.1.1 release and local verification
+  evidence for Chunkkeel.
+- Careplank v0.1.0 is an archive-only local demo. GitHub, GitLab and Codeberg are
+  archived. Bitbucket remains active.
+- This profile has no releases or tags. Keep the master branch protections against
+  deletion and force pushes. CONTRIBUTING.md and SECURITY.md cover corrections and reports.
