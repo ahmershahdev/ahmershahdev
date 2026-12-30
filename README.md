@@ -1,5 +1,5 @@
 <!--
-  Syed Ahmer Shah (@ahmershahdev) — Software Engineer & Full-Stack Developer (Laravel · Django · MERN · MySQL · Shopify),
+  Syed Ahmer Shah (@ahmershahdev) — Software Engineer & Full-Stack Developer (Laravel · Django · React · MySQL),
   Software Engineering undergraduate from Hyderabad, Pakistan. Portfolio: https://ahmershah.dev/
 -->
 
@@ -13,7 +13,7 @@
 
 <p align="center">
   I design, build and ship web applications end to end — schema, backend, interface, security and deployment.<br>
-  In 2026 I built <strong>twenty-eight portfolio projects</strong> and completed a full-stack internship at <strong>XCL Technologies</strong>.
+  In 2026 I built <strong>36 portfolio projects</strong> and completed a full-stack internship at <strong>XCL Technologies</strong>.
 </p>
 
 <p align="center">
@@ -25,14 +25,14 @@
 </p>
 
 <p align="center">
-  <a href="#02--selected-work"><img src="assets/badges/projects-built-solo.svg" alt="28 projects built solo" /></a>
+  <a href="#02--selected-work"><img src="assets/badges/projects.svg" alt="36 portfolio projects" /></a>
   <a href="#05--certifications"><img src="assets/badges/verified-certificates.svg" alt="29 verified certificates" /></a>
   <a href="https://ahmershah.dev/blogs"><img src="assets/badges/articles-published.svg" alt="119 articles written" /></a>
   <img src="https://img.shields.io/github/followers/ahmershahdev?label=GitHub%20followers&style=flat-square&color=1e4fd8&labelColor=0b0d11" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=ahmershahdev&color=1e4fd8&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
-<p align="center"><sub><a href="#01--about">About</a> &nbsp;·&nbsp; <a href="#aptech-projects">Aptech projects</a> &nbsp;·&nbsp; <a href="#more-projects">More projects</a> &nbsp;·&nbsp; <a href="#02--selected-work">Selected work</a> &nbsp;·&nbsp; <a href="#03--research">Research</a> &nbsp;·&nbsp; <a href="#04--stack">Stack</a> &nbsp;·&nbsp; <a href="#05--certifications">Certifications</a> &nbsp;·&nbsp; <a href="#06--education">Education</a> &nbsp;·&nbsp; <a href="#07--find-me-online">Find me online</a> &nbsp;·&nbsp; <a href="https://github.com/ahmershahdev/ahmershahdev/wiki">Wiki</a></sub></p>
+<p align="center"><sub><a href="#01--about">About</a> &nbsp;·&nbsp; <a href="#02--selected-work">Selected work</a> &nbsp;·&nbsp; <a href="#03--research">Research</a> &nbsp;·&nbsp; <a href="#04--stack">Stack</a> &nbsp;·&nbsp; <a href="#05--certifications">Certifications</a> &nbsp;·&nbsp; <a href="#06--education">Education</a> &nbsp;·&nbsp; <a href="#07--find-me-online">Find me online</a> &nbsp;·&nbsp; <a href="https://github.com/ahmershahdev/ahmershahdev/wiki">Wiki</a></sub></p>
 
 ---
 
@@ -45,223 +45,112 @@ const ahmer = {
   name: "Syed Ahmer Shah",
   role: "Software Engineer · Full-Stack Developer",
   basedIn: "Hyderabad, Pakistan · UTC+5 · open to remote",
-  builds: ["Laravel + React (Inertia)", "Django REST + React", "Flask + Next.js", "PHP + MySQL"],
+  builds: ["Laravel + React", "Django + React", "PHP + MySQL"],
   strongest: { java: "advanced", dsa: "advanced · 676 LeetCode solved", sql: "row locking, views, constraints" },
   learningNext: ["Advanced DSA", "Java", "Python"],
   motto: "Design, Sync, Energize.",
 };
 ```
 
-The [full archive](https://ahmershah.dev/projects) includes 36 projects.
-Browse the [28 selected builds](#02--selected-work) or start with the eight
-projects below.
-
-### Aptech projects
-
-Four projects for semesters 3–6 of the Advanced Diploma in Software Engineering.
-The GitHub repositories are archived.
-
-<table>
-<tr>
-<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/rosterquill/"><img src="projects/rosterquill/icon.webp" width="48" alt="Rosterquill walkthrough and screenshots" /></a><br><sub>Sem&nbsp;3</sub></td>
-<td>
-<strong><a href="https://ahmershah.dev/projects/rosterquill">Rosterquill</a></strong> · Institute management
-<br>
-Track admissions, attendance and grades in one workspace.
-<br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/rosterquill/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rosterquill/walkthrough-720.mp4">Video 2:36</a> · <a href="https://github.com/ahmershahdev/rosterquill">GitHub</a>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/rosterquill">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/rosterquill">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/rosterquill">Bitbucket</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/trainrug/"><img src="projects/trainrug/icon.webp" width="48" alt="Trainrug walkthrough and screenshots" /></a><br><sub>Sem&nbsp;4</sub></td>
-<td>
-<strong><a href="https://ahmershah.dev/projects/trainrug">Trainrug</a></strong> · Fitness and coaching
-<br>
-Plan workouts, log sets and review progress with a coach.
-<br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/trainrug/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/trainrug/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/trainrug">GitHub</a>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/trainrug">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/trainrug">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/trainrug">Bitbucket</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/"><img src="projects/leafquay/icon.webp" width="48" alt="Leafquay walkthrough and screenshots" /></a><br><sub>Sem&nbsp;5</sub></td>
-<td>
-<strong><a href="https://ahmershah.dev/projects/leafquay">Leafquay</a></strong> · Online bookstore
-<br>
-Follow an order from checkout to delivery and returns.
-<br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/walkthrough-720.mp4">Video 2:10</a> · <a href="https://github.com/ahmershahdev/leafquay">GitHub</a>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/leafquay">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/leafquay">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/leafquay">Bitbucket</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/trailhatch/"><img src="projects/trailhatch/icon.webp" width="48" alt="Trailhatch walkthrough and screenshots" /></a><br><sub>Sem&nbsp;6</sub></td>
-<td>
-<strong><a href="https://ahmershah.dev/projects/trailhatch">Trailhatch</a></strong> · Travel planning
-<br>
-Build a trip with friends and restore earlier itineraries.
-<br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/trailhatch/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/trailhatch/walkthrough-720.mp4">Video 3:10</a> · <a href="https://github.com/ahmershahdev/trailhatch">GitHub</a>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/trailhatch">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/trailhatch">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/trailhatch">Bitbucket</a></sub>
-</td>
-</tr>
-</table>
-
----
-
-### More projects
-
-<table>
-<tr>
-<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/civictwine/"><img src="projects/civictwine/icon.webp" width="48" alt="Civictwine walkthrough and screenshots" /></a></td>
-<td>
-<strong><a href="https://ahmershah.dev/projects/civictwine">Civictwine</a></strong> · Neighborhood help
-<br>
-Offer a hand and see who has taken the job.
-<br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/civictwine/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/civictwine/walkthrough-720.mp4">Video 2:51</a> · <a href="https://github.com/ahmershahdev/civictwine">GitHub</a>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/civictwine">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/civictwine">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/civictwine">Bitbucket</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/cartfletch/"><img src="projects/cartfletch/icon.webp" width="48" alt="Cartfletch walkthrough and screenshots" /></a></td>
-<td>
-<strong><a href="https://ahmershah.dev/projects/cartfletch">Cartfletch</a></strong> · Online marketplace
-<br>
-Choose a finish, place a test order and follow a refund.
-<br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/cartfletch/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/cartfletch/walkthrough-720.mp4">Video 1:44</a> · <a href="https://github.com/ahmershahdev/cartfletch">GitHub</a>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/cartfletch">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/cartfletch">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/cartfletch">Bitbucket</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/careplank/"><img src="projects/careplank/icon.webp" width="48" alt="Careplank walkthrough and screenshots" /></a></td>
-<td>
-<strong><a href="https://ahmershah.dev/projects/careplank">Careplank</a></strong> · Clinic scheduling
-<br>
-Follow a patient visit across six care roles.
-<br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/careplank/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/careplank/walkthrough-720.mp4">Video 6:20</a> · <a href="https://github.com/ahmershahdev/careplank">GitHub</a>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/careplank">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/careplank">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/careplank">Bitbucket</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center"><a href="https://ahmershahdev.github.io/ahmershahdev/projects/chunkkeel/"><img src="projects/chunkkeel/icon.webp" width="48" alt="Chunkkeel walkthrough and screenshots" /></a></td>
-<td>
-<strong><a href="https://ahmershah.dev/projects/chunkkeel">Chunkkeel</a></strong> · Object storage
-<br>
-Verify stored files and repair damaged replicas.
-<br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/chunkkeel/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/chunkkeel/walkthrough-720.mp4">Video 2:44</a> · <a href="https://github.com/ahmershahdev/chunkkeel">GitHub</a>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/chunkkeel">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/chunkkeel">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/chunkkeel">Bitbucket</a></sub>
-</td>
-</tr>
-</table>
-
 ---
 
 ## 02 — Selected work
 
-Twenty-eight projects built solo in 2026. The [project index](https://github.com/ahmershahdev/ahmershahdev/wiki/Projects) lists the stack, case study, walkthrough and source for each build.
+Explore [36 projects](https://ahmershah.dev/projects) from 2026. Select a screenshot to open the project or visit the [project wiki](https://github.com/ahmershahdev/ahmershahdev/wiki/Projects) for articles and release notes.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/auditfletch"><img src="assets/projects/auditfletch.webp" width="100%" alt="Auditfletch dashboard with control coverage, evidence awaiting review and open work" /></a>
 <br>
-<b>01 · Auditfletch</b> — Audit Evidence and Remediation
+<b>01 · Auditfletch</b><br>
+<sub>Audit evidence and remediation</sub>
 <br>
 <i>Follow a quarterly access review from an approved control to a finding that still needs proof.</i>
 <br>
-<sub>Python · Django · PostgreSQL · Redis · Celery · Tesseract OCR · Docker Compose · Playwright · k6</sub>
+<sub>Python 3.12 · Django 5.2 · PostgreSQL · Redis · Celery</sub>
 <br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/auditfletch/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/auditfletch/article.html">Article</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/auditfletch/walkthrough-720.mp4">Video 7:25</a> · <a href="https://github.com/ahmershahdev/auditfletch">GitHub</a> · <a href="https://github.com/ahmershahdev/auditfletch/wiki">Wiki</a>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/auditfletch/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/auditfletch/walkthrough-720.mp4">Video 7:25</a> · <a href="https://github.com/ahmershahdev/auditfletch">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/auditfletch">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/auditfletch">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/auditfletch">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/"><img src="assets/projects/rackledger.webp" width="100%" alt="RackLedger sample deployment overview, status metrics and history filters" /></a>
 <br>
-<b>02 · RackLedger</b> — Auditable Server Deployment History
+<b>02 · RackLedger</b><br>
+<sub>Auditable Server Deployment History</sub>
 <br>
 <i>Trace every deployment, investigate recurring failures and verify the event chain.</i>
 <br>
-<sub>Python · Flask · SQLAlchemy · Alembic · PostgreSQL · SQLite · oslo.config · oslo.policy · OpenStackClient · cliff · tox · stestr · Sphinx · Playwright · Docker Compose · GitHub Actions · Sigstore</sub>
+<sub>Python · Flask · SQLAlchemy · PostgreSQL · OpenStackClient</sub>
 <br>
-<a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/article.html">Article</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/walkthrough-720.mp4">Video 1:47</a> · <a href="https://github.com/ahmershahdev/rackledger">GitHub (archived)</a> · <a href="https://rackledger.ahmershah.dev/">Live</a> · <a href="https://github.com/ahmershahdev/rackledger/releases/tag/v1.0.2">v1.0.2</a>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/walkthrough-720.mp4">Video 1:47</a> · <a href="https://github.com/ahmershahdev/rackledger">GitHub</a>
 <br>
-<sub>Artifact Hub · <a href="https://artifacthub.io/packages/container/rackledger/rackledger">Signed, Verified Publisher</a></sub>
-<br>
-<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/rackledger">GitLab (archived)</a> · <a href="https://codeberg.org/ahmershahdev/rackledger">Codeberg (archived)</a> · <a href="https://bitbucket.org/ahmershahdev/rackledger">Bitbucket</a></sub>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/rackledger">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/rackledger">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/rackledger">Bitbucket</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/restorejury"><img src="assets/projects/restorejury.webp" width="100%" alt="RestoreJury synthetic recovery overview showing passed, failed and error verdicts" /></a>
 <br>
-<b>03 · RestoreJury</b> — Automated Database Backup Restore Testing
+<b>03 · RestoreJury</b><br>
+<sub>Automated Database Backup Restore Testing</sub>
 <br>
 <i>Verify that your backups recover and retain the evidence.</i>
 <br>
-<sub>Java 21 · Spring Boot 4 · Java Operator SDK · PostgreSQL · MySQL · Flyway · React · TypeScript · Vite · Testcontainers · Kubernetes · Helm · OLM · Prometheus · GitHub Actions · Sigstore</sub>
+<sub>Java 21 · Spring Boot 4 · PostgreSQL · MySQL · Kubernetes</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification">Case study</a> · <a href="https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore">Article</a> · <a href="https://ahmershah.dev/projects/restorejury/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/restorejury">GitHub</a> · <a href="https://github.com/ahmershahdev/restorejury/wiki">Wiki</a> · <a href="https://github.com/ahmershahdev/restorejury/wiki/Kind-demo">Demo guide</a> · <a href="https://github.com/ahmershahdev/restorejury/releases/tag/v1.0.0">v1.0.0</a>
-<br>
-<sub>Artifact Hub · <a href="https://artifacthub.io/packages/helm/restorejury/restorejury">Helm chart</a> · <a href="https://artifacthub.io/packages/olm/restorejury-operator/restorejury">OLM operator</a></sub>
+<a href="https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification">Case study</a> · <a href="https://ahmershah.dev/projects/restorejury/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/restorejury">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/restorejury">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/restorejury">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/restorejury">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/hooklarder"><img src="assets/projects/hooklarder.webp" width="100%" alt="HookLarder event archive with redacted fixture payload and delivery history" /></a>
 <br>
-<b>04 · HookLarder</b> — Durable Webhook Archive and Replay
+<b>04 · HookLarder</b><br>
+<sub>Durable Webhook Archive and Replay</sub>
 <br>
 <i>Keep every webhook, detect format changes and replay on demand.</i>
 <br>
-<sub>Node.js 24 · TypeScript · NestJS · MongoDB · NATS JetStream · React · Vite · Vitest · Playwright · Docker Compose · Kubernetes · Helm · Tekton · GitHub Actions</sub>
+<sub>Node.js 24 · TypeScript · NestJS · MongoDB · NATS JetStream</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks">Case study</a> · <a href="https://ahmershah.dev/blogs/a-webhook-success-response-is-a-durability-promise">Article</a> · <a href="https://ahmershah.dev/projects/hooklarder/walkthrough-720.mp4">Video 1:51</a> · <a href="https://github.com/ahmershahdev/hooklarder">GitHub</a> · <a href="https://hooklarder.ahmershah.dev/">Live</a> · <a href="https://github.com/ahmershahdev/hooklarder/releases/tag/v1.0.5">v1.0.5</a>
-<br>
-<sub>Artifact Hub · <a href="https://artifacthub.io/packages/helm/hooklarder/hooklarder">Helm chart</a> · <a href="https://artifacthub.io/packages/tekton-task/hooklarder-tekton/hooklarder-replay">Tekton task</a></sub>
+<a href="https://ahmershah.dev/blogs/hooklarder-case-study-durable-webhooks">Case study</a> · <a href="https://ahmershah.dev/projects/hooklarder/walkthrough-720.mp4">Video 1:51</a> · <a href="https://github.com/ahmershahdev/hooklarder">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/hooklarder">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/hooklarder">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/hooklarder">Bitbucket</a></sub>
 </td>
 </tr>
+</table>
+
+<details>
+<summary><strong>Explore 32 more projects</strong> · 05–36</summary>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/holicast"><img src="assets/projects/holicast.webp" width="100%" alt="HoliCast documentation homepage with three weighted holiday forecast scenarios" /></a>
 <br>
-<b>05 · HoliCast</b> — Calendar-aware Time Series Forecasting
+<b>05 · HoliCast</b><br>
+<sub>Calendar-aware Time Series Forecasting</sub>
 <br>
 <i>Forecast the dates that move.</i>
 <br>
-<sub>Python · sktime · skpro · scikit-base · pandas · NumPy · holidays · hijridate · exchange-calendars · pytest · Hypothesis · MkDocs · Cloudflare Workers · Docker Compose · Playwright · GitHub Actions</sub>
+<sub>Python · sktime · skpro · pandas · NumPy</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting">Case study</a> · <a href="https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast">Article</a> · <a href="https://ahmershah.dev/projects/holicast/walkthrough-720.mp4">Video 1:16</a> · <a href="https://github.com/ahmershahdev/holicast">GitHub</a> · <a href="https://holicast.ahmershah.dev/">Live</a> · <a href="https://github.com/ahmershahdev/holicast/releases/tag/v0.1.0">v0.1.0</a>
+<a href="https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting">Case study</a> · <a href="https://ahmershah.dev/projects/holicast/walkthrough-720.mp4">Video 1:16</a> · <a href="https://github.com/ahmershahdev/holicast">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/holicast">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/holicast">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/holicast">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/grantlapse"><img src="assets/projects/grantlapse.webp" width="100%" alt="GrantLapse project overview showing time-limited database access" /></a>
 <br>
-<b>06 · GrantLapse</b> — Temporary Database Access
+<b>06 · GrantLapse</b><br>
+<sub>Temporary Database Access</sub>
 <br>
 <i>Request, approve and automatically remove temporary database access.</i>
 <br>
-<sub>Java 21 · Quarkus · Quarkus Operator SDK · Angular · TypeScript · PostgreSQL · MySQL · SQL Server · Flyway · Kubernetes · Testcontainers · Helm · OLM · kind · Playwright · GitHub Actions</sub>
+<sub>Java 21 · Quarkus · Angular · PostgreSQL · SQL Server</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access">Case study</a> · <a href="https://ahmershah.dev/blogs/database-password-expiry-is-only-the-start">Article</a> · <a href="https://ahmershah.dev/projects/grantlapse/walkthrough-720.mp4">Video 1:14</a> · <a href="https://github.com/ahmershahdev/grantlapse">GitHub</a> · <a href="https://github.com/ahmershahdev/grantlapse/wiki">Wiki</a>
-<br>
-<sub>Artifact Hub · <a href="https://artifacthub.io/packages/helm/grantlapse/grantlapse">Helm chart</a> · <a href="https://artifacthub.io/packages/olm/grantlapse-olm/grantlapse">OLM bundle</a></sub>
+<a href="https://ahmershah.dev/blogs/grantlapse-case-study-temporary-database-access">Case study</a> · <a href="https://ahmershah.dev/projects/grantlapse/walkthrough-720.mp4">Video 1:14</a> · <a href="https://github.com/ahmershahdev/grantlapse">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/grantlapse">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/grantlapse">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/grantlapse">Bitbucket</a></sub>
 </td>
@@ -270,30 +159,28 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/deletesense"><img src="assets/projects/deletesense.webp" width="100%" alt="DeleteSense traces Secret references and labels their impact on restart" /></a>
 <br>
-<b>07 · DeleteSense</b> — Kubernetes Deletion Impact
+<b>07 · DeleteSense</b><br>
+<sub>Kubernetes Deletion Impact</sub>
 <br>
 <i>See what depends on a Kubernetes resource before you delete it.</i>
 <br>
-<sub>Rust · kube-rs · Axum · Tokio · petgraph · Kubernetes · Kubewarden · WebAssembly · Helm · Krew · kind · Playwright · GitHub Actions</sub>
+<sub>Rust · kube-rs · Axum · Kubernetes · WebAssembly</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact">Case study</a> · <a href="https://ahmershah.dev/blogs/a-kubernetes-delete-can-succeed-while-the-next-pod-fails">Article</a> · <a href="https://ahmershah.dev/projects/deletesense/walkthrough-720.mp4">Video 1:15</a> · <a href="https://github.com/ahmershahdev/deletesense">GitHub</a> · <a href="https://github.com/ahmershahdev/deletesense/wiki">Wiki</a>
-<br>
-<sub>Artifact Hub · <a href="https://artifacthub.io/packages/krew/deletesense-krew/deletesense">Krew plugin</a> · <a href="https://artifacthub.io/packages/helm/deletesense-helm/deletesense">Helm chart</a> · <a href="https://artifacthub.io/packages/kubewarden/deletesense-kubewarden/deletesense">Kubewarden policy</a></sub>
+<a href="https://ahmershah.dev/blogs/deletesense-case-study-kubernetes-deletion-impact">Case study</a> · <a href="https://ahmershah.dev/projects/deletesense/walkthrough-720.mp4">Video 1:15</a> · <a href="https://github.com/ahmershahdev/deletesense">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/deletesense">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/deletesense">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/deletesense">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/cronwitness"><img src="assets/projects/cronwitness.webp" width="100%" alt="CronWitness in Headlamp shows a completed Kubernetes Job with a Contradicted output verdict" /></a>
 <br>
-<b>08 · CronWitness</b> — Kubernetes CronJob Output Verification
+<b>08 · CronWitness</b><br>
+<sub>Kubernetes CronJob Output Verification</sub>
 <br>
 <i>See what a completed CronJob actually produced.</i>
 <br>
-<sub>Python 3.13 · Kopf · Kubernetes · FastAPI · TimescaleDB · React · TypeScript · Headlamp · Helm · kind · Playwright · GitHub Actions</sub>
+<sub>Python 3.13 · Kopf · Kubernetes · FastAPI · TimescaleDB</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output">Case study</a> · <a href="https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too">Article</a> · <a href="https://ahmershah.dev/projects/cronwitness/walkthrough-720.mp4">Video 1:15</a> · <a href="https://github.com/ahmershahdev/cronwitness">GitHub</a> · <a href="https://github.com/ahmershahdev/cronwitness/wiki">Wiki</a>
-<br>
-<sub>Artifact Hub · <a href="https://artifacthub.io/packages/helm/cronwitness/cronwitness">Helm chart</a> · <a href="https://artifacthub.io/packages/headlamp/cronwitness-headlamp/cronwitness">Headlamp plugin</a></sub>
+<a href="https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output">Case study</a> · <a href="https://ahmershah.dev/projects/cronwitness/walkthrough-720.mp4">Video 1:15</a> · <a href="https://github.com/ahmershahdev/cronwitness">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/cronwitness">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/cronwitness">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/cronwitness">Bitbucket</a></sub>
 </td>
@@ -302,26 +189,28 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/closureimpact"><img src="assets/projects/closureimpact.webp" width="100%" alt="ClosureImpact's research report shows the PSX result and its wide prediction interval" /></a>
 <br>
-<b>09 · ClosureImpact</b> — Trading Volume Around Exchange Closures
+<b>09 · ClosureImpact</b><br>
+<sub>Trading Volume Around Exchange Closures</sub>
 <br>
 <i>Trace trading volume around an unexpected close.</i>
 <br>
-<sub>Python · pandas · Quarkus · Angular · Flyway · OLM · Testcontainers · pgmpy · skpro · statsmodels · Streamlit · MkDocs · Docker Compose · Playwright</sub>
+<sub>Python · pandas · pgmpy · statsmodels · Streamlit</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/closureimpact-case-study-market-closure-volume">Case study</a> · <a href="https://ahmershah.dev/blogs/a-trading-rebound-can-fail-its-own-checks">Article</a> · <a href="https://ahmershah.dev/projects/closureimpact/walkthrough-720.mp4">Video 1:13</a> · <a href="https://github.com/ahmershahdev/closureimpact">GitHub</a>
+<a href="https://ahmershah.dev/blogs/closureimpact-case-study-market-closure-volume">Case study</a> · <a href="https://ahmershah.dev/projects/closureimpact/walkthrough-720.mp4">Video 1:13</a> · <a href="https://github.com/ahmershahdev/closureimpact">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/closureimpact">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/closureimpact">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/closureimpact">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/articlegap"><img src="assets/projects/articlegap.webp" width="100%" alt="ArticleGap showing ranked Urdu gap candidates from Semantic Web" /></a>
 <br>
-<b>10 · ArticleGap</b> — WikiProject Gaps and Editing Work Lists
+<b>10 · ArticleGap</b><br>
+<sub>WikiProject Gaps and Editing Work Lists</sub>
 <br>
 <i>Find possible Wikipedia gaps. Share the work.</i>
 <br>
-<sub>Python 3.14 · Django · Vue · Wikimedia Codex · MediaWiki API · MariaDB · Docker Compose · Playwright · GitHub Actions</sub>
+<sub>Python 3.14 · Django · Vue · MediaWiki API · MariaDB</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/articlegap-case-study">Case study</a> · <a href="https://ahmershah.dev/blogs/a-missing-wikipedia-language-link">Article</a> · <a href="https://ahmershah.dev/projects/articlegap/walkthrough-720.mp4">Video 1:39</a> · <a href="https://github.com/ahmershahdev/articlegap">GitHub</a>
+<a href="https://ahmershah.dev/blogs/articlegap-case-study">Case study</a> · <a href="https://ahmershah.dev/projects/articlegap/walkthrough-720.mp4">Video 1:39</a> · <a href="https://github.com/ahmershahdev/articlegap">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/articlegap">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/articlegap">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/articlegap">Bitbucket</a></sub>
 </td>
@@ -330,26 +219,28 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/archivell"><img src="assets/projects/archivell.webp" width="100%" alt="Archivell showing a policy's version history, with version 3 current and version 2 sent back with a note" /></a>
 <br>
-<b>11 · Archivell</b> — Document Management with Approvals
+<b>11 · Archivell</b><br>
+<sub>Document Management with Approvals and Version History</sub>
 <br>
 <i>Every version accounted for.</i>
 <br>
-<sub>Java 21 · Spring Boot · React · TypeScript · Python · PostgreSQL · ClamAV · Docker</sub>
+<sub>Java 21 · Spring Boot · React · FastAPI · PostgreSQL</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals">Case study</a> · <a href="https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it">Article</a> · <a href="https://ahmershah.dev/projects/archivell/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/archivell">GitHub</a>
+<a href="https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals">Case study</a> · <a href="https://ahmershah.dev/projects/archivell/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/archivell">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/archivell">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/archivell">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/archivell">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/zimshelf"><img src="assets/projects/zimshelf.webp" width="100%" alt="ZimShelf showing the Git manual offline with a highlighted passage and full-text search results" /></a>
 <br>
-<b>12 · ZimShelf</b> — An Offline Reader for ZIM Archives on Linux
+<b>12 · ZimShelf</b><br>
+<sub>An Offline Reader for ZIM Archives on Linux</sub>
 <br>
 <i>Your reference shelf, readable without a connection.</i>
 <br>
-<sub>C++17 · Qt 6 · QML · KDE Kirigami · Qt WebEngine · libzim · Docker</sub>
+<sub>C++17 · Qt 6 · QML · KDE Kirigami · libzim</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/zimshelf-case-study-offline-zim-reader-for-linux">Case study</a> · <a href="https://ahmershah.dev/blogs/half-a-file-is-only-useful-if-its-the-same-file">Article</a> · <a href="https://ahmershah.dev/projects/zimshelf/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/zimshelf">GitHub</a>
+<a href="https://ahmershah.dev/blogs/zimshelf-case-study-offline-zim-reader-for-linux">Case study</a> · <a href="https://ahmershah.dev/projects/zimshelf/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/zimshelf">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/zimshelf">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/zimshelf">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/zimshelf">Bitbucket</a></sub>
 </td>
@@ -358,26 +249,28 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/signetvault"><img src="assets/projects/signetvault.webp" width="100%" alt="SignetVault wallet overview on regtest with a 400,000-sat confirmed balance and a fresh receive address" /></a>
 <br>
-<b>13 · SignetVault</b> — A 2-of-3 Multisig Coordinator for Bitcoin Signet
+<b>13 · SignetVault</b><br>
+<sub>A 2-of-3 Multisig Coordinator for Bitcoin Signet</sub>
 <br>
 <i>Any two of three signers can move the coins.</i>
 <br>
-<sub>Rust · BDK · Axum · React · TypeScript · SQLite · Bitcoin Core regtest</sub>
+<sub>Rust · BDK · SQLite · Axum · React</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/signetvault-case-study-2-of-3-multisig-coordinator-on-bitcoin-signet">Case study</a> · <a href="https://ahmershah.dev/blogs/a-psbt-is-a-claim-not-a-fact">Article</a> · <a href="https://ahmershah.dev/projects/signetvault/walkthrough-720.mp4">Video 1:33</a> · <a href="https://github.com/ahmershahdev/signetvault">GitHub</a>
+<a href="https://ahmershah.dev/blogs/signetvault-case-study-2-of-3-multisig-coordinator-on-bitcoin-signet">Case study</a> · <a href="https://ahmershah.dev/projects/signetvault/walkthrough-720.mp4">Video 1:33</a> · <a href="https://github.com/ahmershahdev/signetvault">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/signetvault">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/signetvault">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/signetvault">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/headlamp-otel-plugin"><img src="assets/projects/headlamp-otel-plugin.webp" width="100%" alt="Headlamp Cluster health showing a workload with no ready collector backends" /></a>
 <br>
-<b>14 · Headlamp OpenTelemetry Plugin</b> — Kubernetes Telemetry Troubleshooting
+<b>14 · Headlamp OpenTelemetry Plugin</b><br>
+<sub>Kubernetes Telemetry Troubleshooting</sub>
 <br>
 <i>Follow a workload’s telemetry configuration from injection to collector.</i>
 <br>
-<sub>TypeScript · React · Headlamp · Kubernetes · OpenTelemetry · Playwright · kind · GitHub Actions</sub>
+<sub>TypeScript · React · Headlamp · Kubernetes · OpenTelemetry</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study">Case study</a> · <a href="https://ahmershah.dev/blogs/otlp-service-with-no-ready-backends">Article</a> · <a href="https://ahmershah.dev/projects/headlamp-otel-plugin/walkthrough-720.mp4">Video 1:30</a> · <a href="https://github.com/ahmershahdev/headlamp-otel-plugin">GitHub</a>
+<a href="https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study">Case study</a> · <a href="https://ahmershah.dev/projects/headlamp-otel-plugin/walkthrough-720.mp4">Video 1:30</a> · <a href="https://github.com/ahmershahdev/headlamp-otel-plugin">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/headlamp-otel-plugin">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/headlamp-otel-plugin">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/headlamp-otel-plugin">Bitbucket</a></sub>
 </td>
@@ -386,26 +279,28 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/holiday-atlas"><img src="assets/projects/holiday-atlas.webp" width="100%" alt="Holiday Atlas globe centered on Pakistan on August 14, 2026" /></a>
 <br>
-<b>15 · Holiday Atlas</b> — Public Holidays and Working Days
+<b>15 · Holiday Atlas</b><br>
+<sub>Public Holidays and Working Days</sub>
 <br>
 <i>See who has a holiday, then find when you can work together.</i>
 <br>
-<sub>Next.js · React · TypeScript · Three.js · Python · Playwright · GitHub Actions</sub>
+<sub>Next.js · React · TypeScript · Three.js · Python</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage">Case study</a> · <a href="https://ahmershah.dev/blogs/when-a-holiday-calendar-is-missing">Article</a> · <a href="https://ahmershah.dev/projects/holiday-atlas/walkthrough-720.mp4">Video 1:28</a> · <a href="https://github.com/ahmershahdev/holiday-atlas">GitHub</a>
+<a href="https://ahmershah.dev/blogs/holiday-atlas-case-study-calendar-coverage">Case study</a> · <a href="https://ahmershah.dev/projects/holiday-atlas/walkthrough-720.mp4">Video 1:28</a> · <a href="https://github.com/ahmershahdev/holiday-atlas">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/holiday-atlas">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/holiday-atlas">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/holiday-atlas">Bitbucket</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/calendargate"><img src="assets/projects/calendargate.webp" width="100%" alt="CalendarGate — Holiday-Aware Rollout Freezes for Kubernetes — screenshot" /></a>
 <br>
-<b>16 · CalendarGate</b> — Holiday-Aware Rollout Freezes for Kubernetes
+<b>16 · CalendarGate</b><br>
+<sub>Holiday-Aware Rollout Freezes for Kubernetes</sub>
 <br>
 <i>Rollouts that respect the calendar.</i>
 <br>
-<sub>Go · Kubebuilder · controller-runtime · Helm · cert-manager · Prometheus · kind</sub>
+<sub>Go · Kubebuilder · Kubernetes · Helm · Prometheus</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/calendargate-case-study-holiday-aware-rollout-freezes-for-kubernetes">Case study</a> · <a href="https://ahmershah.dev/blogs/the-hour-that-happens-twice">Article</a> · <a href="https://ahmershah.dev/projects/calendargate/walkthrough-720.mp4">Video 1:33</a> · <a href="https://github.com/ahmershahdev/calendargate">GitHub</a>
+<a href="https://ahmershah.dev/blogs/calendargate-case-study-holiday-aware-rollout-freezes-for-kubernetes">Case study</a> · <a href="https://ahmershah.dev/projects/calendargate/walkthrough-720.mp4">Video 1:33</a> · <a href="https://github.com/ahmershahdev/calendargate">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/calendargate">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/calendargate">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/calendargate">Bitbucket</a></sub>
 </td>
@@ -414,11 +309,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/sighashlab"><img src="assets/projects/sighashlab.webp" width="100%" alt="SighashLab — A Bitcoin Protocol Workbench in Rust — screenshot" /></a>
 <br>
-<b>17 · SighashLab</b> — A Bitcoin Protocol Workbench in Rust
+<b>17 · SighashLab</b><br>
+<sub>A Bitcoin Protocol Workbench in Rust</sub>
 <br>
 <i>See exactly what a Bitcoin signature signs.</i>
 <br>
-<sub>Rust · React · TypeScript · k256 · Bitcoin Core regtest · Playwright · GitHub Actions</sub>
+<sub>Rust · k256 · React · TypeScript · Bitcoin Core</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/sighashlab-case-study-bitcoin-protocol-workbench-in-rust">Case study</a> · <a href="https://ahmershah.dev/projects/sighashlab/walkthrough-720.mp4">Video 1:22</a> · <a href="https://github.com/ahmershahdev/sighashlab">GitHub</a>
 <br>
@@ -427,11 +323,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/po-review-studio"><img src="assets/projects/po-review-studio.webp" width="100%" alt="PO Review Studio — Translation Review for gettext Files — screenshot" /></a>
 <br>
-<b>18 · PO Review Studio</b> — Translation Review for gettext Files
+<b>18 · PO Review Studio</b><br>
+<sub>Translation Review for gettext Files</sub>
 <br>
 <i>Catch the translation mistakes a reviewer's eye slides past.</i>
 <br>
-<sub>C++17 · Qt 6 · KDE Frameworks 6 · KXMLGUI · CMake · QtTest · GitHub Actions</sub>
+<sub>C++17 · Qt 6 · KDE Frameworks 6 · KXMLGUI · CMake</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/po-review-studio-case-study-reviewing-translations-before-they-ship">Case study</a> · <a href="https://ahmershah.dev/projects/po-review-studio/walkthrough-720.mp4">Video 1:20</a> · <a href="https://github.com/ahmershahdev/po-review-studio">GitHub</a>
 <br>
@@ -442,11 +339,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/daftar"><img src="assets/projects/daftar.webp" width="100%" alt="Daftar — Verifiable Archive of Official Holiday Notices — screenshot" /></a>
 <br>
-<b>19 · Daftar</b> — Verifiable Archive of Official Holiday Notices
+<b>19 · Daftar</b><br>
+<sub>Verifiable Archive of Official Holiday Notices</sub>
 <br>
 <i>The official word, kept and verifiable.</i>
 <br>
-<sub>Django 6.1 · HTMX · PostgreSQL 18 · Redis · ClamAV · Tesseract OCR · Docker</sub>
+<sub>Python 3.14 · Django 6.1 · HTMX · PostgreSQL 18 · Tesseract OCR</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/daftar-case-study-verifiable-archive-of-official-notices">Case study</a> · <a href="https://ahmershah.dev/projects/daftar/walkthrough-720.mp4">Video 1:20</a> · <a href="https://github.com/ahmershahdev/daftar">GitHub</a>
 <br>
@@ -455,11 +353,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/baithak"><img src="assets/projects/baithak.webp" width="100%" alt="Baithak — Real-Time Team Chat with an Issue Tracker — screenshot" /></a>
 <br>
-<b>20 · Baithak</b> — Real-Time Team Chat with an Issue Tracker
+<b>20 · Baithak</b><br>
+<sub>Real-Time Team Chat with an Issue Tracker</sub>
 <br>
 <i>Team chat and issue tracking in one place, in real time.</i>
 <br>
-<sub>Django 5.2 · Django Channels · Celery · React 19 · TypeScript · MySQL 8.4 · Redis · ClamAV</sub>
+<sub>Django 5.2 · Django Channels · MySQL 8.4 · Redis · React 19</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/baithak-case-study-real-time-team-chat">Case study</a> · <a href="https://ahmershah.dev/projects/baithak/walkthrough-720.mp4">Video 1:20</a> · <a href="https://github.com/ahmershahdev/baithak">GitHub</a>
 <br>
@@ -470,11 +369,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/karobar-erp"><img src="assets/projects/karobar-erp.webp" width="100%" alt="Karobar ERP — Stock, Sales, Accounts and Payroll for Small Shops — screenshot" /></a>
 <br>
-<b>21 · Karobar ERP</b> — Stock, Sales, Accounts and Payroll for Small Shops
+<b>21 · Karobar ERP</b><br>
+<sub>Stock, Sales, Accounts and Payroll for Small Shops</sub>
 <br>
 <i>Every rupee and every unit, in balance.</i>
 <br>
-<sub>Django 5.2 · Django REST Framework · Celery · React 19 · TypeScript · MySQL 8.4 · Redis · Docker</sub>
+<sub>Django 5.2 · Django REST Framework · Celery · MySQL 8.4 · React 19</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/karobar-erp-case-study-erp-for-small-shops">Case study</a> · <a href="https://ahmershah.dev/projects/karobar-erp/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/karobar-erp">GitHub</a>
 <br>
@@ -483,11 +383,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/offlineshelf"><img src="assets/projects/offlineshelf.webp" width="100%" alt="OfflineShelf — Wikipedia Reading Lists for Offline Use — screenshot" /></a>
 <br>
-<b>22 · OfflineShelf</b> — Wikipedia Reading Lists for Offline Use
+<b>22 · OfflineShelf</b><br>
+<sub>Wikipedia Reading Lists for Offline Use</sub>
 <br>
 <i>Millions of articles. Choose the ones that matter.</i>
 <br>
-<sub>Flask · Pydantic 2 · React 19 · TypeScript · MariaDB 11.4 · Redis · RQ · Docker</sub>
+<sub>Flask · RQ · MariaDB 11.4 · libzim · React 19</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/offlineshelf-case-study-wikipedia-reading-lists-offline">Case study</a> · <a href="https://ahmershah.dev/projects/offlineshelf/walkthrough-720.mp4">Video 2:08</a> · <a href="https://github.com/ahmershahdev/offlineshelf">GitHub</a>
 <br>
@@ -498,11 +399,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/marketclock"><img src="assets/projects/marketclock.webp" width="100%" alt="MarketClock — Trading Days and Settlement Dates for 30 Exchanges — screenshot" /></a>
 <br>
-<b>23 · MarketClock</b> — Trading Days API
+<b>23 · MarketClock</b><br>
+<sub>Trading Days API</sub>
 <br>
 <i>Every trading day, every settlement date.</i>
 <br>
-<sub>Flask 3.1 · Pydantic 2 · Next.js 16 · TypeScript · MySQL 8.4 · Redis · Docker</sub>
+<sub>Flask 3.1 · Pydantic 2 · MySQL 8.4 · Redis · Next.js 16</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/marketclock-case-study-trading-days-settlement">Case study</a> · <a href="https://ahmershah.dev/projects/marketclock/walkthrough-720.mp4">Video 1:41</a> · <a href="https://github.com/ahmershahdev/marketclock">GitHub</a>
 <br>
@@ -511,11 +413,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/holidayops"><img src="assets/projects/holidayops.webp" width="100%" alt="HolidayOps — Working-Days API for 250 Countries — screenshot" /></a>
 <br>
-<b>24 · HolidayOps</b> — Working Days API
+<b>24 · HolidayOps</b><br>
+<sub>Working Days API</sub>
 <br>
 <i>Every working day, in every country.</i>
 <br>
-<sub>Django 5.2 · Django REST Framework · React 19 · TypeScript · MySQL 8 · Redis · Celery · Docker</sub>
+<sub>Django 5.2 · Django REST Framework · MySQL 8 · Redis · React 19</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/holidayops-case-study-working-days-api">Case study</a> · <a href="https://ahmershah.dev/projects/holidayops/walkthrough-720.mp4">Video 1:34</a> · <a href="https://github.com/ahmershahdev/holidayops">GitHub</a>
 <br>
@@ -526,11 +429,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/zovita"><img src="assets/projects/zovita.webp" width="100%" alt="Zovita+ — Online Pharmacy Platform — screenshot" /></a>
 <br>
-<b>25 · Zovita+</b> — Online Pharmacy Platform
+<b>25 · Zovita+</b><br>
+<sub>Online Pharmacy</sub>
 <br>
 <i>Care, delivered with calm — a pharmacy that notices what you need.</i>
 <br>
-<sub>Laravel 12 · React 19 · Inertia 2 + SSR · MySQL · Stripe · Three.js · Playwright</sub>
+<sub>Laravel 12 · React 19 · Inertia 2 + SSR · MySQL · Stripe</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/zovita-case-study-online-pharmacy-platform">Case study</a> · <a href="https://ahmershah.dev/projects/zovita/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/zovita">GitHub</a>
 <br>
@@ -539,11 +443,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/bookmymovie"><img src="assets/projects/bookmymovie.webp" width="100%" alt="BookMyMovie — Cinema Ticketing Platform — screenshot" /></a>
 <br>
-<b>26 · BookMyMovie</b> — Cinema Ticketing Platform
+<b>26 · BookMyMovie</b><br>
+<sub>Cinema Ticketing</sub>
 <br>
 <i>Pick your seat, watch the trailer, and never share it with a stranger.</i>
 <br>
-<sub>Laravel 12 · React 19 · TypeScript · Three.js · MySQL · Service worker</sub>
+<sub>Laravel 12 · React 19 · TypeScript · MySQL · Three.js</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/bookmymovie-case-study-cinema-ticketing-platform">Case study</a> · <a href="https://ahmershah.dev/projects/bookmymovie/walkthrough-720.mp4">Video 1:27</a> · <a href="https://github.com/ahmershahdev/bookmymovie">GitHub</a>
 <br>
@@ -554,11 +459,12 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/gleangrid"><img src="assets/projects/gleangrid.webp" width="100%" alt="GleanGrid — Farmers-Market Pre-Orders · Aptech TechWiz 7 — screenshot" /></a>
 <br>
-<b>27 · GleanGrid</b> — Farmers Market Pre-Orders
+<b>27 · GleanGrid</b><br>
+<sub>Farmers Market Pre-Orders</sub>
 <br>
 <i>Reserve this week’s harvest online, pay the farmer at the stall.</i>
 <br>
-<sub>Laravel 12 · React 19 · Inertia.js SSR · Tailwind CSS 4 · MySQL · Leaflet · OSM</sub>
+<sub>Laravel 12 · React 19 · Tailwind CSS 4 · MySQL · Leaflet · OSM</sub>
 <br>
 <a href="https://ahmershah.dev/blogs/gleangrid-case-study-farmers-market-preorder-platform">Case study</a> · <a href="https://ahmershah.dev/projects/gleangrid/walkthrough-720.mp4">Video 1:37</a> · <a href="https://github.com/ahmershahdev/GleanGrid">GitHub</a>
 <br>
@@ -567,18 +473,141 @@ Twenty-eight projects built solo in 2026. The [project index](https://github.com
 <td width="50%" valign="top">
 <a href="https://ahmershah.dev/projects/commerza"><img src="assets/projects/commerza.webp" width="100%" alt="Commerza — Security-First E-commerce Engine — screenshot" /></a>
 <br>
-<b>28 · Commerza</b> — E-Commerce Store
+<b>28 · Commerza</b><br>
+<sub>E-Commerce Store</sub>
 <br>
 <i>A security-first e-commerce engine, built without a framework.</i>
 <br>
-<sub>PHP 8 · MySQL · JavaScript · Bootstrap 5 · Docker · Playwright · Stripe</sub>
+<sub>PHP 8 · MySQL / MariaDB · JavaScript · Bootstrap 5 · Stripe</sub>
 <br>
-<a href="https://ahmershah.dev/blogs/building-commerza-security-first-ecommerce-engine">Case study</a> · <a href="https://ahmershah.dev/projects/commerza/walkthrough-720.mp4">Video 1:08</a> · <a href="https://github.com/ahmershahdev/commerza">GitHub</a> · <a href="https://github.com/ahmershahdev/commerza/wiki">Wiki</a>
+<a href="https://ahmershah.dev/blogs/building-commerza-security-first-ecommerce-engine">Case study</a> · <a href="https://ahmershah.dev/projects/commerza/walkthrough-720.mp4">Video 1:08</a> · <a href="https://github.com/ahmershahdev/commerza">GitHub</a>
 <br>
 <sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/commerza">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/commerza">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/commerza">Bitbucket</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/civictwine"><img src="assets/projects/civictwine.webp" width="100%" alt="Civictwine — Maya’s market announcement in the Maplewood feed" /></a>
+<br>
+<b>29 · Civictwine</b><br>
+<sub>Who’s watering the seedlings?</sub>
+<br>
+<i>A neighbor offers to help. Who knows when the job is taken?</i>
+<br>
+<sub>TypeScript · React · Expo · Fastify · PostgreSQL</sub>
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/civictwine/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/civictwine/walkthrough-720.mp4">Video 2:51</a> · <a href="https://github.com/ahmershahdev/civictwine">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/civictwine">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/civictwine">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/civictwine">Bitbucket</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/cartfletch"><img src="assets/projects/cartfletch.webp" width="100%" alt="Cartfletch — Halo Dome with seven finish choices" /></a>
+<br>
+<b>30 · Cartfletch</b><br>
+<sub>From finish to refund</sub>
+<br>
+<i>Follow one purchase from a color choice to a refund.</i>
+<br>
+<sub>Node.js · SQLite · Three.js · Expo · React Native</sub>
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/cartfletch/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/cartfletch/walkthrough-720.mp4">Video 1:44</a> · <a href="https://github.com/ahmershahdev/cartfletch">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/cartfletch">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/cartfletch">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/cartfletch">Bitbucket</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/careplank"><img src="assets/projects/careplank.webp" width="100%" alt="Careplank — A patient’s next consultation and open tasks" /></a>
+<br>
+<b>31 · Careplank</b><br>
+<sub>One visit across six roles</sub>
+<br>
+<i>Follow a visit from the first booking to the last shared record.</i>
+<br>
+<sub>Node.js · JavaScript · SQLite · WebRTC · Docker Compose</sub>
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/careplank/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/careplank/walkthrough-720.mp4">Video 6:20</a> · <a href="https://github.com/ahmershahdev/careplank">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/careplank">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/careplank">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/careplank">Bitbucket</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/trailhatch"><img src="assets/projects/trailhatch.webp" width="100%" alt="Trailhatch — Destination journal with alpine photography and the Trailhatch identity" /></a>
+<br>
+<b>32 · Trailhatch</b><br>
+<sub>AI-assisted travel planning</sub>
+<br>
+<i>Discover somewhere new. Build a journey that feels like you.</i>
+<br>
+<sub>Python · Django · React · TypeScript · MySQL</sub>
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/trailhatch/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/trailhatch/walkthrough-720.mp4">Video 3:10</a> · <a href="https://github.com/ahmershahdev/trailhatch">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/trailhatch">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/trailhatch">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/trailhatch">Bitbucket</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/trainrug"><img src="assets/projects/trainrug.webp" width="100%" alt="Trainrug fitness and coaching homepage" /></a>
+<br>
+<b>33 · Trainrug</b><br>
+<sub>Fitness Tracking and Coaching Workspace</sub>
+<br>
+<i>Plan training, log workouts and build consistent fitness habits.</i>
+<br>
+<sub>React · TypeScript · Node.js · Express · MongoDB</sub>
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/trainrug/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/trainrug/walkthrough-720.mp4">Video 1:38</a> · <a href="https://github.com/ahmershahdev/trainrug">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/trainrug">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/trainrug">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/trainrug">Bitbucket</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/rosterquill"><img src="assets/projects/rosterquill.webp" width="100%" alt="Rosterquill homepage with academic programs and admissions information" /></a>
+<br>
+<b>34 · Rosterquill</b><br>
+<sub>Institute Management Workspace</sub>
+<br>
+<i>Connect admissions, academics, student records and finance in one local workspace.</i>
+<br>
+<sub>Angular 20 · C# · ASP.NET Core 10 · Entity Framework Core · SQL Server 2022</sub>
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/rosterquill/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rosterquill/walkthrough-720.mp4">Video 2:36</a> · <a href="https://github.com/ahmershahdev/rosterquill">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/rosterquill">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/rosterquill">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/rosterquill">Bitbucket</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/leafquay"><img src="assets/projects/leafquay.webp" width="100%" alt="Leafquay bookstore with a search field and staff picks" /></a>
+<br>
+<b>35 · Leafquay</b><br>
+<sub>Online Bookstore</sub>
+<br>
+<i>Follow a book from the shelf to a receipt and back into stock.</i>
+<br>
+<sub>Node.js · Express · SQLite · Flutter · Dart</sub>
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/leafquay/walkthrough-720.mp4">Video 2:10</a> · <a href="https://github.com/ahmershahdev/leafquay">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/leafquay">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/leafquay">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/leafquay">Bitbucket</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ahmershah.dev/projects/chunkkeel"><img src="assets/projects/chunkkeel.webp" width="100%" alt="Chunkkeel — Operator console with stored objects, byte totals and replica health" /></a>
+<br>
+<b>36 · Chunkkeel</b><br>
+<sub>Verified Object Storage</sub>
+<br>
+<i>Store immutable versions, inspect integrity and recover degraded replicas.</i>
+<br>
+<sub>Java 21 · Spring Boot 4 · Maven · Playwright · Docker Compose</sub>
+<br>
+<a href="https://ahmershahdev.github.io/ahmershahdev/projects/chunkkeel/case-study.html">Case study</a> · <a href="https://ahmershahdev.github.io/ahmershahdev/projects/chunkkeel/walkthrough-720.mp4">Video 2:44</a> · <a href="https://github.com/ahmershahdev/chunkkeel">GitHub</a>
+<br>
+<sub>Mirrors · <a href="https://gitlab.com/ahmershahdev/chunkkeel">GitLab</a> · <a href="https://codeberg.org/ahmershahdev/chunkkeel">Codeberg</a> · <a href="https://bitbucket.org/ahmershahdev/chunkkeel">Bitbucket</a></sub>
+</td>
+</tr>
 </table>
+
+</details>
 
 ---
 
@@ -602,20 +631,19 @@ the comparisons.</sub><br>
 ## 04 — Stack
 
 <p align="center">
-  <a href="https://ahmershah.dev/#skills">
-    <img src="assets/icons/skillicons.svg" alt="Stack: PHP, Laravel, Java, Python, Django, JavaScript, TypeScript, React, HTML5, CSS3, Tailwind CSS, Bootstrap, Node.js, Express, MongoDB, MySQL, Flask, Next.js, Redis, Docker, Vite, Three.js, Git, GitHub, Vercel" />
-  </a>
+  <a href="https://ahmershah.dev/#skills"><img src="assets/icons/skillicons.svg" alt="HTML, CSS, JavaScript, PHP, Laravel, MySQL, Python, Java, Git, GitHub, React.js, Django, Docker, Bootstrap and Tailwind CSS" /></a>
 </p>
 
-| Area | [Skills](https://ahmershah.dev/#skills) by verified certificate or shipped project |
+| Area | Skills |
 |:---|:---|
-| **Languages** | HTML5 `6 verified` · CSS3 `7 verified` · JavaScript `8 verified` · PHP `3 verified` · Java `3 verified` · Python `2 verified` |
-| **Frameworks & UI** | Bootstrap `3 verified` · Tailwind CSS `8 shipped` · React `2 verified` · Laravel `3 shipped` |
-| **Backend & data** | Node.js `3 verified` · Express `2 verified` · MongoDB · MySQL `7 verified` · SQL Server `1 verified` · Django `5 shipped` |
-| **Fundamentals** | Data structures & algorithms `5 verified` · OOP `3 verified` |
-| **Platforms & tools** | Git `4 verified` · GitHub `3 verified` · Shopify · SEO `2 verified` |
+| **Languages** | HTML · CSS · JavaScript · PHP · Python · Java |
+| **Frameworks and libraries** | Laravel · React.js · Django · Bootstrap · Tailwind CSS |
+| **Databases** | MySQL · SQL Server |
+| **Fundamentals** | Data structures and algorithms (DSA) · Object-oriented programming (OOP) |
+| **Tools and practices** | Git · GitHub · Docker · SEO |
 | **AI toolkit** | ChatGPT `1 verified` · Codex `16 shipped` · Claude · Claude Code `5 shipped` · Gemini `1 verified` · DeepSeek |
-| **Also in the twenty-eight projects** | oslo.config · oslo.policy · OpenStackClient · cliff · tox · stestr · Sphinx · Java Operator SDK · Flyway · Testcontainers · OLM · Prometheus · Sigstore · NestJS · NATS JetStream · Vitest · Tekton · sktime · scikit-base · pandas · Hypothesis · pgmpy · skpro · statsmodels · Streamlit · MkDocs · Vue · MariaDB · MediaWiki API · Spring Boot · FastAPI · ClamAV · Go · Kubebuilder · Kubernetes · Kopf · Helm · TimescaleDB · OpenTelemetry · Rust · kube-rs · Tokio · petgraph · Kubewarden · WebAssembly · Krew · BDK · Axum · C++ · Qt · QML · KDE Frameworks · libzim · HTMX · PostgreSQL · SQLite · TypeScript · Flask · Django REST Framework · Django Channels · Next.js · Inertia · Redis · Celery · Docker · Vite · Three.js · Playwright · Stripe · GitHub Actions |
+
+The project cards also list tools I used with AI assistance. I keep those separate from my core skills.
 
 ---
 
