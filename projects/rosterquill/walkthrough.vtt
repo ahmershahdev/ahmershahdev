@@ -1,0 +1,123 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.323
+Rosterquill is a local-first educational
+institute management application, built
+ahead of the
+
+00:00:06.323 --> 00:00:12.646
+intended Aptech HDSE one semester
+assessment. It brings academic and
+operational records
+
+00:00:12.646 --> 00:00:15.280
+into a single considered workspace.
+
+00:00:15.280 --> 00:00:21.790
+The informational website explains
+admissions, academics, attendance, finance
+and student services through
+
+00:00:21.790 --> 00:00:28.300
+twelve responsive pages. Original branding,
+a consistent light and dark theme, and
+
+00:00:28.300 --> 00:00:32.640
+a mobile navigation system make the
+experience approachable.
+
+00:00:32.640 --> 00:00:39.326
+After sign-in, six institute roles see the
+workflows they are permitted to
+
+00:00:39.326 --> 00:00:46.011
+use. This administrator overview shows
+synthetic student counts, applications,
+attendance, fee balances
+
+00:00:46.011 --> 00:00:48.240
+and upcoming timetable entries.
+
+00:00:48.240 --> 00:00:55.056
+Admissions staff review applicants,
+allocate programmes and batches, and create
+student records.
+
+00:00:55.056 --> 00:01:01.872
+The system checks duplicate admissions and
+enrollment capacity inside database
+transactions, and
+
+00:01:01.872 --> 00:01:05.280
+scans submitted PDF documents before
+storage.
+
+00:01:05.280 --> 00:01:11.264
+Angular presents searchable records and
+typed forms, while the ASP.NET Core API
+
+00:01:11.264 --> 00:01:17.248
+independently checks permissions and record
+scope. The student portal exposes the
+learner’s
+
+00:01:17.248 --> 00:01:20.240
+own academic records and service requests.
+
+00:01:20.240 --> 00:01:27.026
+First-time or changed email addresses
+require a delivered verification code after
+password
+
+00:01:27.026 --> 00:01:33.812
+validation. The local inbox supports
+demonstration of expiry, attempt limits,
+resend replacement,
+
+00:01:33.812 --> 00:01:36.640
+and atomic single-use account verification.
+
+00:01:36.640 --> 00:01:42.720
+The Angular workspace and informational
+pages share an ASP.NET Core host. Entity
+
+00:01:42.720 --> 00:01:48.800
+Framework Core connects to SQL Server or
+SQLite, while Mailpit delivers local
+
+00:01:48.800 --> 00:01:54.880
+email and ClamAV scans documents. Role
+checks and request security execute at
+
+00:01:54.880 --> 00:01:56.400
+the API boundary.
+
+00:01:56.400 --> 00:02:04.187
+The relational design links programmes,
+batches, students, courses, enrollments,
+grades, attendance and
+
+00:02:04.187 --> 00:02:11.973
+invoices. Database uniqueness, optimistic
+concurrency, and serializable transactions
+protect competing writes and
+
+00:02:11.973 --> 00:02:13.920
+duplicate fee operations.
+
+00:02:13.920 --> 00:02:20.714
+Verification covered SQLite and SQL Server
+integration, Chromium, Firefox and WebKit
+journeys,
+
+00:02:20.714 --> 00:02:27.508
+email and CAPTCHA fixtures, and bounded
+load and overload recovery. The private
+
+00:02:27.508 --> 00:02:34.302
+release candidate includes the versioned
+container package and technical
+documentation. Formal academic
+
+00:02:34.302 --> 00:02:36.000
+assessment remains pending.
