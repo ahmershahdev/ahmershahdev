@@ -6,14 +6,14 @@
 <title>Civictwine — Who Gets the Next Seat? · Syed Ahmer Shah</title>
 <meta name="description" content="Follow a cancellation through a PostgreSQL waitlist, then see why the order of event IDs changed the cost of reading the board.">
 <link rel="canonical" href="https://ahmershah.dev/blogs/civictwine-who-gets-the-next-seat">
-<link rel="icon" href="icon.webp">
-<link rel="stylesheet" href="civictwine.css">
-<link rel="stylesheet" href="../mirrors.css">
+<link rel="icon" href="assets/images/logo/icon.webp">
+<link rel="stylesheet" href="css/civictwine.css">
+<link rel="stylesheet" href="../css/mirrors.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Project">
-<a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Civictwine</a>
+<a class="brand" href="./"><img alt="" src="assets/images/logo/icon.webp" width="36" height="36">Civictwine</a>
 <div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div>
 </nav>
 <main id="main">
@@ -21,7 +21,7 @@
 <small>Engineering article · 9 min read</small>
 <h1>Civictwine — Who Gets the Next Seat?</h1><p class="lede">A cancellation, a waitlist and two very different PostgreSQL query plans</p>
 <p>By Syed Ahmer Shah · 30 December 2026</p>
-<img src="events.webp" alt="Maplewood event dates with RSVP controls and a separate attendance count for each event" width="1920" height="1080">
+<img src="assets/images/screenshots/events.webp" alt="Maplewood event dates with RSVP controls and a separate attendance count for each event" width="1920" height="1080">
 <p>A garden workshop has three seats. Maya, Ravi and Ben are going. Lily is first on the waiting list. Sofia is behind her.</p>
 <p>Maya cancels. Whose phone should light up?</p>
 <p>It takes a second to say Lily. It takes a little longer to explain why a perfectly reasonable database query might send that message to Sofia instead. Delete Maya’s reservation, sort the remaining names, skip three seats and take the first person waiting. You get Sofia. By the time you asked the question, Lily had already moved up.</p>
@@ -59,7 +59,7 @@ ORDER BY position
 </code></pre>
 <p>After Maya leaves, Lily keeps the stored value 52. The query returns a place of three. There is no need to update Ravi, Ben, Lily and Sofia just because Maya changed her plans.</p>
 <p>The distinction also settles what happens if Maya comes back. She submits a new RSVP. Her earlier row is gone, so the new one puts her behind Sofia. A product that promises a grace period for accidental cancellations would need a different rule. Restoring the old value behind the scenes would quietly take a place away from somebody else.</p>
-<p><img loading="lazy" width="1920" height="1080" src="events.webp" alt="The Maplewood events board with a separate attendance count and RSVP action for each date"></p>
+<p><img loading="lazy" width="1920" height="1080" src="assets/images/screenshots/events.webp" alt="The Maplewood events board with a separate attendance count and RSVP action for each date"></p>
 <h2>What the cancel button actually does</h2>
 <p>The <a href="https://github.com/ahmershahdev/civictwine/blob/main/server/activities.ts">attendance handler</a> first looks up a future event inside the active community. It locks the event row for the transaction. If the event has started or the supplied ID belongs to another group, the handler stops. For a guest, the relationship with the organizer also has to pass the application’s checks.</p>
 <p>For a cancellation the handler reads at most four names in our three-seat example. The actual query takes the capacity plus one as a parameter.</p>

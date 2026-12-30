@@ -6,19 +6,19 @@
   <title>Cartfletch case study — From finish to refund · Syed Ahmer Shah</title>
   <meta name="description" content="A walkthrough of Cartfletch from choosing a finish to canceling an order, with measured results from two stock races and the limits of local testing.">
   <link rel="canonical" href="https://ahmershah.dev/blogs/cartfletch-case-study-from-finish-to-refund">
-  <link rel="icon" href="icon.webp">
-  <link rel="stylesheet" href="cartfletch.css">
-<link rel="stylesheet" href="../mirrors.css">
+  <link rel="icon" href="assets/images/logo/icon.webp">
+  <link rel="stylesheet" href="css/cartfletch.css">
+<link rel="stylesheet" href="../css/mirrors.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Project"><a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Cartfletch</a>
+<nav aria-label="Project"><a class="brand" href="./"><img alt="" src="assets/images/logo/icon.webp" width="36" height="36">Cartfletch</a>
 <div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div></nav>
 <main id="main">
 <article><small>Case study · 8 min read</small>
 <h1>Cartfletch case study — From finish to refund</h1><p class="lede">What happens to a shopper's choices when checkout fails?</p>
 <p>By Syed Ahmer Shah · <time datetime="2026-12-29">29 December 2026</time></p>
-<img src="lamp.webp" width="1600" height="900" alt="The Halo Dome lamp and seven finish options on Cartfletch">
+<img src="assets/images/screenshots/lamp.webp" width="1600" height="900" alt="The Halo Dome lamp and seven finish options on Cartfletch">
 <p>The lamp was green. The browser&#39;s Back button took me to the blue one. Which lamp would go into the bag if I pressed Add now?</p>
 <p>That small question became a useful way to review Cartfletch, a marketplace I built for the web and Expo. I wanted someone to be able to explore finishes quickly, compare products from different shops and understand exactly what they had bought. For the people operating those shops, a sale also had to tell them which item to pack and how much stock they had left.</p>
 <p>I built and tested this as a local sandbox. The shoppers, reviews and orders are synthetic. I can show how a request moves through the application and what happened in a particular test. I have no conversion figures, merchant revenue or live customer interviews to report.</p>

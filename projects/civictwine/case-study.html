@@ -6,14 +6,14 @@
 <title>Civictwine case study — Two trays of seedlings · Syed Ahmer Shah</title>
 <meta name="description" content="Sofia asks for help. Lily offers. Follow both screens through a change of plans, a race to assign the job and five rounds of Docker testing.">
 <link rel="canonical" href="https://ahmershah.dev/blogs/civictwine-case-study-two-trays-of-seedlings">
-<link rel="icon" href="icon.webp">
-<link rel="stylesheet" href="civictwine.css">
-<link rel="stylesheet" href="../mirrors.css">
+<link rel="icon" href="assets/images/logo/icon.webp">
+<link rel="stylesheet" href="css/civictwine.css">
+<link rel="stylesheet" href="../css/mirrors.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Project">
-<a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Civictwine</a>
+<a class="brand" href="./"><img alt="" src="assets/images/logo/icon.webp" width="36" height="36">Civictwine</a>
 <div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div>
 </nav>
 <main id="main">
@@ -21,7 +21,7 @@
 <small>Case study · 10 min read</small>
 <h1>Civictwine case study — Two trays of seedlings</h1><p class="lede">How a neighbor’s offer becomes a commitment, seen from both sides of the help board</p>
 <p>By Syed Ahmer Shah · 30 December 2026</p>
-<img src="choose.webp" alt="Sofia can accept Lily Chen’s offer to water the seedlings on Friday" width="1920" height="1080">
+<img src="assets/images/screenshots/choose.webp" alt="Sofia can accept Lily Chen’s offer to water the seedlings on Friday" width="1920" height="1080">
 <p>“Can you water the two trays by the garden gate before noon? The blue can is under the bench.”</p>
 <p>That is the request I typed into Civictwine for the <a href="./">project walkthrough</a>. I could have put it in the neighborhood feed. Someone might reply “I can probably do it.” Someone else might leave a heart. By Friday morning, the person who owns the seedlings would still have an excellent reason to walk over and check.</p>
 <p>I wanted the help board to answer a question that a thread of replies leaves open. Who, if anyone, has agreed to go?</p>
@@ -30,7 +30,7 @@
 <p>I opened two browser sessions. Sofia Rivera would ask for help and Lily Chen would offer it. I kept Sofia’s page open when I switched to Lily. That small choice made the exercise considerably more useful.</p>
 <p>In a single browser, signing out and back in causes a fresh load. If the request has changed in the database, the new page will probably be right. The person who has been watching the original page for five minutes may still be looking at the old version. I wanted to know what that person could see and what they could still do.</p>
 <p>Sofia gave the request a short title, “Water the seedlings on Friday.” The details named the trays, the deadline and the watering can. The public garden made a good place to stage the example. There was no need to put a home address, a phone number or a time when a house would be empty into a group post.</p>
-<p><img loading="lazy" width="1920" height="1080" src="request.webp" alt="Sofia’s request form describes the two trays and the blue watering can"></p>
+<p><img loading="lazy" width="1920" height="1080" src="assets/images/screenshots/request.webp" alt="Sofia’s request form describes the two trays and the blue watering can"></p>
 <p>Lily could read the request in Maplewood. Her first action was <strong>Offer to help</strong>. After she pressed it, the card gave her a way to withdraw. I went back to Sofia’s page. Lily’s name appeared there beside <strong>Accept offer</strong>.</p>
 <p>Those two buttons describe the same moment. One person is free to change her mind. The other is free to choose her. Keeping both possibilities open is useful. It also creates the most important race in the workflow.</p>
 <h2>What if Lily changes her mind?</h2>
@@ -39,14 +39,14 @@
 <p>If the withdrawal wins, Lily’s offer disappears and Sofia gets a notice. Sofia’s old choice can no longer be accepted. If the assignment wins, the request already has an assignee. Lily’s withdrawal is refused. The application can tell the two apart even if both screens were a little behind.</p>
 <p>There is an uncomfortable consequence. Lily can have a real emergency after she has been chosen. Removing the withdrawal button does nothing to solve that emergency. The current guidance is to message the requester. A pending offer is easy to take back. A committed job needs an explicit conversation.</p>
 <p>That is where I would spend the next design session. I would ask two people to arrange a replacement and watch for the point at which each believed the responsibility had moved. Would Sofia want to accept the replacement herself? Should the original volunteer stay visible until somebody else agrees? The existing test suite cannot settle those questions.</p>
-<p><img loading="lazy" width="1920" height="1080" src="offered.webp" alt="Lily can withdraw while her offer is pending in Maplewood"></p>
+<p><img loading="lazy" width="1920" height="1080" src="assets/images/screenshots/offered.webp" alt="Lily can withdraw while her offer is pending in Maplewood"></p>
 <h2>The person doing the work closes it</h2>
 <p>For the recorded run, Sofia accepted. Lily’s card changed from <strong>Withdraw offer</strong> to <strong>Mark complete</strong>. The confirmation on Sofia’s side named Lily. A neighbor visiting the board could now see the request was taken.</p>
 <p>I gave the completion action to the person who does the work. Sofia might be away from the garden until the evening. Lily knows when she has put the watering can back. Making Sofia close the task would leave the board looking unfinished for as long as she was away.</p>
 <p>There is a limit to what this means. The system records that Lily marked the job complete. It cannot verify the state of the soil. That is one reason I kept the final step separate. After completion, Sofia can leave one piece of public feedback. In the demo she thanks Lily for putting the can back under the bench.</p>
 <p>On the first recording pass, the completed card moved down the list. The screen showed the start of the feedback field and cut off the action underneath it. I had a capture of the right page at the wrong moment. I repeated the sequence and brought the feedback control into view. You can see the same request title further down the board in the finished walkthrough.</p>
 <p>The same movement matters in the browser test. An assertion against the first card is a poor way to track a job that moves when its status changes. The two-session test finds the article by the request title in each window. It checks the final message from Lily’s side and makes sure Sofia’s feedback field is gone.</p>
-<p><img loading="lazy" width="1920" height="1080" src="done.webp" alt="Lily’s view of the completed request and Sofia’s public thank-you"></p>
+<p><img loading="lazy" width="1920" height="1080" src="assets/images/screenshots/done.webp" alt="Lily’s view of the completed request and Sofia’s public thank-you"></p>
 <h2>Keeping the two windows in agreement</h2>
 <p>One early temptation with a live interface is to make the update itself carry everything the other screen needs. For this project, a change to a group can affect several people in different ways. Sending the same complete card to everybody would require the sender to anticipate which parts of the card each recipient should see.</p>
 <p>The browser instead listens for a signal that a group has changed. PostgreSQL holds the records. Redis carries the refresh signal. The API delivers updates to the browser over a server-sent event stream. The browser asks for a fresh view using its own session. The read has to pass the group’s access checks.</p>
@@ -57,7 +57,7 @@
 <p>I deliberately picked a mundane question. A tool that only demonstrates obviously abusive content makes removal look like the natural end of every review. A stale opening time might call for a correction, or the post might still be accurate. A reviewer needs a way to leave it up.</p>
 <p>Marcus also belongs to a private group that Sofia cannot discover in the same way. His role in one group should never be enough to make him the reviewer everywhere. The role tests check what the manager and moderator can open in Maplewood, then try the private board with each account. Only the manager in that particular fixture belongs there.</p>
 <p>The hardest review to demonstrate alone is one where the person holding the moderation controls is involved. A reviewer cannot decide a report they submitted. Automated checks can also hold a submission for a second person. The browser suite tries withdrawal, decline and publication with independent accounts. In a very small group, waiting for another eligible reviewer is a real operating constraint.</p>
-<p><img loading="lazy" width="1920" height="1080" src="review.webp" alt="A manager sees the market announcement, Sofia’s question and the available review actions"></p>
+<p><img loading="lazy" width="1920" height="1080" src="assets/images/screenshots/review.webp" alt="A manager sees the market announcement, Sofia’s question and the available review actions"></p>
 <h2>Five people, then a different person in each role</h2>
 <p>The first useful stress test was easy to describe. Set up five accounts. Give one of them a request. Have two volunteers offer. Submit competing choices and inspect the result from both sides.</p>
 <p>A successful test needs one accepted assignment, a conflict for the competing choice and a way for the chosen volunteer to finish the job. Two green responses could be evidence of a bug. The same is true of a retry. If a phone sends the same post twice after losing a response, I want to find one post in the group.</p>
