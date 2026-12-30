@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.835
+Trainrug is our Aptech semester four H D S E two final year project. We built a
+
+00:00:04.835 --> 00:00:09.547
+full stack fitness workspace with a public exercise library, secure accounts,
+
+00:00:09.547 --> 00:00:12.852
+training and wellness records, coaching and community.
+
+00:00:13.652 --> 00:00:18.299
+The exercise library lets visitors search and filter movements by equipment and
+
+00:00:18.299 --> 00:00:22.887
+muscle group. Twelve movement guides include original illustrated videos. Each
+
+00:00:22.887 --> 00:00:26.828
+movement has written technique, mistakes to avoid, and adjustments.
+
+00:00:27.628 --> 00:00:32.136
+The detailed guide pairs original instruction clips with step by step cues and
+
+00:00:32.136 --> 00:00:36.586
+captions. Members can carry their selected exercise directly into a prefilled
+
+00:00:36.586 --> 00:00:38.840
+workout log, including through sign in.
+
+00:00:39.640 --> 00:00:43.979
+The account flow includes password visibility and strength feedback, email
+
+00:00:43.979 --> 00:00:48.319
+verification and password recovery. Server side protection integrates both
+
+00:00:48.319 --> 00:00:53.010
+Google captcha modes, rate limits and a session bound cross site request forgery
+
+00:00:53.010 --> 00:00:53.362
+token.
+
+00:00:54.162 --> 00:00:58.989
+In the member workspace, workouts, hydration, nutrition, recovery and goals are
+
+00:00:58.989 --> 00:01:03.876
+brought into a consistent view. These are synthetic demonstration records. Mongo
+
+00:01:03.876 --> 00:01:08.459
+D B conditional updates protect changes against stale and competing writes.
+
+00:01:09.259 --> 00:01:13.502
+The gym bag navigation uses the brand theme across the experience. The
+
+00:01:13.502 --> 00:01:18.108
+application includes trainer and administrator workspaces, responsive views,
+
+00:01:18.108 --> 00:01:20.957
+offline recovery and public discovery metadata.
+
+00:01:21.757 --> 00:01:26.061
+The reviewed application passed thirteen Mongo D B integration tests and
+
+00:01:26.061 --> 00:01:30.306
+eighteen browser scenarios. The project repository stays private during
+
+00:01:30.306 --> 00:01:34.730
+assessment. Explore the case study and technical article for architecture,
+
+00:01:34.730 --> 00:01:37.240
+concurrency, security and caching details.
