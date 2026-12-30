@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cartfletch case study — From finish to refund · Syed Ahmer Shah</title>
+  <meta name="description" content="A walkthrough of Cartfletch from choosing a finish to canceling an order, with measured results from two stock races and the limits of local testing.">
+  <link rel="canonical" href="https://ahmershah.dev/blogs/cartfletch-case-study-from-finish-to-refund">
+  <link rel="icon" href="icon.webp">
+  <link rel="stylesheet" href="cartfletch.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Project"><a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Cartfletch</a>
+<div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div></nav>
+<main id="main">
+<article><small>Case study · 8 min read</small>
+<h1>Cartfletch case study — From finish to refund</h1><p class="lede">What happens to a shopper's choices when checkout fails?</p>
+<p>By Syed Ahmer Shah · <time datetime="2026-12-29">29 December 2026</time></p>
+<img src="lamp.webp" width="1600" height="900" alt="The Halo Dome lamp and seven finish options on Cartfletch">
+<p>The lamp was green. The browser&#39;s Back button took me to the blue one. Which lamp would go into the bag if I pressed Add now?</p>
+<p>That small question became a useful way to review Cartfletch, a marketplace I built for the web and Expo. I wanted someone to be able to explore finishes quickly, compare products from different shops and understand exactly what they had bought. For the people operating those shops, a sale also had to tell them which item to pack and how much stock they had left.</p>
+<p>I built and tested this as a local sandbox. The shoppers, reviews and orders are synthetic. I can show how a request moves through the application and what happened in a particular test. I have no conversion figures, merchant revenue or live customer interviews to report.</p>
+<h2>One object on the shelf</h2>
+<p>A fresh catalog has 46 designs and 407 individual stock keeping units. Listing every variation separately makes a small collection look much larger. It also fills a results page with near duplicates. A shopper looking for a lamp has to scroll past the same silhouette in a succession of colors before finding a different shape.</p>
+<p>I put the design first. A catalog card gives the shopper a name, price, picture and a way to compare it with another design. A product page lets them choose the finish. The four garments also have sizes from S through XXL. Each purchasable combination needs its own identity because a shop can sell out of one size and still have plenty of another.</p>
+<p>On the homepage, the Halo Dome lamp does most of the explaining. Pick Jade and the shade changes. The link beside the price takes you to the matching product. That interaction has a much smaller job than a general catalog search, which is why I kept both entry points visible.</p>
+<p>The selection has consequences further down the page. The product code, available quantity and purchase action must agree. A shopper sharing the address expects the other person to see the same choice. A viewer count for a different finish would be misleading even if every other part of the page were correct.</p>
+<h2>What I checked after changing a finish</h2>
+<p>I used a browser test to exercise the part of this interaction that is hard to see in a screenshot. It opens the cobalt lamp and keeps a reference to the current document. It activates the Jade link, then checks that the address ends in the Jade product slug and the browser still has the original document.</p>
+<p>The <a href="https://github.com/ahmershahdev/cartfletch/blob/8f81427/tests/browser/navigation.spec.js#L134-L153">navigation test</a> checks the product attached to the bag button, the live viewer element and the canonical link. After going back, it checks the image&#39;s finish and the comparison target. I run this particular test with reduced motion enabled so a long animation cannot hide the point at which the selection changes.</p>
+<p>There is a useful gap in that evidence. The test checks the comparison target on the way back. It doesn&#39;t actually add the restored item to the bag and inspect the resulting order line. If I were extending the regression, that would be my next assertion. A passing check on a button&#39;s data attribute can only tell me what the button is pointed at.</p>
+<p>The active viewer count has its own limits. A second browser can count as a second viewer. Entries expire after 30 seconds of inactivity and the count resets on a server restart. I would never use that number as evidence of demand for a product.</p>
+<h2>Recording an order that goes wrong</h2>
+<p>For the <a href="walkthrough-720.mp4">walkthrough</a>, I started a separate server with an empty local database. I chose a finish on the homepage, moved to the collection, searched for headphones and saved the matching pair. The product opened with the saved state intact. I switched to the dark theme, added the headphones to the bag and went to checkout as a guest.</p>
+<p>I deliberately chose the declined payment outcome first. A clean success screen makes a short video, but it leaves out the point where a shopper has a real decision to make. Did an order go through? Do they need to enter the address again? Is it safe to press the button once more?</p>
+<p>In the sandbox the decline gets a recorded payment attempt. The service releases the inventory hold. The browser keeps the delivery details, so I could change the simulated payment outcome and submit again. On success I got an order number and a paid status. I then canceled the order while it was still eligible, and the payment status changed to refunded.</p>
+<p>That sequence covers a known decline. A missing response after a successful payment is a different problem. For that I needed to look at the request the server received.</p>
+<h2>The receipt when the response goes missing</h2>
+<p>Cartfletch assigns an identity to a checkout attempt. The database enforces a unique combination of owner and idempotency key. If the same owner repeats a successful attempt with its key, the server can return the order it has already created.</p>
+<p>The order of the checks is worth a look. A successful checkout clears the bag. If the server checked for an empty bag before looking for a prior order, a retry could tell the shopper there was nothing to buy. The <a href="https://github.com/ahmershahdev/cartfletch/blob/8f81427/src/store.js#L484-L531">checkout function</a> looks for a previous order first. It also remembers a declined attempt. Trying a different payment outcome calls for a new attempt.</p>
+<p>That handles one shopper sending a request twice. I also wanted to know what happened when different people tried to buy the same stock. Each of them has a perfectly valid reason to ask for an order. They also have different keys, so deduplicating requests cannot settle who gets the goods.</p>
+<h2>Giving every shopper the same chance</h2>
+<p>The <a href="https://github.com/ahmershahdev/cartfletch/blob/8f81427/scripts/validate-docker.mjs">contention script</a> reads the available stock for a product. Every client asks for the entire available quantity. I mention that detail because calling this a test of the last item would give the wrong impression. There could be several units on hand. Only one of these bags can be filled.</p>
+<p>The script creates independent sessions, alternating between the native bearer token and the browser cookie path. It fills every bag and obtains every quote before submitting the checkouts together. The requests have different identities. Each carries the total and revision its owner saw.</p>
+<p>With five clients I recorded one successful checkout and four conflicts. With ten I recorded one success and nine conflicts. The script repeated the winning request with its original key and checked that it got the same order ID. Canceling the order returned the stock to its starting quantity.</p>
+<p>These are API clients running against one Node process and a temporary SQLite database. They establish a specific outcome under contention on that setup. They cannot tell me how many shoppers a hosted site could support. They also don&#39;t test a cluster losing a database connection in the middle of a payment.</p>
+<h2>One buyer, two packing lists</h2>
+<p>In a separate step, the script picks an in-stock item from a different seller and buys both products together. It expects two shipments on the resulting order. That is the point where the customer&#39;s understanding of the purchase and the seller&#39;s work diverge.</p>
+<p>The buyer needs a single receipt and a way to follow each delivery. A seller needs the lines assigned to their shop. The fulfillment workflow records picking, packing and shipment progress. The service checks permissions on the server. A person responsible for the catalog can have a different set of tools from a person resolving returns. Payout decisions remain with the owner.</p>
+<p>I kept cancellation and returns separate in the interface. The video shows a cancellation before fulfillment. Once a line has been delivered, the buyer can request a return and specify a quantity. The support decision can affect the refund, the seller&#39;s available balance and warehouse inventory. My <a href="article.html">engineering article</a> works through an order where returning one $20 unit credits the buyer $17.85.</p>
+<h2>Making a demo that can be challenged</h2>
+<p>I wanted someone reviewing the repository to be able to question the numbers on the screen. On a clean run the showcase seed verified 48 synthetic shopper profiles. It produced 506 delivered orders and 1,226 sample reviews across 407 products. Reviews have delivered lines behind them. The generated ratings stay out of search engine rating metadata.</p>
+<p>The seed takes time because it goes through registration, verification and purchasing. That cost buys a useful property for a demonstration. Someone can open an order, inspect a product and follow the connection between them. Running the showcase separately also keeps its synthetic history away from a developer&#39;s regular database.</p>
+<p>The <a href="https://github.com/ahmershahdev/cartfletch/blob/8f81427/docs/QUALITY.md">verification record</a> lists 31 passing server tests, 36 instrumented Chromium checks and 26 mobile component tests in the local follow-up. A mobile browser layout check caught a real mistake. Hiding a decorative parcel on a small screen had left its canvas with no size. I restored a compact version beside the link and reran the suite.</p>
+<h2>What I would need before a launch</h2>
+<p>The same review measured 87.40% branch coverage on the server, 52.14% in the browser and 76.27% in the mobile code. All three fell short of the project&#39;s release requirement. The mobile browser checks used emulation. The Expo bundles exported, but I haven&#39;t verified the full flows on physical Android and iOS devices.</p>
+<p>I would start the next round with interrupted operations. I&#39;d reopen the app after a lost checkout response, test a real device losing connectivity during a stock scan and reconcile an uncertain payment with a provider&#39;s records. Then I&#39;d repeat the stock tests under the deployment model I intended to use.</p>
+<p>For now, the most useful way to judge Cartfletch is to <a href="./">open the project</a>, pick a finish and follow one item. Watch what survives a decline, what changes on cancellation and which pieces of evidence support each claim. That&#39;s the standard I used when deciding what to put in the walkthrough.</p>
+</article>
+<section><h2>Continue exploring</h2><div class="related"><a href="article.html"><small>Engineering article · 7 min read</small><h3>How a $20 return became a $17.85 refund</h3>Three units, one coupon and two people approving the same return.</a><a href="./#walkthrough">Watch the guest checkout · 1:44</a></div></section>
+</main>
+<footer><a href="https://ahmershah.dev">Syed Ahmer Shah</a><a href="https://github.com/ahmershahdev/cartfletch">Source on GitHub</a><a href="https://github.com/ahmershahdev/cartfletch/wiki">Engineering wiki</a></footer>
+</body></html>

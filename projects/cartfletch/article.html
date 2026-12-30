@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How a $20 return became a $17.85 refund · Syed Ahmer Shah</title>
+  <meta name="description" content="How Cartfletch divides discounts and tax, handles two competing return approvals and checks the buyer's refund against the seller's balance.">
+  <link rel="canonical" href="https://ahmershah.dev/blogs/cartfletch-the-seventeen-dollar-refund">
+  <link rel="icon" href="icon.webp">
+  <link rel="stylesheet" href="cartfletch.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Project"><a class="brand" href="./"><img alt="" src="icon.webp" width="36" height="36">Cartfletch</a>
+<div><a href="./#walkthrough">Walkthrough</a><a href="article.html">Article</a><a href="case-study.html">Case study</a></div></nav>
+<main id="main">
+<article><small>Engineering article · 7 min read</small>
+<h1>How a $20 return became a $17.85 refund</h1><p class="lede">Three units, one coupon and two people approving the same return.</p>
+<p>By Syed Ahmer Shah · <time datetime="2026-12-29">29 December 2026</time></p>
+<img src="headphones.webp" width="1600" height="900" alt="Cartfletch product page with stock, price and returns guidance for headphones">
+<p>Two support agents open the same return. Each sees a customer asking to send back one item. Each approves it. A few seconds later, one of them presses the button again because the browser seemed to hang.</p>
+<p>What should appear on the receipt?</p>
+<p>I can give a fairly precise answer for one order in <a href="./">Cartfletch</a>. The customer should see $17.85 refunded. The seller should have $24 available. The warehouse should have one more unit. The other two attempts to approve the return should get a conflict.</p>
+<p>Those four answers come from one local integration test. I like this example because even a perfectly responsive interface can hide an accounting mistake. An agent might see a reassuring green confirmation while a second copy of the item quietly appears in stock.</p>
+<p>Here&#39;s how to work through the test, including the arithmetic, the order of the writes and a limitation I would need to address before letting a customer return a second unit.</p>
+<h2>Start with a pencil and the original sale</h2>
+<p>The <a href="https://github.com/ahmershahdev/cartfletch/blob/8f81427/tests/enterprise.test.js#L188-L397">warehouse test</a> creates a product priced at $20. A shopper buys three. The test uses a 15% promotion called WH15 and a flat 5% sandbox tax on the discounted merchandise. These are deliberately simple numbers so you can check the outcome without running any software.</p>
+<p>Three items cost $60. The coupon takes $9 off. The discounted merchandise comes to $51. Five percent of $51 is $2.55, which brings the merchandise and its tax to $53.55. One of the three equal units accounts for $17 in merchandise and 85 cents in tax.</p>
+<p>That gives the buyer $17.85 back. The purchase price on the product page would overpay them by $2.15. Dividing the whole order total by three could also give the wrong answer because it could put a share of delivery charges into the refund. The return handler in this sandbox deals with the returned merchandise and its allocated tax. Canceling an entire eligible order takes a different path.</p>
+<p>The seller&#39;s number takes another step. Before the return, the test has already requested and settled a $10 payout. Start from the seller&#39;s $51 in discounted merchandise, take away the $17 that came back and account for the $10 payout. The available balance should be $24.</p>
+<p>The 85 cents of tax explains why subtracting the customer&#39;s refund from the seller&#39;s balance would be wrong. Try it on paper. You end up at $23.15. That small difference is easy to lose in a dashboard full of totals.</p>
+<h2>Decide which prices the support desk can trust</h2>
+<p>Imagine changing the listing to $24 between delivery and the support call. If a support tool reads today&#39;s catalog to work out the reimbursement, the buyer&#39;s receipt becomes impossible to explain. Pausing the promotion after the sale would introduce a similar problem.</p>
+<p>Cartfletch saves the price and quantity on the order line. It keeps the original subtotal, discount and tax on the order. The checkout path also allocates discount and tax to lines. A product&#39;s current price can change without changing those records.</p>
+<p>There is a less obvious choice buried in <a href="https://github.com/ahmershahdev/cartfletch/blob/8f81427/src/store.js#L395-L406">the checkout code</a>. The query orders the bag by product ID. Later, the return code sums the gross amounts of products whose IDs sort before the returned product. Both calculations need the same ordering.</p>
+<p>Why should a database sort affect a refund? Because dividing an order discount among several products often leaves a cent that has to go somewhere.</p>
+<h2>Follow a single cent across three lines</h2>
+<p>Consider a separate, deliberately awkward example. A bag contains three different products. Each costs one dollar. A promotion takes one cent off the entire bag. To isolate the rounding question, set tax to zero for this example.</p>
+<p>If you calculate each line&#39;s share independently and round to the nearest cent, each share comes to zero. Now the three lines still add up to $3 while the receipt says $2.99. Rounding up every time creates the opposite problem.</p>
+<p>The <a href="https://github.com/ahmershahdev/cartfletch/blob/8f81427/src/marketplace.js#L5-L16">allocation function</a> uses integer cents. For a given line it looks at the portion of the discount earned up to the start of the line and again at its end. The difference belongs to this line.</p>
+<p>At the start of the bag the allocated discount is zero. At $1 out of $3 the calculation still yields zero whole cents. At $2 it also yields zero. Only when the running amount reaches $3 does the full cent appear. The three discounts are zero, zero and one cent.</p>
+<p>To check the example, save this JavaScript as <code>allocation.mjs</code> in the repository root. Run <code>node allocation.mjs</code> to see the three discounts in cents.</p>
+<pre><code>import { lineAmount } from &quot;./src/marketplace.js&quot;
+
+const discounts = [0, 100, 200].map(previous =&gt;
+  lineAmount(100, previous, 300, 1, 0).discount
+)
+console.log(discounts)
+</code></pre>
+<p>The useful property is that every boundary serves twice. The end of one line is the start of the next. Add all those differences together and the intermediate amounts cancel out. The final discount matches the receipt. The code applies the same idea to tax using the discounted amounts.</p>
+<p>Now change the order of the lines. The last product receives the cent. If the refund screen alphabetizes the products by name and calculates from that display order, it can give the cent to a different product. I&#39;d include a test where alphabetical order disagrees with product ID order before changing that query.</p>
+<h2>Two approvals arrive together</h2>
+<p>The arithmetic only helps if the application uses it once. The browser can disable a button after a click, but that has no effect on the second agent&#39;s tab. A network retry can also arrive after the original request has finished.</p>
+<p>In the <a href="https://github.com/ahmershahdev/cartfletch/blob/8f81427/src/server.js#L1336-L1395">return handler</a>, a permission check comes first. The service then opens a write transaction. Inside it, the query asks for a return with the supplied ID that is still in the requested state.</p>
+<p>That last condition is important. The question the database answers is whether this request can still be decided. Looking up the ID alone would find the row long after an agent had approved it.</p>
+<p>The first successful approval updates the status, restores the requested quantity and calculates the amount using the original order. It inserts a refund, adds up the refunds for that order and updates the payment status. The transaction also records the action and queues an order notice. An exception during the transaction rolls the writes back together.</p>
+<p>The SQLite transaction helper starts with <code>BEGIN IMMEDIATE</code>. On this single-instance server the next decision sees the result of the first committed decision. The return no longer qualifies as requested. The handler responds with HTTP 409. A unique constraint on the refund&#39;s return ID adds a second check against recording the same reimbursement twice.</p>
+<p>The distinction matters on the support screen. A 409 here tells the agent that the decision they saw is stale. I&#39;d show the current resolution and the recorded amount before offering any further action. A generic message asking them to click again would send them around the same loop.</p>
+<h2>Read the assertions from the bottom up</h2>
+<p>To reproduce the check, install dependencies with <code>npm ci</code> and run <code>node --test tests/enterprise.test.js</code> from the Cartfletch root using a supported Node 22 runtime. The tests use synthetic records. The warehouse scenario also exercises receiving, picking, packing and delivery before the buyer requests a return.</p>
+<p>The test submits two approvals together with <code>Promise.all</code>. It sorts the two response codes and expects 200 and 409. It sends the same decision once more and expects 409 again. Sorting lets either of the first two requests win.</p>
+<p>I find the most useful assertions a few lines further down. The buyer&#39;s order shows 1,785 cents refunded. The product has exactly one more unit than it did before approval. The seller has 2,400 cents available. Both inventory reconciliation lists are empty.</p>
+<p>Those checks catch different mistakes. A duplicate stock movement might leave the refund amount correct. A tax error could leave the inventory perfect. A missing payout deduction could pass both the buyer and warehouse checks. Reading the results through three different parts of the application makes the failure easier to locate.</p>
+<h2>Where the guarantee ends</h2>
+<p>The current schema allows one return request per order and product pair. A shopper who sends back one of three identical units cannot later submit another request for the same product on that order. The example above depends on that restriction.</p>
+<p>If I were to support several returns on a line, I would keep a running count of previously accepted units and use the amount already allocated to those units as the starting boundary. I&#39;d test three individual returns against one combined return, especially where a coupon leaves a cent behind. I&#39;d also check two open requests that together exceed the quantity sold.</p>
+<p>There is another boundary at the payment provider. This test writes a simulated refund in the local database. A real transfer could succeed remotely while the application loses the response. Rolling back SQLite would have no effect on that transfer. A provider integration would need a durable request identity, a way to look up an uncertain result and a reconciliation process before anyone retried it.</p>
+<p>For this sandbox I can point to one order, show the arithmetic and run the competing approvals again. That is the level of evidence behind the $17.85 figure. The <a href="case-study.html">project case study</a> follows the shopper&#39;s side of the same system, including a payment decline and a cancellation.</p>
+</article>
+<section><h2>Continue exploring</h2><div class="related"><a href="case-study.html"><small>Case study · 8 min read</small><h3>Cartfletch case study — From finish to refund</h3>What happens to a shopper's choices when checkout fails?</a><a href="./#walkthrough">Watch the guest checkout · 1:44</a></div></section>
+</main>
+<footer><a href="https://ahmershah.dev">Syed Ahmer Shah</a><a href="https://github.com/ahmershahdev/cartfletch">Source on GitHub</a><a href="https://github.com/ahmershahdev/cartfletch/wiki">Engineering wiki</a></footer>
+</body></html>
