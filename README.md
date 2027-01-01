@@ -613,16 +613,36 @@ Explore [36 projects](https://ahmershah.dev/projects) from 2026. Select a screen
 
 ## 03 — Research
 
-<a href="https://ahmershah.dev/researches/holiday-library-audit-pakistan"><b>Study 01 · When the moon decides the holiday</b></a><br>
-<sub>Three open-source holiday libraries checked against Pakistan's official holiday notices, 2007–2026 (266 notice records, 185 holiday-years). Across 89 primary releases of the Python <code>holidays</code> library, 68.9% of release × holiday-year pairs matched the full official date set: fixed-date holidays 98.9%, lunar 27.6%. In the latest tested releases, JavaScript <code>date-holidays</code> 4.0.1, Java Jollyday 2.25.0 and <code>holidays</code> v0.105 matched 63.8%, 66.5% and 70.8% of holiday-years (lunar: 12.7%, 19.7%, 31.0%). Across six South Asian countries, library pairs listed identical dates in 3 of 240 pair-years. I contribute to <code>holidays</code>, which the study discloses.</sub><br>
-<sub><a href="https://doi.org/10.5281/zenodo.25199036">Zenodo dataset v2.0</a> · <a href="https://github.com/ahmershahdev/holiday-library-audit-pakistan">Code and data on GitHub</a> · Submitted to <i>Empirical Software Engineering</i> on December 18, 2026</sub>
+**[Study 03 · When fewer complete failures mean fewer timely warnings](https://ahmershah.dev/researches/truck-warning-deadlines)**
 
-<a href="https://ahmershah.dev/researches/pdf-page-labels"><b>Study 02 · PDF page labels and citation navigation</b></a><br>
-<sub>Does a citation show the right number and open the right page? I tested
-ten parser and loader interfaces on 13,418 pages across 300 PDFs from NIST,
-arXiv and GovInfo. The public data and Python scripts let you recalculate
-the comparisons.</sub><br>
-<sub><a href="https://doi.org/10.5281/zenodo.25797881">Zenodo dataset v1.0.0</a> · <a href="https://github.com/ahmershahdev/pdf-page-labels">Code and data on GitHub</a> · Submitted to the <i>Journal of Systems and Software</i> on December 30, 2026</sub>
+I simulated outages of two telemetry channels using records from 1,134 trucks.
+Waiting for more readings reduced the number of trucks with at least one
+complete classification failure from **311 to 182**. At a six-step warning
+lead, 1,014 test conditions gained a warning and 10,064 lost one.
+
+[Zenodo dataset v1.0.0](https://doi.org/10.5281/zenodo.25869933) · [Analysis code](https://github.com/ahmershahdev/truck-warning-deadlines) · [Reproduction guide](https://github.com/ahmershahdev/truck-warning-deadlines/wiki/Reproduction)<br>
+<sub>Submitted to the <i>International Journal of Prognostics and Health Management</i> on January 1, 2027.</sub>
+
+**[Study 02 · PDF page labels and citation navigation](https://ahmershah.dev/researches/pdf-page-labels)**
+
+I tested ten software interfaces on 300 PDFs. On 75 qualifying NIST files,
+PyMuPDF kept **all 5,751 page labels**. The LangChain loader kept none.
+I also checked whether a citation opened the page it named.
+
+[Zenodo dataset v1.0.0](https://doi.org/10.5281/zenodo.25797881) · [Analysis code](https://github.com/ahmershahdev/pdf-page-labels) · [Reproduction guide](https://github.com/ahmershahdev/pdf-page-labels/wiki/Reproduction)<br>
+<sub>Submitted to <i>Information and Software Technology</i> on December 31, 2026.</sub>
+
+**[Study 01 · When the moon decides the holiday](https://ahmershah.dev/researches/holiday-library-audit-pakistan)**
+
+I compared three calendar libraries with Pakistan’s official holiday
+notices for 2007–2026. In 89 releases of Python’s `holidays`, exact date
+agreement was **98.9% for fixed holidays and 27.6% for lunar holidays**.
+I contribute to the library. These releases predate my corrections.
+
+[Zenodo dataset v2.0](https://doi.org/10.5281/zenodo.25199036) · [Analysis code](https://github.com/ahmershahdev/holiday-library-audit-pakistan) · [Reproduction guide](https://github.com/ahmershahdev/holiday-library-audit-pakistan/wiki/Reproduction)<br>
+<sub>Submitted to <i>Empirical Software Engineering</i> on December 18, 2026.</sub>
+
+[All studies](https://ahmershah.dev/researches) · [Research notes and limitations](https://github.com/ahmershahdev/ahmershahdev/wiki/Research)
 
 <sub>Researcher profiles: <a href="https://orcid.org/0009-0003-8008-8400"><img src="assets/badges/orcid.svg" alt="ORCID" /></a> · <a href="https://scholar.google.com/citations?user=3bSnhBsAAAAJ"><img src="assets/badges/google-scholar.svg" alt="Google Scholar" /></a> · <a href="https://openreview.net/profile?id=~Syed_Ahmer_Shah1"><img src="assets/badges/openreview.svg" alt="OpenReview" /></a> · <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0003-8008-8400%22"><img src="assets/badges/zenodo.svg" alt="Zenodo" /></a></sub>
 
