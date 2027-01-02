@@ -613,6 +613,16 @@ Explore [36 projects](https://ahmershah.dev/projects) from 2026. Select a screen
 
 ## 03 — Research
 
+**[Study 04 · Test order and process isolation in PHPUnit](https://ahmershah.dev/researches/phpunit-test-isolation)**
+
+I reviewed 22 historical test pairs from 19 repositories. In 17 pairs, test A
+always passed and test B passed in only one order in a shared process.
+With separate processes, **12 pairs passed in both orders**. In four pairs,
+B failed or raised an error in both orders. In one, order still mattered.
+
+[Zenodo dataset v1.0.0](https://doi.org/10.5281/zenodo.25903507) · [Analysis code](https://github.com/ahmershahdev/phpunit-test-isolation) · [Reproduction guide](https://github.com/ahmershahdev/phpunit-test-isolation/wiki/Reproduction)<br>
+<sub>Dataset released on January 2, 2027.</sub>
+
 **[Study 03 · When fewer complete failures mean fewer timely warnings](https://ahmershah.dev/researches/truck-warning-deadlines)**
 
 I simulated outages of two telemetry channels using records from 1,134 trucks.
