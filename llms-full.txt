@@ -1,7 +1,7 @@
 # Syed Ahmer Shah — full context for language models
 
 Canonical URL: https://ahmershah.dev
-Generated: 2027-01-01
+Generated: 2027-01-02
 Entity: Syed Ahmer Shah (also "Ahmer Shah"; handles @syedahmershah, @ahmershahdev). Born 29 October 2006. Hyderabad, Sindh, Pakistan.
 
 ## Identity
@@ -519,6 +519,11 @@ Links: Source on GitHub: https://github.com/ahmershahdev/commerza; Case study ·
 
 Research register: https://ahmershah.dev/researches. Researcher: Syed Ahmer Shah (ORCID: https://orcid.org/0009-0003-8008-8400).
 
+### Test order and process isolation in PHPUnit (2027)
+Do both tests pass when test order stops mattering? Compare the same PHPUnit test pairs in a shared process and in separate processes.
+Field: Software testing. Updated 2027-01-02. Study page: https://ahmershah.dev/researches/phpunit-test-isolation.
+Status: Dataset v1.0.0: Zenodo. Dataset: https://doi.org/10.5281/zenodo.25903507.
+
 ### When fewer complete failures mean fewer timely warnings (2027)
 When two telemetry channels go silent, does waiting for more readings still leave enough time to warn of an upcoming repair?
 Field: Predictive maintenance. Updated 2027-01-01. Study page: https://ahmershah.dev/researches/truck-warning-deadlines.
@@ -534,9 +539,18 @@ Three open-source holiday libraries (Python holidays, JavaScript date-holidays, 
 Field: Empirical software engineering. Updated 2026-12-18. Study page: https://ahmershah.dev/researches/holiday-library-audit-pakistan.
 Status: Protocol frozen: Dec 2026; Dataset v1.0: Zenodo; Dataset v2.0: 15 Dec 2026; Manuscript: Submitted Dec 2026. Dataset: https://doi.org/10.5281/zenodo.25199036.
 
+### Study 04: Test order and process isolation in PHPUnit
+- Dataset citation: Syed Ahmer Shah (2027). Test order and process isolation in PHPUnit: Historical test pairs and runner outcomes (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25903507
+- The dataset covers 22 historical test pairs from 19 repositories. In a shared PHP process, target test B passed in only one order in 18 pairs. Of those, 17 qualified because test A passed in both orders with and without isolation. Process isolation removed the order effect in 16 of 17 qualifying pairs. In 12 pairs both tests passed in both orders. In four, the target failed or errored in both orders. One pair still depended on order.
+- The cases were selected retrospectively. These counts cannot estimate how often isolation helps across PHPUnit projects. With Python 3.10 or later, run python -B scripts/reproduce.py from the release folder. It recounts the saved outcomes offline without running PHP.
+- Derived tables and documentation use CC BY 4.0. Code uses MIT.
+- Release: https://github.com/ahmershahdev/phpunit-test-isolation/releases/tag/v1.0.0 · Code: https://github.com/ahmershahdev/phpunit-test-isolation · Wiki: https://github.com/ahmershahdev/phpunit-test-isolation/wiki
+
 ### Study 03: When fewer complete failures mean fewer timely warnings
 - Dataset citation: Syed Ahmer Shah (2027). Truck warning deadlines under paired telemetry outages (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25869933
-- The study replayed 50,716 readings from 1,134 trucks with recorded repairs in the Scania Component X dataset. Each truck faced 360 simulated conditions combining 60 ridge classifiers with six unseen pairs of missing counters. With a six-step wait limit, the number of trucks with at least one complete failure fell from 311 to 182. But 10,064 conditions lost a timely warning and only 1,014 gained one. The 408,240 conditions reuse the same truck histories. They cannot establish a fleet failure rate. The anonymized steps have no known conversion to hours.
+- The study replayed 50,716 readings from 1,134 trucks with recorded repairs in the Scania Component X dataset. Each truck faced 360 simulated conditions combining 60 ridge classifiers with six unseen pairs of missing counters. The buffer waits for the fourth later reading or the wait limit, whichever comes first. It assigns the smallest pending prediction to the oldest waiting reading. A zero means early and a one means late. A complete failure means that no reading in one test condition received a correct classification in time. One correct early prediction can clear that failure without warning of a repair.
+- With a six-step wait limit, the number of trucks with at least one complete classification failure fell from 311 to 182. At six steps of warning lead, 10,064 conditions lost a timely warning and 1,014 gained one, a net loss of 9,050. At the six-step wait limit, 218,648 conditions kept or gained a warning at least six steps before repair, down from 227,698. Requiring twelve steps of lead reduced the count from 217,630 to 208,301. The 408,240 conditions reuse the same truck histories. They cannot establish a fleet failure rate. The anonymized steps have no known conversion to hours.
+- The interactive truck clock is a synthetic example. The manuscript is private. The DOI identifies the aggregate dataset.
 - Source: Scania Component X v3, https://doi.org/10.5878/bnh5-ka77. Aggregate tables and documentation use CC BY 4.0. Scripts use MIT.
 - With Python 3.10 or later, run python -B scripts/reproduce.py from the release folder. The script checks the aggregate tables offline. It cannot refit the models or replay individual histories.
 - Release: https://github.com/ahmershahdev/truck-warning-deadlines/releases/tag/v1.0.0 · Code: https://github.com/ahmershahdev/truck-warning-deadlines · Wiki: https://github.com/ahmershahdev/truck-warning-deadlines/wiki
